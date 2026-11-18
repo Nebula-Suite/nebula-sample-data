@@ -20,7 +20,7 @@
         "customer_share": 0.7,
         "guests": 4,
         "template_code": "sample-newsletter",
-        "template_subject": "News from Hollin Yard Supply"
+        "template_subject": "News from Brandt Supply"
     },
     "marketing": {
         "cart_rules": [

@@ -34,7 +34,7 @@ class ContentSource
         'customer_create_account_email_template' => 'customer/create_account/email_template',
         'customer_password_forgot_email_template' => 'customer/password/forgot_email_template',
     ];
-    private const ATTRIBUTE_SET = 'Hollin Yard';
+    private const ATTRIBUTE_SET = 'Brandt';
     private const NOT_VISIBLE = 'Not Visible Individually';
     private const VISIBLE = 'Catalog, Search';
 

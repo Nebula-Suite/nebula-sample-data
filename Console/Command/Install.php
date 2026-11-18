@@ -10,7 +10,7 @@ use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
 
 /**
- * Applies the Hollin Yard Supply sample data. Safe to run again.
+ * Applies the Brandt Supply sample data. Safe to run again.
  */
 class Install extends Command
 {

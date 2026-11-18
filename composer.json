@@ -1,6 +1,6 @@
 {
     "name": "nebula/sample-data",
-    "description": "Hollin Yard Supply sample data for Nebula Free: a magento2-seed profile, labels, landing pages and install commands.",
+    "description": "Brandt Supply sample data for Nebula Free: a magento2-seed profile, labels, landing pages and install commands.",
     "type": "magento2-module",
     "license": "proprietary",
     "authors": [
