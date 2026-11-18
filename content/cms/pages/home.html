@@ -1,20 +1,113 @@
-<section class="sample-hero">
-  <img src="/media/sample/home-hero.webp" alt="A site team unloading a pallet of timber and boards" width="1600" height="640">
-  <h1>Everything for the job, delivered to site</h1>
-  <p>Power tools, hand tools, building materials, workwear and fixings from one trade account. Order by 3 pm for next working day delivery.</p>
-  <p><a class="action primary" href="/tools-workshop.html">Shop tools</a> <a class="action" href="/landing/site-starter">Site starter lists</a></p>
+<section class="nebula-banner relative isolate overflow-hidden grid grid-cols-1 md:grid-cols-2 nebula-banner-h-lg mx-auto max-w-7xl nebula-banner-ink--light" aria-label="Everything for the job, delivered to site">
+  <picture class="nebula-banner-media relative block aspect-[4/3] md:aspect-auto md:order-last">
+    <img src="/media/sample/home-hero.webp" alt="A site team unloading a pallet of timber and boards" width="1600" height="640" fetchpriority="high" class="nebula-banner-img absolute inset-0 h-full w-full object-cover object-center">
+  </picture>
+  <div class="nebula-banner-content relative flex flex-1 flex-col gap-4 p-8 sm:p-12 items-start text-start justify-center nebula-banner-backdrop--dark">
+    <p class="nebula-banner-lead-in text-sm font-semibold uppercase tracking-wider">For the trade. For the yard.</p>
+    <h1 class="nebula-banner-headline max-w-3xl text-3xl font-bold sm:text-5xl">Everything for the job, <em class="nebula-title-accent">delivered to site.</em></h1>
+    <div class="nebula-banner-intro max-w-2xl text-lg">Power tools, hand tools, building materials, workwear and fixings from one trade account. Order by 3 pm for next working day delivery.</div>
+    <div class="nebula-banner-actions mt-2 flex flex-wrap gap-3">
+      <a href="/tools-workshop.html" class="nebula-btn inline-block px-4 py-2 font-semibold nebula-btn--primary">Shop tools</a>
+      <a href="/landing/site-starter" class="nebula-btn inline-block px-4 py-2 font-semibold nebula-btn--secondary">Site starter lists</a>
+    </div>
+  </div>
 </section>
-<section class="sample-categories">
-  <h2>Shop by trade need</h2>
-  <ul>
-    <li><a href="/tools-workshop.html"><img src="/media/sample/cat-tools-workshop.webp" alt="" width="400" height="300"><strong>Tools and workshop</strong><span>Drills, saws, hand tools and measuring</span></a></li>
-    <li><a href="/paint-decorating.html"><img src="/media/sample/cat-paint-decorating.webp" alt="" width="400" height="300"><strong>Paint and decorating</strong><span>Wall paint, sealants, brushes and rollers</span></a></li>
-    <li><a href="/building-materials.html"><img src="/media/sample/cat-building-materials.webp" alt="" width="400" height="300"><strong>Building materials</strong><span>Timber, boards, insulation and concrete</span></a></li>
-    <li><a href="/garden-site.html"><img src="/media/sample/cat-garden-site.webp" alt="" width="400" height="300"><strong>Garden and site</strong><span>Decking, garden tools and workwear</span></a></li>
-    <li><a href="/electrical-lighting.html"><img src="/media/sample/cat-electrical-lighting.webp" alt="" width="400" height="300"><strong>Electrical and lighting</strong><span>Sockets, indoor lighting and work lights</span></a></li>
-  </ul>
-</section>
-<section class="sample-why">
-  <h2>Why trades order here</h2>
-  <p>Stock is held in one yard, so a mixed order ships together. Pallet deliveries are booked in a two hour window, and our trade counter team answers the phone.</p>
-</section>
+<div class="nebula-row flex flex-col w-full py-4 construction-benefits">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+    <div class="nebula-columns grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 items-center">
+      <div class="nebula-text"><p><a href="/delivery"><strong>Next day delivery</strong><br>Order by 3 pm on working days</a></p></div>
+      <div class="nebula-text"><p><a href="/delivery"><strong>Pallets to site</strong><br>Booked in a 2 hour window</a></p></div>
+      <div class="nebula-text"><p><a href="/returns"><strong>30 day returns</strong><br>On unused goods</a></p></div>
+      <div class="nebula-text"><p><a href="/contact-us"><strong>Trade counter help</strong><br>Real people on the phone</a></p></div>
+    </div>
+  </div>
+</div>
+<div class="nebula-row flex flex-col max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16">
+  <div class="w-full">
+    <div class="nebula-text"><p class="text-sm uppercase tracking-widest">The right place to start</p></div>
+    <h2 class="nebula-heading font-bold">Shop by trade need.</h2>
+    <nav class="nebula-link-row">
+      <div class="nebula-button"><a href="/tools-workshop.html" class="font-semibold nebula-btn--icon nebula-btn--link">Explore the full range</a></div>
+    </nav>
+    <div class="nebula-category-slider">
+      <div class="nebula-category-grid grid grid-cols-2 md:grid-cols-5 gap-4">
+        <a href="/tools-workshop.html" class="nebula-category-card group block">
+          <span class="nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg"><img src="/media/sample/cat-tools-workshop.webp" alt="Tools and Workshop" width="400" height="300" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy"></span>
+          <span class="nebula-category-card-name mt-2 block text-center text-sm font-medium">Tools &amp; Workshop</span>
+        </a>
+        <a href="/paint-decorating.html" class="nebula-category-card group block">
+          <span class="nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg"><img src="/media/sample/cat-paint-decorating.webp" alt="Paint and Decorating" width="400" height="300" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy"></span>
+          <span class="nebula-category-card-name mt-2 block text-center text-sm font-medium">Paint &amp; Decorating</span>
+        </a>
+        <a href="/building-materials.html" class="nebula-category-card group block">
+          <span class="nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg"><img src="/media/sample/cat-building-materials.webp" alt="Building Materials" width="400" height="300" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy"></span>
+          <span class="nebula-category-card-name mt-2 block text-center text-sm font-medium">Building Materials</span>
+        </a>
+        <a href="/garden-site.html" class="nebula-category-card group block">
+          <span class="nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg"><img src="/media/sample/cat-garden-site.webp" alt="Garden and Site" width="400" height="300" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy"></span>
+          <span class="nebula-category-card-name mt-2 block text-center text-sm font-medium">Garden &amp; Site</span>
+        </a>
+        <a href="/electrical-lighting.html" class="nebula-category-card group block">
+          <span class="nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg"><img src="/media/sample/cat-electrical-lighting.webp" alt="Electrical and Lighting" width="400" height="300" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy"></span>
+          <span class="nebula-category-card-name mt-2 block text-center text-sm font-medium">Electrical &amp; Lighting</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="nebula-row flex flex-col w-full py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+    <div class="nebula-text"><p class="text-sm uppercase tracking-widest">Ready for the job</p></div>
+    <h2 class="nebula-heading font-bold">Meet your next essentials.</h2>
+    <nav class="nebula-link-row">
+      <div class="nebula-button"><a href="/tools-workshop.html" class="font-semibold nebula-btn--icon nebula-btn--link">Tools &amp; workshop</a></div>
+    </nav>
+    <div class="nebula-product-slider">
+      {{widget type="Magento\CatalogWidget\Block\Product\ProductsList" show_pager="0" products_count="4" template="Magento_CatalogWidget::product/widget/content/grid.phtml" conditions_encoded="^[`1`:^[`type`:`Magento||CatalogWidget||Model||Rule||Condition||Combine`,`aggregator`:`all`,`value`:`1`,`new_child`:``^],`1--1`:^[`type`:`Magento||CatalogWidget||Model||Rule||Condition||Product`,`attribute`:`sku`,`operator`:`()`,`value`:`HY-CDD-001, HY-HT-001, HY-SA-001, HY-IWP-001`^]^]"}}
+    </div>
+  </div>
+</div>
+<div class="nebula-row flex flex-col max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16">
+  <div class="w-full">
+    <div class="nebula-text"><p class="text-sm uppercase tracking-widest">Less guesswork. More good work.</p></div>
+    <h2 class="nebula-heading font-bold">Start the job with the right list.</h2>
+    <nav class="nebula-link-row">
+      <div class="nebula-button"><a href="/landing/site-starter" class="font-semibold nebula-btn--icon nebula-btn--link">All starter lists</a></div>
+    </nav>
+    <div class="nebula-columns grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+      <article class="nebula-card construction-project">
+        <img class="nebula-card-image" src="/media/sample/landing-site-starter.webp" alt="" width="1400" height="500" loading="lazy">
+        <div class="nebula-card-body">
+          <p class="nebula-card-eyebrow">First day on site</p>
+          <h3 class="nebula-card-title">Tools laid out and ready to work.</h3>
+          <div class="nebula-card-text"><p>A drill driver, a saw, cement mix and sealant in one order.</p></div>
+          <a class="nebula-card-link" href="/landing/site-starter">See the site starter list</a>
+        </div>
+      </article>
+      <article class="nebula-card construction-project">
+        <img class="nebula-card-image" src="/media/sample/landing-safety-first.webp" alt="" width="1400" height="500" loading="lazy">
+        <div class="nebula-card-body">
+          <p class="nebula-card-eyebrow">Safe from the start</p>
+          <h3 class="nebula-card-title">Hi-vis, hard hat and boots sorted.</h3>
+          <div class="nebula-card-text"><p>Workwear and protective kit for the whole crew.</p></div>
+          <a class="nebula-card-link" href="/landing/safety-first">See the safety first list</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</div>
+<div class="nebula-row flex flex-col w-full py-16 construction-about">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+    <div class="nebula-columns grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+      <div class="nebula-column">
+        <img src="/media/sample/banner-trade-account.webp" alt="Timber, masonry and building supplies in the Hollin Yard stockyard" width="600" height="400" class="w-full aspect-video object-cover" loading="lazy">
+      </div>
+      <div class="nebula-column">
+        <p class="construction-about-eyebrow">Your next job. Our kind of work.</p>
+        <h2 class="nebula-heading font-bold">Why trades order here.</h2>
+        <div class="nebula-text"><p>Stock is held in one yard, so a mixed order ships together. Pallet deliveries are booked in a two hour window, and our trade counter team answers the phone.</p></div>
+        <div class="nebula-button"><a href="/about-us" class="font-semibold nebula-btn--icon nebula-btn--link">Get to know Hollin Yard Supply</a></div>
+      </div>
+    </div>
+  </div>
+</div>
