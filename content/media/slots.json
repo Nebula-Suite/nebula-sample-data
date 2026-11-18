@@ -51,6 +51,30 @@
       "source": "catalog/category/build-department-48.webp"
     },
     {
+      "slot": "cat-saws-cutting-tools",
+      "width": 400,
+      "height": 300,
+      "alt": "Saws and Cutting Tools",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-17.webp"
+    },
+    {
+      "slot": "cat-insulation",
+      "width": 400,
+      "height": 300,
+      "alt": "Insulation",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-10.webp"
+    },
+    {
+      "slot": "cat-safety-workwear-ppe",
+      "width": 400,
+      "height": 300,
+      "alt": "Safety Workwear and PPE",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-90.webp"
+    },
+    {
       "slot": "banner-next-day",
       "width": 1200,
       "height": 400,

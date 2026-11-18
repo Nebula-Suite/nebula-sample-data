@@ -284,7 +284,7 @@ class ContentSource
 
     /**
      * Magento import CSV for the whole catalog, including configurable children and bundle or
-     * grouped members. Images are the first two shipped files of each product.
+     * grouped members. Images are all the shipped files of each product, the first being the base image.
      *
      * @param string $newFrom news_from_date for products flagged new, Y-m-d
      * @return string
@@ -317,7 +317,7 @@ class ContentSource
                 'base_image' => $image,
                 'small_image' => $image,
                 'thumbnail_image' => $image,
-                'additional_images' => implode(',', array_slice($images, 0, 2)),
+                'additional_images' => implode(',', $images),
             ];
             if (isset($new[$product['sku']]) || !empty($product['new'])) {
                 $base['news_from_date'] = $newFrom;
