@@ -17,7 +17,7 @@ use Siteation\Seed\Model\Tracking\EntityTracker;
 use Symfony\Component\Console\Output\OutputInterface;
 
 /**
- * Copies the shipped placeholder images into the media library folder the CMS content points at and
+ * Copies the shipped images into the media library folder the CMS content points at and
  * registers each as a media gallery asset. Tracked by path, so the engine teardown removes both.
  */
 class SeedMediaLibrary

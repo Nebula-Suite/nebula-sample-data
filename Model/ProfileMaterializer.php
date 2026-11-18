@@ -78,7 +78,7 @@ class ProfileMaterializer
         if (!is_dir($target) && !mkdir($target, 0775, true) && !is_dir($target)) {
             throw new \RuntimeException(sprintf('Cannot create %s.', $target));
         }
-        foreach (glob($this->content->assetsDir() . '/products/*.jpg') ?: [] as $file) {
+        foreach (glob($this->content->assetsDir() . '/products/*.webp') ?: [] as $file) {
             $copy = $target . '/' . basename($file);
             if (!is_file($copy)) {
                 copy($file, $copy);

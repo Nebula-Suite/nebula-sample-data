@@ -22,7 +22,7 @@ class ContentSource
         'sku', 'store_view_code', 'attribute_set_code', 'product_type', 'categories', 'product_websites', 'name',
         'description', 'short_description', 'weight', 'product_online', 'tax_class_name', 'visibility', 'price',
         'special_price', 'news_from_date', 'url_key', 'qty', 'is_in_stock', 'manage_stock', 'additional_attributes',
-        'base_image', 'small_image', 'thumbnail_image', 'configurable_variations', 'configurable_variation_labels',
+        'base_image', 'small_image', 'thumbnail_image', 'additional_images', 'configurable_variations', 'configurable_variation_labels',
         'bundle_price_type', 'bundle_sku_type', 'bundle_price_view', 'bundle_weight_type', 'bundle_values',
         'associated_skus',
     ];
@@ -55,7 +55,7 @@ class ContentSource
     }
 
     /**
-     * @return string absolute path of the shipped placeholder images
+     * @return string absolute path of the shipped images
      */
     public function assetsDir(): string
     {
@@ -284,7 +284,7 @@ class ContentSource
 
     /**
      * Magento import CSV for the whole catalog, including configurable children and bundle or
-     * grouped members. Every product shares one placeholder per subcategory.
+     * grouped members. Images are the first two shipped files of each product.
      *
      * @param string $newFrom news_from_date for products flagged new, Y-m-d
      * @return string
@@ -297,7 +297,8 @@ class ContentSource
 
         foreach ($this->products() as $product) {
             $category = $paths[$product['category']] ?? self::ROOT;
-            $image = $this->placeholderName((string) $product['category']);
+            $images = array_map('basename', (array) ($product['images'] ?? []));
+            $image = $images[0] ?? '';
             $base = [
                 'sku' => $product['sku'],
                 'attribute_set_code' => self::ATTRIBUTE_SET,
@@ -316,6 +317,7 @@ class ContentSource
                 'base_image' => $image,
                 'small_image' => $image,
                 'thumbnail_image' => $image,
+                'additional_images' => implode(',', array_slice($images, 0, 2)),
             ];
             if (isset($new[$product['sku']]) || !empty($product['new'])) {
                 $base['news_from_date'] = $newFrom;
@@ -485,17 +487,6 @@ class ContentSource
         $qty = (int) ($product['qty'] ?? 0);
 
         return ['qty' => (string) $qty, 'is_in_stock' => $qty > 0 ? '1' : '0'];
-    }
-
-    /**
-     * File name of the placeholder a category key uses, without directories.
-     *
-     * @param string $categoryKey e.g. tools-workshop/hand-tools
-     * @return string
-     */
-    public function placeholderName(string $categoryKey): string
-    {
-        return str_replace('/', '--', $categoryKey) . '.jpg';
     }
 
     private function money(mixed $value): string

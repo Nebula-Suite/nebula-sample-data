@@ -1,6 +1,6 @@
 # Sample content set
 
-Original copy for a fictional construction supplier, Hollin Yard Supply. Engine neutral data files (JSON and HTML). No Magento code, no data patches, no image files. Catalog structure and specs come from the Construction demo (Siteation/nebula-demos, packages/demo-data-construction). Image slots (`media/slots.json`) and catalog image keys point at Construction source paths; no image binaries live in `content/`. The package ships generated placeholder files for those paths. Product names and all copy are original.
+Original copy for a fictional construction supplier, Hollin Yard Supply. Engine neutral data files (JSON and HTML). No Magento code, no data patches, no image files. Catalog structure and specs come from the Construction demo (Siteation/nebula-demos, packages/demo-data-construction). Image slots (`media/slots.json`) and catalog image keys point at Construction source paths; no image binaries live in `content/`. The package ships resized copies of those images in its assets folder (see dev-tools/build-images.py). Product names and all copy are original.
 
 Content is plain HTML, written for Nebula Free: no builder output, no Pro features.
 
