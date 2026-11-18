@@ -18,7 +18,16 @@
     "product/f/9/f9f6975ce64b-diy-cement-mortar-001-04.webp"
    ],
    "position": 1,
-   "new": true
+   "new": true,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Foundations",
+    "indoor_outdoor": "Outdoor",
+    "drying_time": "Over 24 hours",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Bag",
+    "pack_weight": "Over 25 kg"
+   }
   },
   {
    "sku": "HY-CM-002",
@@ -36,7 +45,16 @@
     "product/2/1/2151724992c4-diy-cement-mortar-002-03.webp",
     "product/0/f/0f85689d21bb-diy-cement-mortar-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "indoor_outdoor": "Outdoor",
+    "drying_time": "Over 24 hours",
+    "water_resistant": "No",
+    "unit_of_sale": "Pallet",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-CM-003",
@@ -54,7 +72,16 @@
     "product/e/0/e0d64d5b0f3e-diy-cement-mortar-003-03.webp",
     "product/2/6/26f717c86875-diy-cement-mortar-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Floors",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "drying_time": "4 to 24 hours",
+    "water_resistant": "No",
+    "unit_of_sale": "Pallet",
+    "pack_weight": "Over 25 kg"
+   }
   },
   {
    "sku": "HY-CM-004",
@@ -72,7 +99,16 @@
     "product/5/a/5a23d93ba51f-diy-cement-mortar-004-03.webp",
     "product/4/e/4ec8863fde3d-diy-cement-mortar-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Floors",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "drying_time": "Over 24 hours",
+    "water_resistant": "No",
+    "unit_of_sale": "Pallet",
+    "pack_weight": "Over 25 kg"
+   }
   },
   {
    "sku": "HY-CM-005",
@@ -132,7 +168,16 @@
      "images": [],
      "qty": 17
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Foundations",
+    "indoor_outdoor": "Outdoor",
+    "drying_time": "Over 24 hours",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Bag",
+    "pack_weight": "Over 25 kg"
+   }
   },
   {
    "sku": "HY-CM-006",
@@ -170,7 +215,16 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Floors",
+    "indoor_outdoor": "Outdoor",
+    "drying_time": "Over 24 hours",
+    "water_resistant": "No",
+    "unit_of_sale": "Bag",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-TSM-001",
@@ -188,7 +242,16 @@
     "product/f/6/f605316fe310-diy-timber-sheet-materials-001-03.webp",
     "product/e/d/ed7d7d627228-diy-timber-sheet-materials-001-04.webp"
    ],
-   "position": 1
+   "position": 1,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "material": "Hardwood",
+    "water_resistant": "Yes",
+    "fire_rating": "B",
+    "unit_of_sale": "Pack of 5"
+   }
   },
   {
    "sku": "HY-TSM-002",
@@ -206,7 +269,16 @@
     "product/a/b/ab9d673b614c-diy-timber-sheet-materials-002-03.webp",
     "product/3/5/35def0194b76-diy-timber-sheet-materials-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Roofs",
+    "indoor_outdoor": "Indoor",
+    "material": "Hardwood",
+    "water_resistant": "Yes",
+    "fire_rating": "E",
+    "unit_of_sale": "Pack of 10"
+   }
   },
   {
    "sku": "HY-TSM-003",
@@ -224,7 +296,16 @@
     "product/b/b/bb1a3e4ee08c-diy-timber-sheet-materials-003-03.webp",
     "product/1/f/1ffcf3cbf630-diy-timber-sheet-materials-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Floors",
+    "indoor_outdoor": "Indoor",
+    "material": "Hardwood",
+    "water_resistant": "No",
+    "fire_rating": "E",
+    "unit_of_sale": "Single"
+   }
   },
   {
    "sku": "HY-TSM-004",
@@ -242,7 +323,16 @@
     "product/7/0/70c1d75bf836-diy-timber-sheet-materials-004-03.webp",
     "product/1/f/1f41a159fd63-diy-timber-sheet-materials-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Floors",
+    "indoor_outdoor": "Indoor",
+    "material": "Softwood",
+    "water_resistant": "No",
+    "fire_rating": "C",
+    "unit_of_sale": "Pack of 5"
+   }
   },
   {
    "sku": "HY-TSM-005",
@@ -302,7 +392,16 @@
      "images": [],
      "qty": 49
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Floors",
+    "indoor_outdoor": "Indoor",
+    "material": "Hardwood",
+    "water_resistant": "No",
+    "fire_rating": "B",
+    "unit_of_sale": "Pack of 5"
+   }
   },
   {
    "sku": "HY-TSM-006",
@@ -340,7 +439,16 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "material": "Hardwood",
+    "water_resistant": "No",
+    "fire_rating": "B",
+    "unit_of_sale": "Single"
+   }
   },
   {
    "sku": "HY-I-001",
@@ -358,7 +466,15 @@
     "product/1/6/167a62e85555-diy-insulation-001-03.webp",
     "product/d/8/d8282d6429fa-diy-insulation-001-04.webp"
    ],
-   "position": 1
+   "position": 1,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Walls",
+    "water_resistant": "No",
+    "fire_rating": "A1",
+    "unit_of_sale": "Single",
+    "pack_weight": "1 to 5 kg"
+   }
   },
   {
    "sku": "HY-I-002",
@@ -376,7 +492,15 @@
     "product/d/f/df9fd00ed1c3-diy-insulation-002-03.webp",
     "product/2/5/25bb8e1fe9ad-diy-insulation-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Floors",
+    "water_resistant": "Yes",
+    "fire_rating": "A1",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg"
+   }
   },
   {
    "sku": "HY-I-003",
@@ -394,7 +518,15 @@
     "product/b/3/b361834f8cc0-diy-insulation-003-03.webp",
     "product/f/6/f6ff1e48c906-diy-insulation-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Walls",
+    "water_resistant": "No",
+    "fire_rating": "E",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-I-004",
@@ -412,7 +544,15 @@
     "product/d/0/d0c97fcb5e51-diy-insulation-004-03.webp",
     "product/f/6/f64918729156-diy-insulation-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Floors",
+    "water_resistant": "No",
+    "fire_rating": "A1",
+    "unit_of_sale": "Single",
+    "pack_weight": "10 to 25 kg"
+   }
   },
   {
    "sku": "HY-I-005",
@@ -459,7 +599,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Floors",
+    "water_resistant": "Yes",
+    "fire_rating": "A1",
+    "unit_of_sale": "Single",
+    "pack_weight": "10 to 25 kg"
+   }
   },
   {
    "sku": "HY-I-006",
@@ -519,7 +667,15 @@
      "images": [],
      "qty": 45
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "water_resistant": "No",
+    "fire_rating": "A1",
+    "unit_of_sale": "Single",
+    "pack_weight": "10 to 25 kg"
+   }
   },
   {
    "sku": "HY-CDD-001",
@@ -537,7 +693,16 @@
     "product/c/1/c1400b77fcd9-diy-cordless-drills-drivers-001-03.webp",
     "product/2/0/20b0e232d43c-diy-cordless-drills-drivers-001-04.webp"
    ],
-   "position": 1
+   "position": 1,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Cordless",
+    "suitable_for": "Metal",
+    "battery_included": "Yes",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-CDD-002",
@@ -555,7 +720,16 @@
     "product/c/c/ccda1eddbf19-diy-cordless-drills-drivers-002-03.webp",
     "product/4/8/482144b4d6cc-diy-cordless-drills-drivers-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Cordless",
+    "suitable_for": "Wood",
+    "battery_included": "Yes",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-CDD-003",
@@ -573,7 +747,16 @@
     "product/1/6/16f98723b21b-diy-cordless-drills-drivers-003-03.webp",
     "product/9/c/9cf61be918da-diy-cordless-drills-drivers-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Cordless",
+    "suitable_for": "Metal",
+    "battery_included": "No",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-CDD-004",
@@ -591,7 +774,16 @@
     "product/8/9/8912b0ce1e41-diy-cordless-drills-drivers-004-03.webp",
     "product/3/d/3d2dd43a2f8e-diy-cordless-drills-drivers-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Cordless",
+    "suitable_for": "Masonry",
+    "battery_included": "No",
+    "case_included": "Yes",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-CDD-005",
@@ -651,7 +843,16 @@
      "images": [],
      "qty": 16
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Cordless",
+    "suitable_for": "Metal",
+    "battery_included": "Yes",
+    "case_included": "Yes",
+    "pack_weight": "Under 1 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-CDD-006",
@@ -698,7 +899,16 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Cordless",
+    "suitable_for": "Masonry",
+    "battery_included": "Yes",
+    "case_included": "Yes",
+    "pack_weight": "Under 1 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-SCT-001",
@@ -716,7 +926,16 @@
     "product/8/5/850a3c6e049b-diy-saws-cutting-tools-001-03.webp",
     "product/c/1/c1dc0c256f9a-diy-saws-cutting-tools-001-04.webp"
    ],
-   "position": 1
+   "position": 1,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Cordless",
+    "suitable_for": "Multi-material",
+    "battery_included": "No",
+    "case_included": "Yes",
+    "pack_weight": "5 to 10 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-SCT-002",
@@ -734,7 +953,16 @@
     "product/a/8/a86aaeed3d22-diy-saws-cutting-tools-002-03.webp",
     "product/0/6/0680d14d59af-diy-saws-cutting-tools-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Corded",
+    "suitable_for": "Wood",
+    "battery_included": "No",
+    "case_included": "No",
+    "pack_weight": "5 to 10 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-SCT-003",
@@ -752,7 +980,16 @@
     "product/2/9/29955d136d9e-diy-saws-cutting-tools-003-03.webp",
     "product/1/f/1f29dcf084a2-diy-saws-cutting-tools-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Cordless",
+    "suitable_for": "Multi-material",
+    "battery_included": "Yes",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SCT-004",
@@ -770,7 +1007,16 @@
     "product/8/8/8846b006a513-diy-saws-cutting-tools-004-03.webp",
     "product/0/7/07803cd96622-diy-saws-cutting-tools-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Cordless",
+    "suitable_for": "Metal",
+    "battery_included": "No",
+    "case_included": "Yes",
+    "pack_weight": "5 to 10 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SCT-005",
@@ -830,7 +1076,16 @@
      "images": [],
      "qty": 26
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Cordless",
+    "suitable_for": "Plastic",
+    "battery_included": "No",
+    "case_included": "Yes",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SCT-006",
@@ -868,7 +1123,16 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Cordless",
+    "suitable_for": "Plastic",
+    "battery_included": "No",
+    "case_included": "No",
+    "pack_weight": "5 to 10 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-HT-001",
@@ -886,7 +1150,15 @@
     "product/d/6/d61db3d09e92-diy-hand-tools-001-03.webp",
     "product/0/3/03f748ad3ca1-diy-hand-tools-001-04.webp"
    ],
-   "position": 1
+   "position": 1,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Fibreglass",
+    "suitable_for": "Wood",
+    "case_included": "Yes",
+    "pack_weight": "Under 1 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-HT-002",
@@ -904,7 +1176,15 @@
     "product/1/4/14e0c8eabb23-diy-hand-tools-002-03.webp",
     "product/a/0/a077874620f1-diy-hand-tools-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Steel",
+    "suitable_for": "Metal",
+    "case_included": "Yes",
+    "pack_weight": "Under 1 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-HT-003",
@@ -922,7 +1202,15 @@
     "product/9/6/9687d327d7e2-diy-hand-tools-003-03.webp",
     "product/6/0/603306a66788-diy-hand-tools-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "No",
+    "material": "Fibreglass",
+    "suitable_for": "Masonry",
+    "case_included": "No",
+    "pack_weight": "Under 1 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-HT-004",
@@ -940,7 +1228,15 @@
     "product/f/8/f8d6ef127f91-diy-hand-tools-004-03.webp",
     "product/9/0/90676c73e6d2-diy-hand-tools-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Fibreglass",
+    "suitable_for": "Masonry",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-HT-005",
@@ -987,7 +1283,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Fibreglass",
+    "suitable_for": "Metal",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-HT-006",
@@ -1047,7 +1351,15 @@
      "images": [],
      "qty": 48
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Fibreglass",
+    "suitable_for": "Masonry",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-ML-001",
@@ -1066,7 +1378,15 @@
     "product/d/2/d27d2113f61f-diy-measuring-layout-001-04.webp"
    ],
    "position": 1,
-   "new": true
+   "new": true,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor",
+    "power_source": "Manual",
+    "material": "Steel",
+    "case_included": "No",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-ML-002",
@@ -1084,7 +1404,15 @@
     "product/5/e/5e4e83769494-diy-measuring-layout-002-03.webp",
     "product/b/0/b08ab8c2f406-diy-measuring-layout-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "power_source": "Manual",
+    "material": "Aluminium",
+    "case_included": "Yes",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-ML-003",
@@ -1102,7 +1430,15 @@
     "product/9/8/98f53da86db5-diy-measuring-layout-003-03.webp",
     "product/a/3/a3062d88708a-diy-measuring-layout-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "power_source": "Manual",
+    "material": "Steel",
+    "case_included": "No",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-ML-004",
@@ -1120,7 +1456,15 @@
     "product/4/8/489475819097-diy-measuring-layout-004-03.webp",
     "product/0/4/046cd53406a5-diy-measuring-layout-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor",
+    "power_source": "Cordless",
+    "material": "Steel",
+    "case_included": "Yes",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-ML-005",
@@ -1180,7 +1524,15 @@
      "images": [],
      "qty": 29
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor",
+    "power_source": "Manual",
+    "material": "Steel",
+    "case_included": "Yes",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-ML-006",
@@ -1218,7 +1570,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor",
+    "power_source": "Manual",
+    "material": "Plastic",
+    "case_included": "Yes",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-IWP-001",
@@ -1237,7 +1597,16 @@
     "product/5/1/513d09b8dada-diy-interior-wall-paint-001-04.webp"
    ],
    "position": 1,
-   "special_price": 26.87
+   "special_price": 26.87,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Walls",
+    "finish": "Silk",
+    "coverage": "Over 100 m²",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "Yes",
+    "pack_weight": "1 to 5 kg"
+   }
   },
   {
    "sku": "HY-IWP-002",
@@ -1255,7 +1624,16 @@
     "product/8/0/808bf733a7a2-diy-interior-wall-paint-002-03.webp",
     "product/6/0/608bb4b7a350-diy-interior-wall-paint-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Ceilings",
+    "finish": "Silk",
+    "coverage": "15 to 50 m²",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "No",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-IWP-003",
@@ -1273,7 +1651,16 @@
     "product/7/f/7fdfa65f893f-diy-interior-wall-paint-003-03.webp",
     "product/c/e/cef7153651d5-diy-interior-wall-paint-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Ceilings",
+    "finish": "Silk",
+    "coverage": "50 to 100 m²",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "No",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-IWP-004",
@@ -1291,7 +1678,16 @@
     "product/5/7/57c80c655d29-diy-interior-wall-paint-004-03.webp",
     "product/b/b/bbc0ce01b89a-diy-interior-wall-paint-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Kitchen and Bathroom",
+    "finish": "Silk",
+    "coverage": "15 to 50 m²",
+    "drying_time": "Under 1 hour",
+    "water_resistant": "No",
+    "pack_weight": "1 to 5 kg"
+   }
   },
   {
    "sku": "HY-IWP-005",
@@ -1338,7 +1734,16 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Ceilings",
+    "finish": "Matt",
+    "coverage": "50 to 100 m²",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "No",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-IWP-006",
@@ -1376,7 +1781,16 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Kitchen and Bathroom",
+    "finish": "Matt",
+    "coverage": "15 to 50 m²",
+    "drying_time": "Under 1 hour",
+    "water_resistant": "Yes",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-SA-001",
@@ -1394,7 +1808,15 @@
     "product/b/9/b9549bcb9e0c-diy-sealants-adhesives-001-03.webp",
     "product/5/9/59d28580c2e4-diy-sealants-adhesives-001-04.webp"
    ],
-   "position": 1
+   "position": 1,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Kitchen and Bathroom",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "suitable_for": "Tiles",
+    "drying_time": "Over 24 hours",
+    "water_resistant": "Yes"
+   }
   },
   {
    "sku": "HY-SA-002",
@@ -1412,7 +1834,15 @@
     "product/d/3/d30d2a26c110-diy-sealants-adhesives-002-03.webp",
     "product/3/5/3540b23681d4-diy-sealants-adhesives-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Floors",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "suitable_for": "Wood",
+    "drying_time": "4 to 24 hours",
+    "water_resistant": "No"
+   }
   },
   {
    "sku": "HY-SA-003",
@@ -1430,7 +1860,15 @@
     "product/9/5/95b8d3c54932-diy-sealants-adhesives-003-03.webp",
     "product/a/9/a97fd0096c57-diy-sealants-adhesives-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Floors",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "suitable_for": "Multi-material",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "No"
+   }
   },
   {
    "sku": "HY-SA-004",
@@ -1448,7 +1886,15 @@
     "product/8/b/8be1b7a49120-diy-sealants-adhesives-004-03.webp",
     "product/b/4/b45708923b11-diy-sealants-adhesives-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "indoor_outdoor": "Indoor",
+    "suitable_for": "Multi-material",
+    "drying_time": "Over 24 hours",
+    "water_resistant": "No"
+   }
   },
   {
    "sku": "HY-SA-005",
@@ -1495,7 +1941,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "indoor_outdoor": "Indoor",
+    "suitable_for": "Wood",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "No"
+   }
   },
   {
    "sku": "HY-SA-006",
@@ -1555,7 +2009,15 @@
      "images": [],
      "qty": 33
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Woodwork",
+    "indoor_outdoor": "Indoor",
+    "suitable_for": "Masonry",
+    "drying_time": "4 to 24 hours",
+    "water_resistant": "Yes"
+   }
   },
   {
    "sku": "HY-PT-001",
@@ -1573,7 +2035,15 @@
     "product/0/f/0fffa35687a7-diy-painting-tools-001-03.webp",
     "product/1/0/103b2bc86c3c-diy-painting-tools-001-04.webp"
    ],
-   "position": 1
+   "position": 1,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Ceilings",
+    "material": "Plastic",
+    "finish": "Matt",
+    "unit_of_sale": "Single",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-PT-002",
@@ -1591,7 +2061,15 @@
     "product/a/2/a2dfda546967-diy-painting-tools-002-03.webp",
     "product/7/a/7ac0eb172978-diy-painting-tools-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Woodwork",
+    "material": "Synthetic Bristle",
+    "finish": "Matt",
+    "unit_of_sale": "Single",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-PT-003",
@@ -1609,7 +2087,15 @@
     "product/f/b/fb4c72c3c87b-diy-painting-tools-003-03.webp",
     "product/b/b/bb2e3d38beb5-diy-painting-tools-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Ceilings",
+    "material": "Plastic",
+    "finish": "Satin",
+    "unit_of_sale": "Single",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-PT-004",
@@ -1627,7 +2113,15 @@
     "product/2/b/2be7137e4b23-diy-painting-tools-004-03.webp",
     "product/c/0/c0e0d0168951-diy-painting-tools-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "material": "Synthetic Bristle",
+    "finish": "Satin",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-PT-005",
@@ -1687,7 +2181,15 @@
      "images": [],
      "qty": 11
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Woodwork",
+    "material": "Synthetic Bristle",
+    "finish": "Gloss",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-PT-006",
@@ -1725,7 +2227,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Woodwork",
+    "material": "Plastic",
+    "finish": "Satin",
+    "unit_of_sale": "Single",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SS-001",
@@ -1743,7 +2253,15 @@
     "product/f/5/f5c05cfc62d8-diy-sockets-switches-001-03.webp",
     "product/e/7/e7f347551097-diy-sockets-switches-001-04.webp"
    ],
-   "position": 1
+   "position": 1,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor",
+    "ip_rating": "IP20",
+    "dimmable": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SS-002",
@@ -1761,7 +2279,15 @@
     "product/d/d/dd498f8afa45-diy-sockets-switches-002-03.webp",
     "product/b/e/bec2d03cc6c1-diy-sockets-switches-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "ip_rating": "IP65",
+    "dimmable": "Yes",
+    "unit_of_sale": "Pack of 10",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SS-003",
@@ -1779,7 +2305,15 @@
     "product/a/2/a20bc3e2f5f2-diy-sockets-switches-003-03.webp",
     "product/a/1/a11edfe38880-diy-sockets-switches-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Outdoor",
+    "ip_rating": "IP65",
+    "dimmable": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-SS-004",
@@ -1797,7 +2331,15 @@
     "product/b/0/b0a940c44e21-diy-sockets-switches-004-03.webp",
     "product/2/7/276b81acdac1-diy-sockets-switches-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor",
+    "ip_rating": "IP20",
+    "dimmable": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-SS-005",
@@ -1857,7 +2399,15 @@
      "images": [],
      "qty": 48
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor",
+    "ip_rating": "IP44",
+    "dimmable": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-SS-006",
@@ -1895,7 +2445,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "ip_rating": "IP65",
+    "dimmable": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-IL-001",
@@ -1914,7 +2472,15 @@
     "product/d/b/db708169a440-diy-indoor-lighting-001-04.webp"
    ],
    "position": 1,
-   "new": true
+   "new": true,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "ip_rating": "IP44",
+    "lamp_type": "Integrated LED",
+    "dimmable": "Yes",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-IL-002",
@@ -1932,7 +2498,15 @@
     "product/f/3/f31df1e93aab-diy-indoor-lighting-002-03.webp",
     "product/1/4/14662cbb1bd8-diy-indoor-lighting-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "ip_rating": "IP44",
+    "lamp_type": "Integrated LED",
+    "dimmable": "No",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-IL-003",
@@ -1950,7 +2524,15 @@
     "product/2/8/28fc65fb93f3-diy-indoor-lighting-003-03.webp",
     "product/0/6/060d336aa99e-diy-indoor-lighting-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "ip_rating": "IP20",
+    "lamp_type": "LED Bulb",
+    "dimmable": "Yes",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-IL-004",
@@ -1968,7 +2550,15 @@
     "product/2/9/2987f6e9dbf2-diy-indoor-lighting-004-03.webp",
     "product/2/d/2d97338ce3c8-diy-indoor-lighting-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "ip_rating": "IP20",
+    "lamp_type": "LED Bulb",
+    "dimmable": "No",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-IL-005",
@@ -2028,7 +2618,15 @@
      "images": [],
      "qty": 15
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "ip_rating": "IP20",
+    "lamp_type": "LED Bulb",
+    "dimmable": "No",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-IL-006",
@@ -2066,7 +2664,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Kitchen and Bathroom",
+    "ip_rating": "IP44",
+    "lamp_type": "LED Bulb",
+    "dimmable": "No",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-WL-001",
@@ -2085,7 +2691,16 @@
     "product/4/2/42cc80becd98-diy-work-lights-001-04.webp"
    ],
    "position": 1,
-   "special_price": 52.07
+   "special_price": 52.07,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "power_source": "Corded",
+    "ip_rating": "IP67",
+    "lamp_type": "Integrated LED",
+    "battery_included": "No",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-WL-002",
@@ -2103,7 +2718,16 @@
     "product/4/0/40f94dfb8053-diy-work-lights-002-03.webp",
     "product/b/e/bea97a3dfc8b-diy-work-lights-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "power_source": "Cordless",
+    "ip_rating": "IP65",
+    "lamp_type": "Halogen",
+    "battery_included": "No",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-WL-003",
@@ -2121,7 +2745,16 @@
     "product/2/4/24d044f4016f-diy-work-lights-003-03.webp",
     "product/a/4/a4ad3cba4b0d-diy-work-lights-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "power_source": "Cordless",
+    "ip_rating": "IP65",
+    "lamp_type": "Halogen",
+    "battery_included": "Yes",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-WL-004",
@@ -2139,7 +2772,16 @@
     "product/8/0/808389be0ccf-diy-work-lights-004-03.webp",
     "product/d/4/d4c9aa9ef50e-diy-work-lights-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "power_source": "Cordless",
+    "ip_rating": "IP65",
+    "lamp_type": "Integrated LED",
+    "battery_included": "No",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-WL-005",
@@ -2186,7 +2828,16 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Outdoor",
+    "power_source": "Cordless",
+    "ip_rating": "IP54",
+    "lamp_type": "Integrated LED",
+    "battery_included": "Yes",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-WL-006",
@@ -2246,7 +2897,16 @@
      "images": [],
      "qty": 48
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Outdoor",
+    "power_source": "Cordless",
+    "ip_rating": "IP65",
+    "lamp_type": "Halogen",
+    "battery_included": "No",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-D-001",
@@ -2265,7 +2925,15 @@
     "product/6/2/623124719a91-diy-decking-001-04.webp"
    ],
    "position": 1,
-   "special_price": 19.71
+   "special_price": 19.71,
+   "details": {
+    "professional_grade": "No",
+    "material": "Composite",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-D-002",
@@ -2283,7 +2951,15 @@
     "product/5/1/518225bd780e-diy-decking-002-03.webp",
     "product/c/4/c497294919cc-diy-decking-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "No",
+    "material": "Hardwood",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "Over 25 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-D-003",
@@ -2301,7 +2977,15 @@
     "product/7/0/702c8994fc26-diy-decking-003-03.webp",
     "product/6/4/641d3c15ca53-diy-decking-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "No",
+    "material": "Hardwood",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-D-004",
@@ -2319,7 +3003,15 @@
     "product/6/2/62ee09e5307d-diy-decking-004-03.webp",
     "product/0/2/02eb21e4be10-diy-decking-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Softwood",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Single",
+    "pack_weight": "10 to 25 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-D-005",
@@ -2379,7 +3071,15 @@
      "images": [],
      "qty": 16
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "material": "Hardwood",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "5 to 10 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-D-006",
@@ -2417,7 +3117,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Composite",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "10 to 25 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-HGT-001",
@@ -2435,7 +3143,15 @@
     "product/1/7/17e14daa2fba-diy-hand-garden-tools-001-03.webp",
     "product/c/d/cd91f3e66d8d-diy-hand-garden-tools-001-04.webp"
    ],
-   "position": 1
+   "position": 1,
+   "details": {
+    "professional_grade": "No",
+    "material": "Fibreglass",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "Under 1 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-HGT-002",
@@ -2453,7 +3169,15 @@
     "product/a/a/aa11a99c402d-diy-hand-garden-tools-002-03.webp",
     "product/3/0/3037897aac0c-diy-hand-garden-tools-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Steel",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-HGT-003",
@@ -2471,7 +3195,15 @@
     "product/f/9/f974b51f1eba-diy-hand-garden-tools-003-03.webp",
     "product/a/3/a3ddf3baaf07-diy-hand-garden-tools-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "No",
+    "material": "Aluminium",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-HGT-004",
@@ -2489,7 +3221,15 @@
     "product/3/2/326fc535cfaf-diy-hand-garden-tools-004-03.webp",
     "product/8/0/809edc227171-diy-hand-garden-tools-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Aluminium",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Single",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-HGT-005",
@@ -2536,7 +3276,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "material": "Steel",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "Under 1 kg",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-HGT-006",
@@ -2574,7 +3322,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "material": "Steel",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-SWP-001",
@@ -2593,7 +3349,15 @@
     "product/8/2/8249320a941b-diy-safety-workwear-ppe-001-04.webp"
    ],
    "position": 1,
-   "new": true
+   "new": true,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "water_resistant": "Yes",
+    "safety_standard": "EN 397",
+    "unit_of_sale": "Pack of 10",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SWP-002",
@@ -2611,7 +3375,15 @@
     "product/a/7/a78fc02a3532-diy-safety-workwear-ppe-002-03.webp",
     "product/6/0/60c93d0fed7c-diy-safety-workwear-ppe-002-04.webp"
    ],
-   "position": 2
+   "position": 2,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "water_resistant": "Yes",
+    "safety_standard": "EN 166",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SWP-003",
@@ -2629,7 +3401,15 @@
     "product/f/e/feb0e06433ee-diy-safety-workwear-ppe-003-03.webp",
     "product/d/8/d876f5887cd3-diy-safety-workwear-ppe-003-04.webp"
    ],
-   "position": 3
+   "position": 3,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "water_resistant": "Yes",
+    "safety_standard": "EN ISO 20471",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-SWP-004",
@@ -2647,7 +3427,15 @@
     "product/f/f/ff373c5b5cf5-diy-safety-workwear-ppe-004-03.webp",
     "product/a/6/a661a83a85f4-diy-safety-workwear-ppe-004-04.webp"
    ],
-   "position": 4
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Outdoor",
+    "water_resistant": "No",
+    "safety_standard": "EN 397",
+    "unit_of_sale": "Pack of 10",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-SWP-005",
@@ -2707,7 +3495,15 @@
      "images": [],
      "qty": 47
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "water_resistant": "Yes",
+    "safety_standard": "EN 397",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-SWP-006",
@@ -2745,7 +3541,15 @@
      ],
      "in_source": true
     }
-   ]
+   ],
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "water_resistant": "No",
+    "safety_standard": "EN 352",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SVC-001",
@@ -2776,7 +3580,16 @@
     "product/5/c/5cc0e32a6cdd-diy-cement-mortar-005-03.webp",
     "product/f/c/fcbb0910a4a7-diy-cement-mortar-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Foundations",
+    "indoor_outdoor": "Outdoor",
+    "drying_time": "4 to 24 hours",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pallet",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-CM-008",
@@ -2794,7 +3607,16 @@
     "product/3/5/3514e40b98ff-diy-cement-mortar-006-03.webp",
     "product/2/a/2a8555fcfe22-diy-cement-mortar-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Floors",
+    "indoor_outdoor": "Outdoor",
+    "drying_time": "Over 24 hours",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Bag",
+    "pack_weight": "10 to 25 kg"
+   }
   },
   {
    "sku": "HY-CM-009",
@@ -2812,7 +3634,16 @@
     "product/e/a/ea9e38cd2679-diy-cement-mortar-007-03.webp",
     "product/1/b/1beb36f9d8a5-diy-cement-mortar-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Foundations",
+    "indoor_outdoor": "Outdoor",
+    "drying_time": "4 to 24 hours",
+    "water_resistant": "No",
+    "unit_of_sale": "Pallet",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-CM-010",
@@ -2830,7 +3661,16 @@
     "product/f/7/f798a20e701e-diy-cement-mortar-008-03.webp",
     "product/a/7/a703a2bc449b-diy-cement-mortar-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Foundations",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "drying_time": "4 to 24 hours",
+    "water_resistant": "No",
+    "unit_of_sale": "Bag",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-CM-011",
@@ -2848,7 +3688,16 @@
     "product/0/e/0e0786e9f955-diy-cement-mortar-009-03.webp",
     "product/3/3/3306a1db0582-diy-cement-mortar-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "indoor_outdoor": "Outdoor",
+    "drying_time": "4 to 24 hours",
+    "water_resistant": "No",
+    "unit_of_sale": "Bag",
+    "pack_weight": "Over 25 kg"
+   }
   },
   {
    "sku": "HY-CM-012",
@@ -2866,7 +3715,16 @@
     "product/7/7/77ae9a92fb16-diy-cement-mortar-010-03.webp",
     "product/0/b/0b59b63ac4a2-diy-cement-mortar-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "drying_time": "4 to 24 hours",
+    "water_resistant": "No",
+    "unit_of_sale": "Bag",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-TSM-007",
@@ -2884,7 +3742,16 @@
     "product/2/4/240eef2c83e1-diy-timber-sheet-materials-005-03.webp",
     "product/5/7/578e566c0884-diy-timber-sheet-materials-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Floors",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "material": "Plywood",
+    "water_resistant": "Yes",
+    "fire_rating": "E",
+    "unit_of_sale": "Pack of 10"
+   }
   },
   {
    "sku": "HY-TSM-008",
@@ -2902,7 +3769,16 @@
     "product/0/a/0ab2feb35e16-diy-timber-sheet-materials-006-03.webp",
     "product/1/0/1012142112b3-diy-timber-sheet-materials-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Floors",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "material": "Hardwood",
+    "water_resistant": "No",
+    "fire_rating": "B",
+    "unit_of_sale": "Pack of 5"
+   }
   },
   {
    "sku": "HY-TSM-009",
@@ -2920,7 +3796,16 @@
     "product/f/9/f9afba33f1a0-diy-timber-sheet-materials-007-03.webp",
     "product/9/6/9665b75ec78d-diy-timber-sheet-materials-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Roofs",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "material": "Softwood",
+    "water_resistant": "Yes",
+    "fire_rating": "B",
+    "unit_of_sale": "Pack of 10"
+   }
   },
   {
    "sku": "HY-TSM-010",
@@ -2938,7 +3823,16 @@
     "product/3/5/35369253eadf-diy-timber-sheet-materials-008-03.webp",
     "product/d/2/d2f2ca283af2-diy-timber-sheet-materials-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Roofs",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "material": "Plywood",
+    "water_resistant": "No",
+    "fire_rating": "B",
+    "unit_of_sale": "Single"
+   }
   },
   {
    "sku": "HY-TSM-011",
@@ -2956,7 +3850,16 @@
     "product/d/a/dac144b4d9ef-diy-timber-sheet-materials-009-03.webp",
     "product/a/5/a5e422600f0a-diy-timber-sheet-materials-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Woodwork",
+    "indoor_outdoor": "Indoor",
+    "material": "Hardwood",
+    "water_resistant": "No",
+    "fire_rating": "B",
+    "unit_of_sale": "Pack of 10"
+   }
   },
   {
    "sku": "HY-TSM-012",
@@ -2974,7 +3877,16 @@
     "product/4/a/4a666a36a7ee-diy-timber-sheet-materials-010-03.webp",
     "product/1/0/104ed11d5791-diy-timber-sheet-materials-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Woodwork",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "material": "Plywood",
+    "water_resistant": "Yes",
+    "fire_rating": "E",
+    "unit_of_sale": "Pack of 5"
+   }
   },
   {
    "sku": "HY-I-007",
@@ -2992,7 +3904,15 @@
     "product/a/c/aceba8c71b1f-diy-insulation-005-03.webp",
     "product/9/f/9fd1145578aa-diy-insulation-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Walls",
+    "water_resistant": "Yes",
+    "fire_rating": "A2",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-I-008",
@@ -3010,7 +3930,15 @@
     "product/1/1/11042b44676d-diy-insulation-006-03.webp",
     "product/1/7/17862024d385-diy-insulation-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "water_resistant": "No",
+    "fire_rating": "A2",
+    "unit_of_sale": "Single",
+    "pack_weight": "10 to 25 kg"
+   }
   },
   {
    "sku": "HY-I-009",
@@ -3028,7 +3956,15 @@
     "product/9/5/955cfd1e8d28-diy-insulation-007-03.webp",
     "product/1/8/188242379b90-diy-insulation-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Floors",
+    "water_resistant": "No",
+    "fire_rating": "E",
+    "unit_of_sale": "Single",
+    "pack_weight": "1 to 5 kg"
+   }
   },
   {
    "sku": "HY-I-010",
@@ -3046,7 +3982,15 @@
     "product/2/4/24994d9f894e-diy-insulation-008-03.webp",
     "product/2/6/26afd71d5ac8-diy-insulation-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Floors",
+    "water_resistant": "Yes",
+    "fire_rating": "A2",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-I-011",
@@ -3064,7 +4008,15 @@
     "product/0/9/09b179a9acf3-diy-insulation-009-03.webp",
     "product/d/3/d3b95866dfd9-diy-insulation-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Roofs",
+    "water_resistant": "No",
+    "fire_rating": "A1",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg"
+   }
   },
   {
    "sku": "HY-I-012",
@@ -3082,7 +4034,15 @@
     "product/a/c/ac084f882ce9-diy-insulation-010-03.webp",
     "product/c/5/c52b8abd6157-diy-insulation-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Floors",
+    "water_resistant": "No",
+    "fire_rating": "E",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-CDD-007",
@@ -3100,7 +4060,16 @@
     "product/3/f/3f1603ea62e4-diy-cordless-drills-drivers-005-03.webp",
     "product/e/0/e04ab3ad88d9-diy-cordless-drills-drivers-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Cordless",
+    "suitable_for": "Masonry",
+    "battery_included": "Yes",
+    "case_included": "Yes",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-CDD-008",
@@ -3118,7 +4087,16 @@
     "product/e/f/efd12f6ad9fa-diy-cordless-drills-drivers-006-03.webp",
     "product/3/a/3a1434f58131-diy-cordless-drills-drivers-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Cordless",
+    "suitable_for": "Wood",
+    "battery_included": "Yes",
+    "case_included": "Yes",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-CDD-009",
@@ -3136,7 +4114,16 @@
     "product/9/c/9cb46032c4cd-diy-cordless-drills-drivers-007-03.webp",
     "product/d/a/da970869fcb8-diy-cordless-drills-drivers-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "suitable_for": "Multi-material",
+    "battery_included": "No",
+    "case_included": "No",
+    "pack_weight": "Under 1 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-CDD-010",
@@ -3154,7 +4141,16 @@
     "product/7/5/75ce0b987b5f-diy-cordless-drills-drivers-008-03.webp",
     "product/2/e/2e836279b3d8-diy-cordless-drills-drivers-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Cordless",
+    "suitable_for": "Metal",
+    "battery_included": "No",
+    "case_included": "No",
+    "pack_weight": "Under 1 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-CDD-011",
@@ -3172,7 +4168,16 @@
     "product/c/e/ce3f1df3201b-diy-cordless-drills-drivers-009-03.webp",
     "product/0/c/0c2572af7689-diy-cordless-drills-drivers-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Corded",
+    "suitable_for": "Multi-material",
+    "battery_included": "No",
+    "case_included": "No",
+    "pack_weight": "Under 1 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-CDD-012",
@@ -3190,7 +4195,16 @@
     "product/c/8/c810167dd4df-diy-cordless-drills-drivers-010-03.webp",
     "product/f/a/fa656fa73be0-diy-cordless-drills-drivers-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Cordless",
+    "suitable_for": "Multi-material",
+    "battery_included": "No",
+    "case_included": "Yes",
+    "pack_weight": "Under 1 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SCT-007",
@@ -3208,7 +4222,16 @@
     "product/9/b/9b6e2ac5ea51-diy-saws-cutting-tools-005-03.webp",
     "product/f/2/f2c918508ddf-diy-saws-cutting-tools-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "suitable_for": "Multi-material",
+    "battery_included": "No",
+    "case_included": "Yes",
+    "pack_weight": "5 to 10 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-SCT-008",
@@ -3226,7 +4249,16 @@
     "product/0/c/0ca304537099-diy-saws-cutting-tools-006-03.webp",
     "product/4/6/46c072521de3-diy-saws-cutting-tools-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Cordless",
+    "suitable_for": "Wood",
+    "battery_included": "No",
+    "case_included": "Yes",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-SCT-009",
@@ -3244,7 +4276,16 @@
     "product/6/6/665484e59db3-diy-saws-cutting-tools-007-03.webp",
     "product/d/c/dce75ba6f987-diy-saws-cutting-tools-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Cordless",
+    "suitable_for": "Multi-material",
+    "battery_included": "No",
+    "case_included": "Yes",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-SCT-010",
@@ -3262,7 +4303,16 @@
     "product/9/c/9ceaee585b6b-diy-saws-cutting-tools-008-03.webp",
     "product/d/b/db7ae0625bfe-diy-saws-cutting-tools-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Cordless",
+    "suitable_for": "Multi-material",
+    "battery_included": "Yes",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-SCT-011",
@@ -3280,7 +4330,16 @@
     "product/8/a/8a64ba11dfb5-diy-saws-cutting-tools-009-03.webp",
     "product/1/d/1dd5e93e5cb1-diy-saws-cutting-tools-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Cordless",
+    "suitable_for": "Plastic",
+    "battery_included": "No",
+    "case_included": "No",
+    "pack_weight": "5 to 10 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-SCT-012",
@@ -3298,7 +4357,16 @@
     "product/8/6/869680e44156-diy-saws-cutting-tools-010-03.webp",
     "product/1/5/156718435d13-diy-saws-cutting-tools-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Cordless",
+    "suitable_for": "Plastic",
+    "battery_included": "No",
+    "case_included": "Yes",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-HT-007",
@@ -3316,7 +4384,15 @@
     "product/5/9/59ee5ee1b148-diy-hand-tools-005-03.webp",
     "product/9/5/955cf8d3f584-diy-hand-tools-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Steel",
+    "suitable_for": "Wood",
+    "case_included": "Yes",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-HT-008",
@@ -3334,7 +4410,15 @@
     "product/9/e/9eaf43e04fb4-diy-hand-tools-006-03.webp",
     "product/9/9/99bf72cd7960-diy-hand-tools-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Fibreglass",
+    "suitable_for": "Metal",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-HT-009",
@@ -3352,7 +4436,15 @@
     "product/a/b/ab8f461fe2bd-diy-hand-tools-007-03.webp",
     "product/c/8/c8e260a960a0-diy-hand-tools-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "No",
+    "material": "Steel",
+    "suitable_for": "Multi-material",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-HT-010",
@@ -3370,7 +4462,15 @@
     "product/2/5/25de25ac1434-diy-hand-tools-008-03.webp",
     "product/c/4/c4aabfb32471-diy-hand-tools-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Steel",
+    "suitable_for": "Wood",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-HT-011",
@@ -3388,7 +4488,15 @@
     "product/6/8/6852605fa0a3-diy-hand-tools-009-03.webp",
     "product/1/e/1e6a226e0580-diy-hand-tools-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "No",
+    "material": "Chrome Vanadium",
+    "suitable_for": "Metal",
+    "case_included": "No",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-HT-012",
@@ -3406,7 +4514,15 @@
     "product/7/b/7b0877d582e5-diy-hand-tools-010-03.webp",
     "product/3/a/3a5e90fb7c84-diy-hand-tools-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Fibreglass",
+    "suitable_for": "Wood",
+    "case_included": "Yes",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-ML-007",
@@ -3424,7 +4540,15 @@
     "product/1/a/1a0f868284b8-diy-measuring-layout-005-03.webp",
     "product/0/5/0503794f6dd3-diy-measuring-layout-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor",
+    "power_source": "Manual",
+    "material": "Plastic",
+    "case_included": "No",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-ML-008",
@@ -3442,7 +4566,15 @@
     "product/6/6/6628c76eeb7e-diy-measuring-layout-006-03.webp",
     "product/d/b/dbd9b3247d1b-diy-measuring-layout-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor",
+    "power_source": "Cordless",
+    "material": "Plastic",
+    "case_included": "Yes",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-ML-009",
@@ -3460,7 +4592,15 @@
     "product/a/7/a77f43ebeb3e-diy-measuring-layout-007-03.webp",
     "product/1/7/176097ab6059-diy-measuring-layout-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "power_source": "Manual",
+    "material": "Steel",
+    "case_included": "No",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-ML-010",
@@ -3478,7 +4618,15 @@
     "product/d/c/dc9baf366c86-diy-measuring-layout-008-03.webp",
     "product/7/8/784f1e694db7-diy-measuring-layout-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor",
+    "power_source": "Manual",
+    "material": "Steel",
+    "case_included": "Yes",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-ML-011",
@@ -3496,7 +4644,15 @@
     "product/8/3/83ce5b5b6853-diy-measuring-layout-009-03.webp",
     "product/f/6/f68211814e03-diy-measuring-layout-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor",
+    "power_source": "Manual",
+    "material": "Plastic",
+    "case_included": "Yes",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-ML-012",
@@ -3514,7 +4670,15 @@
     "product/0/8/08b610ecc7e1-diy-measuring-layout-010-03.webp",
     "product/c/4/c40ab63765c4-diy-measuring-layout-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "power_source": "Manual",
+    "material": "Aluminium",
+    "case_included": "Yes",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-IWP-007",
@@ -3532,7 +4696,16 @@
     "product/d/5/d547a43f9615-diy-interior-wall-paint-005-03.webp",
     "product/6/9/69cd181d2de5-diy-interior-wall-paint-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "finish": "Eggshell",
+    "coverage": "50 to 100 m²",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "Yes",
+    "pack_weight": "10 to 25 kg"
+   }
   },
   {
    "sku": "HY-IWP-008",
@@ -3550,7 +4723,16 @@
     "product/9/f/9f2926a8ae48-diy-interior-wall-paint-006-03.webp",
     "product/f/e/feb75c01f18b-diy-interior-wall-paint-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "finish": "Silk",
+    "coverage": "Over 100 m²",
+    "drying_time": "Under 1 hour",
+    "water_resistant": "Yes",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-IWP-009",
@@ -3568,7 +4750,16 @@
     "product/4/d/4dd28686ef1b-diy-interior-wall-paint-007-03.webp",
     "product/2/a/2a6c76ac9751-diy-interior-wall-paint-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "finish": "Matt",
+    "coverage": "Over 100 m²",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "Yes",
+    "pack_weight": "5 to 10 kg"
+   }
   },
   {
    "sku": "HY-IWP-010",
@@ -3586,7 +4777,16 @@
     "product/1/c/1cf1eba1b4d6-diy-interior-wall-paint-008-03.webp",
     "product/8/a/8a158b6feb2f-diy-interior-wall-paint-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Ceilings",
+    "finish": "Silk",
+    "coverage": "15 to 50 m²",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "Yes",
+    "pack_weight": "1 to 5 kg"
+   }
   },
   {
    "sku": "HY-IWP-011",
@@ -3604,7 +4804,16 @@
     "product/5/4/54d0637e7f2f-diy-interior-wall-paint-009-03.webp",
     "product/e/6/e61ab93306fd-diy-interior-wall-paint-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Ceilings",
+    "finish": "Eggshell",
+    "coverage": "50 to 100 m²",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "No",
+    "pack_weight": "10 to 25 kg"
+   }
   },
   {
    "sku": "HY-IWP-012",
@@ -3622,7 +4831,16 @@
     "product/8/e/8ee984597bb9-diy-interior-wall-paint-010-03.webp",
     "product/5/0/5042fea1cc76-diy-interior-wall-paint-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Ceilings",
+    "finish": "Silk",
+    "coverage": "Over 100 m²",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "Yes",
+    "pack_weight": "10 to 25 kg"
+   }
   },
   {
    "sku": "HY-SA-007",
@@ -3640,7 +4858,15 @@
     "product/4/0/408e0b4b280c-diy-sealants-adhesives-005-03.webp",
     "product/7/2/72c8875bb929-diy-sealants-adhesives-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Woodwork",
+    "indoor_outdoor": "Indoor",
+    "suitable_for": "Wood",
+    "drying_time": "4 to 24 hours",
+    "water_resistant": "Yes"
+   }
   },
   {
    "sku": "HY-SA-008",
@@ -3658,7 +4884,15 @@
     "product/e/f/ef4d3f82a78c-diy-sealants-adhesives-006-03.webp",
     "product/9/6/96196b4ff025-diy-sealants-adhesives-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Floors",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "suitable_for": "Wood",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "No"
+   }
   },
   {
    "sku": "HY-SA-009",
@@ -3676,7 +4910,15 @@
     "product/1/a/1a3eaf670808-diy-sealants-adhesives-007-03.webp",
     "product/b/2/b28c68f43480-diy-sealants-adhesives-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "suitable_for": "Wood",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "Yes"
+   }
   },
   {
    "sku": "HY-SA-010",
@@ -3694,7 +4936,15 @@
     "product/9/0/90f6e5895a1f-diy-sealants-adhesives-008-03.webp",
     "product/e/6/e6e387e69bc9-diy-sealants-adhesives-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Woodwork",
+    "indoor_outdoor": "Indoor",
+    "suitable_for": "Tiles",
+    "drying_time": "4 to 24 hours",
+    "water_resistant": "No"
+   }
   },
   {
    "sku": "HY-SA-011",
@@ -3712,7 +4962,15 @@
     "product/3/9/39e2e0d143aa-diy-sealants-adhesives-009-03.webp",
     "product/d/d/ddb9c13a74a6-diy-sealants-adhesives-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "suitable_for": "Multi-material",
+    "drying_time": "1 to 4 hours",
+    "water_resistant": "No"
+   }
   },
   {
    "sku": "HY-SA-012",
@@ -3730,7 +4988,15 @@
     "product/d/f/df4efe8cbfdb-diy-sealants-adhesives-010-03.webp",
     "product/0/d/0dcf0516a613-diy-sealants-adhesives-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "suitable_for": "Wood",
+    "drying_time": "Over 24 hours",
+    "water_resistant": "Yes"
+   }
   },
   {
    "sku": "HY-PT-007",
@@ -3748,7 +5014,15 @@
     "product/5/4/54380d2e53ab-diy-painting-tools-005-03.webp",
     "product/0/0/00484126d2d0-diy-painting-tools-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "material": "Microfibre",
+    "finish": "Matt",
+    "unit_of_sale": "Single",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-PT-008",
@@ -3766,7 +5040,15 @@
     "product/0/c/0cfa659eda83-diy-painting-tools-006-03.webp",
     "product/1/8/189089c0c3fe-diy-painting-tools-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Woodwork",
+    "material": "Plastic",
+    "finish": "Satin",
+    "unit_of_sale": "Single",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-PT-009",
@@ -3784,7 +5066,15 @@
     "product/c/0/c0cf26a7e2dc-diy-painting-tools-007-03.webp",
     "product/6/3/63b255b8da36-diy-painting-tools-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "material": "Microfibre",
+    "finish": "Matt",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-PT-010",
@@ -3802,7 +5092,15 @@
     "product/8/6/8656f773a88d-diy-painting-tools-008-03.webp",
     "product/3/e/3ed6fbb2fecb-diy-painting-tools-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Ceilings",
+    "material": "Plastic",
+    "finish": "Gloss",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-PT-011",
@@ -3820,7 +5118,15 @@
     "product/e/f/effcb170c880-diy-painting-tools-009-03.webp",
     "product/f/5/f5a86d756ba7-diy-painting-tools-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Woodwork",
+    "material": "Microfibre",
+    "finish": "Gloss",
+    "unit_of_sale": "Single",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-PT-012",
@@ -3838,7 +5144,15 @@
     "product/2/c/2c7992714e12-diy-painting-tools-010-03.webp",
     "product/f/7/f7f94bd986b0-diy-painting-tools-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Ceilings",
+    "material": "Synthetic Bristle",
+    "finish": "Gloss",
+    "unit_of_sale": "Single",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-SS-007",
@@ -3856,7 +5170,15 @@
     "product/0/8/083862251ae8-diy-sockets-switches-005-03.webp",
     "product/6/7/67cca2b1a58f-diy-sockets-switches-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor",
+    "ip_rating": "IP44",
+    "dimmable": "No",
+    "unit_of_sale": "Pack of 10",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SS-008",
@@ -3874,7 +5196,15 @@
     "product/3/2/32ef6530d64d-diy-sockets-switches-006-03.webp",
     "product/a/4/a4525391fd9d-diy-sockets-switches-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Outdoor",
+    "ip_rating": "IP65",
+    "dimmable": "No",
+    "unit_of_sale": "Pack of 10",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-SS-009",
@@ -3892,7 +5222,15 @@
     "product/b/9/b9aeb96c20ab-diy-sockets-switches-007-03.webp",
     "product/8/2/826107f7a705-diy-sockets-switches-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor",
+    "ip_rating": "IP20",
+    "dimmable": "Yes",
+    "unit_of_sale": "Single",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SS-010",
@@ -3910,7 +5248,15 @@
     "product/a/c/aca4054d0b43-diy-sockets-switches-008-03.webp",
     "product/b/6/b6780062a9c8-diy-sockets-switches-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Indoor",
+    "ip_rating": "IP44",
+    "dimmable": "No",
+    "unit_of_sale": "Single",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SS-011",
@@ -3928,7 +5274,15 @@
     "product/8/a/8a1206b05497-diy-sockets-switches-009-03.webp",
     "product/1/c/1ca9e0cd9fb7-diy-sockets-switches-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Outdoor",
+    "ip_rating": "IP65",
+    "dimmable": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-SS-012",
@@ -3946,7 +5300,15 @@
     "product/8/a/8a7f3ed32785-diy-sockets-switches-010-03.webp",
     "product/f/c/fc4191f5214c-diy-sockets-switches-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "ip_rating": "IP65",
+    "dimmable": "No",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-IL-007",
@@ -3964,7 +5326,15 @@
     "product/5/4/54e9cecdcb0a-diy-indoor-lighting-005-03.webp",
     "product/b/3/b353abea42b7-diy-indoor-lighting-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Walls",
+    "ip_rating": "IP44",
+    "lamp_type": "Integrated LED",
+    "dimmable": "Yes",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-IL-008",
@@ -3982,7 +5352,15 @@
     "product/e/f/ef94deac5bca-diy-indoor-lighting-006-03.webp",
     "product/4/2/42bffa63bf90-diy-indoor-lighting-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Walls",
+    "ip_rating": "IP20",
+    "lamp_type": "Integrated LED",
+    "dimmable": "Yes",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-IL-009",
@@ -4000,7 +5378,15 @@
     "product/3/d/3df360b58efd-diy-indoor-lighting-007-03.webp",
     "product/b/2/b217470d409e-diy-indoor-lighting-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Kitchen and Bathroom",
+    "ip_rating": "IP44",
+    "lamp_type": "LED Bulb",
+    "dimmable": "No",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-IL-010",
@@ -4018,7 +5404,15 @@
     "product/3/4/346053eb17e4-diy-indoor-lighting-008-03.webp",
     "product/3/9/399a60e8206d-diy-indoor-lighting-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "No",
+    "project_area": "Kitchen and Bathroom",
+    "ip_rating": "IP44",
+    "lamp_type": "LED Bulb",
+    "dimmable": "No",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-IL-011",
@@ -4036,7 +5430,15 @@
     "product/4/8/4879b825dc1e-diy-indoor-lighting-009-03.webp",
     "product/1/5/15b3fbcf2d35-diy-indoor-lighting-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Walls",
+    "ip_rating": "IP44",
+    "lamp_type": "Integrated LED",
+    "dimmable": "Yes",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-IL-012",
@@ -4054,7 +5456,15 @@
     "product/7/f/7f3f1494ac46-diy-indoor-lighting-010-03.webp",
     "product/9/d/9dbaf2f853c6-diy-indoor-lighting-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "Yes",
+    "project_area": "Walls",
+    "ip_rating": "IP44",
+    "lamp_type": "Integrated LED",
+    "dimmable": "No",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-WL-007",
@@ -4072,7 +5482,16 @@
     "product/3/8/384f60f84325-diy-work-lights-005-03.webp",
     "product/7/b/7be0f01e740d-diy-work-lights-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Outdoor",
+    "power_source": "Cordless",
+    "ip_rating": "IP67",
+    "lamp_type": "Halogen",
+    "battery_included": "No",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-WL-008",
@@ -4090,7 +5509,16 @@
     "product/4/3/43302476ae4b-diy-work-lights-006-03.webp",
     "product/f/6/f685bd6b2a75-diy-work-lights-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "power_source": "Corded",
+    "ip_rating": "IP54",
+    "lamp_type": "Halogen",
+    "battery_included": "No",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-WL-009",
@@ -4108,7 +5536,16 @@
     "product/5/3/53491c54c51f-diy-work-lights-007-03.webp",
     "product/e/b/ebb051b4d92f-diy-work-lights-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "power_source": "Cordless",
+    "ip_rating": "IP67",
+    "lamp_type": "Halogen",
+    "battery_included": "Yes",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-WL-010",
@@ -4126,7 +5563,16 @@
     "product/4/f/4fc88b4c1e7f-diy-work-lights-008-03.webp",
     "product/1/b/1b09d3fae0cd-diy-work-lights-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Outdoor",
+    "power_source": "Corded",
+    "ip_rating": "IP65",
+    "lamp_type": "Halogen",
+    "battery_included": "No",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-WL-011",
@@ -4144,7 +5590,16 @@
     "product/e/b/eba8f28f5772-diy-work-lights-009-03.webp",
     "product/6/a/6adfe488c433-diy-work-lights-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Outdoor",
+    "power_source": "Cordless",
+    "ip_rating": "IP65",
+    "lamp_type": "Halogen",
+    "battery_included": "Yes",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-WL-012",
@@ -4162,7 +5617,16 @@
     "product/d/e/de04e44b1e32-diy-work-lights-010-03.webp",
     "product/0/8/0891830ba166-diy-work-lights-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "Yes",
+    "indoor_outdoor": "Outdoor",
+    "power_source": "Cordless",
+    "ip_rating": "IP65",
+    "lamp_type": "Integrated LED",
+    "battery_included": "Yes",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-D-007",
@@ -4180,7 +5644,15 @@
     "product/f/c/fc8034236ebb-diy-decking-005-03.webp",
     "product/4/e/4e01150d7f06-diy-decking-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "No",
+    "material": "Hardwood",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Single",
+    "pack_weight": "Over 25 kg",
+    "warranty": "3 Years"
+   }
   },
   {
    "sku": "HY-D-008",
@@ -4198,7 +5670,15 @@
     "product/b/e/bea73f599759-diy-decking-006-03.webp",
     "product/a/2/a2ded09d445d-diy-decking-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "material": "Hardwood",
+    "water_resistant": "No",
+    "unit_of_sale": "Single",
+    "pack_weight": "5 to 10 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-D-009",
@@ -4216,7 +5696,15 @@
     "product/a/3/a3e7b4e9ac3a-diy-decking-007-03.webp",
     "product/7/e/7e75baf2d6b4-diy-decking-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "No",
+    "material": "Composite",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "5 to 10 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-D-010",
@@ -4234,7 +5722,15 @@
     "product/a/d/ad9d175f57c1-diy-decking-008-03.webp",
     "product/4/c/4c3b32e773d8-diy-decking-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "No",
+    "material": "Softwood",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Single",
+    "pack_weight": "5 to 10 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-D-011",
@@ -4252,7 +5748,15 @@
     "product/0/e/0e32ac050181-diy-decking-009-03.webp",
     "product/c/d/cd028ef4782f-diy-decking-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Hardwood",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-D-012",
@@ -4270,7 +5774,15 @@
     "product/c/8/c8b70075957a-diy-decking-010-03.webp",
     "product/1/c/1ca6927441bc-diy-decking-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Composite",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "Over 25 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-HGT-007",
@@ -4288,7 +5800,15 @@
     "product/7/8/78cb73ccc7fc-diy-hand-garden-tools-005-03.webp",
     "product/0/5/0559e5d7ff4f-diy-hand-garden-tools-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "No",
+    "material": "Steel",
+    "water_resistant": "No",
+    "unit_of_sale": "Single",
+    "pack_weight": "Under 1 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-HGT-008",
@@ -4306,7 +5826,15 @@
     "product/8/2/82ed6ddbd708-diy-hand-garden-tools-006-03.webp",
     "product/3/2/328f75bd7fba-diy-hand-garden-tools-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "material": "Fibreglass",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-HGT-009",
@@ -4324,7 +5852,15 @@
     "product/6/5/659881536f95-diy-hand-garden-tools-007-03.webp",
     "product/a/0/a083216f5f47-diy-hand-garden-tools-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Aluminium",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
   },
   {
    "sku": "HY-HGT-010",
@@ -4342,7 +5878,15 @@
     "product/a/c/ac56a43a1228-diy-hand-garden-tools-008-03.webp",
     "product/8/0/809d20139bbe-diy-hand-garden-tools-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "No",
+    "material": "Fibreglass",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-HGT-011",
@@ -4360,7 +5904,15 @@
     "product/9/e/9efd3e1c9553-diy-hand-garden-tools-009-03.webp",
     "product/9/b/9b3815d2bda4-diy-hand-garden-tools-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Steel",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Single",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-HGT-012",
@@ -4378,7 +5930,15 @@
     "product/1/5/15cef82aeb36-diy-hand-garden-tools-010-03.webp",
     "product/6/3/63b476eabe6e-diy-hand-garden-tools-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "material": "Aluminium",
+    "water_resistant": "Yes",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-SWP-007",
@@ -4396,7 +5956,15 @@
     "product/5/6/5647b1dccd12-diy-safety-workwear-ppe-005-03.webp",
     "product/3/1/311bdb872e0d-diy-safety-workwear-ppe-005-04.webp"
    ],
-   "position": 7
+   "position": 7,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "water_resistant": "No",
+    "safety_standard": "EN ISO 20345",
+    "unit_of_sale": "Pack of 10",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-SWP-008",
@@ -4414,7 +5982,15 @@
     "product/b/7/b7ebc004eba2-diy-safety-workwear-ppe-006-03.webp",
     "product/9/9/99097743567c-diy-safety-workwear-ppe-006-04.webp"
    ],
-   "position": 8
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "water_resistant": "No",
+    "safety_standard": "EN 397",
+    "unit_of_sale": "Pack of 5",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SWP-009",
@@ -4432,7 +6008,15 @@
     "product/1/a/1a85173f6cd0-diy-safety-workwear-ppe-007-03.webp",
     "product/8/f/8fc4eaa91120-diy-safety-workwear-ppe-007-04.webp"
    ],
-   "position": 9
+   "position": 9,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "water_resistant": "No",
+    "safety_standard": "EN ISO 20471",
+    "unit_of_sale": "Pack of 10",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SWP-010",
@@ -4450,7 +6034,15 @@
     "product/c/3/c38de80ea88d-diy-safety-workwear-ppe-008-03.webp",
     "product/8/6/865a854e892d-diy-safety-workwear-ppe-008-04.webp"
    ],
-   "position": 10
+   "position": 10,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Indoor and Outdoor",
+    "water_resistant": "Yes",
+    "safety_standard": "EN 166",
+    "unit_of_sale": "Pack of 10",
+    "warranty": "2 Years"
+   }
   },
   {
    "sku": "HY-SWP-011",
@@ -4468,7 +6060,15 @@
     "product/f/b/fbc66454f73e-diy-safety-workwear-ppe-009-03.webp",
     "product/d/f/df9db1405dc4-diy-safety-workwear-ppe-009-04.webp"
    ],
-   "position": 11
+   "position": 11,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "water_resistant": "No",
+    "safety_standard": "EN ISO 20471",
+    "unit_of_sale": "Pack of 10",
+    "warranty": "1 Year"
+   }
   },
   {
    "sku": "HY-SWP-012",
@@ -4486,7 +6086,15 @@
     "product/b/e/be462add60cd-diy-safety-workwear-ppe-010-03.webp",
     "product/0/2/027263c70044-diy-safety-workwear-ppe-010-04.webp"
    ],
-   "position": 12
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "indoor_outdoor": "Outdoor",
+    "water_resistant": "No",
+    "safety_standard": "EN 352",
+    "unit_of_sale": "Pack of 10",
+    "warranty": "1 Year"
+   }
   }
  ]
 }

@@ -194,7 +194,8 @@ class ContentSource
     }
 
     /**
-     * Select attributes the catalog uses, with every option the products need.
+     * Select attributes the catalog uses, with every option the products need. The product details
+     * (details.json) are filterable and follow brand in the sidebar, in their declared order.
      *
      * @return array<string, mixed>
      */
@@ -220,6 +221,17 @@ class ContentSource
                 'filterable' => 1,
             ];
         }
+        foreach ($this->details() as $index => $detail) {
+            $definitions[] = [
+                'code' => $detail['code'],
+                'label' => $detail['label'],
+                'input' => 'select',
+                'options' => $detail['options'],
+                'filterable' => 1,
+                'position' => 10 * ($index + 1),
+                'extend' => true,
+            ];
+        }
 
         return [
             'definitions' => $definitions,
@@ -229,6 +241,37 @@ class ContentSource
                 'attributes' => array_column($definitions, 'code'),
             ],
         ];
+    }
+
+    /**
+     * details.json attributes, each checked against the values the products give it.
+     *
+     * @return array<int, array{code: string, label: string, options: string[]}>
+     */
+    public function details(): array
+    {
+        $details = [];
+        foreach ((array) $this->json('catalog/details.json')['attributes'] as $attribute) {
+            $details[(string) $attribute['code']] = [
+                'code' => (string) $attribute['code'],
+                'label' => (string) $attribute['label'],
+                'options' => array_map('strval', (array) $attribute['options']),
+            ];
+        }
+        foreach ($this->products() as $product) {
+            foreach ((array) ($product['details'] ?? []) as $code => $value) {
+                if (!in_array((string) $value, $details[$code]['options'] ?? [], true)) {
+                    throw new \UnexpectedValueException(sprintf(
+                        'Product %s: "%s" is not an option of detail "%s" in details.json.',
+                        $product['sku'],
+                        $value,
+                        $code
+                    ));
+                }
+            }
+        }
+
+        return array_values($details);
     }
 
     /**
@@ -313,7 +356,7 @@ class ContentSource
                 'visibility' => self::VISIBLE,
                 'url_key' => $this->slug((string) $product['name']),
                 'manage_stock' => '1',
-                'additional_attributes' => 'brand=' . $product['brand'],
+                'additional_attributes' => $this->additionalAttributes($product),
                 'base_image' => $image,
                 'small_image' => $image,
                 'thumbnail_image' => $image,
@@ -390,7 +433,7 @@ class ContentSource
      */
     private function variantRow(array $base, array $product, array $variant): array
     {
-        $attributes = ['brand=' . $product['brand']];
+        $attributes = [$this->additionalAttributes($product)];
         foreach ($variant['attributes'] as $code => $value) {
             $attributes[] = $code . '=' . $value;
         }
@@ -480,6 +523,22 @@ class ContentSource
             'manage_stock' => '1',
             'additional_attributes' => 'brand=' . $parent['brand'],
         ];
+    }
+
+    /**
+     * additional_attributes value for a product: its brand and its details.
+     *
+     * @param array<string, mixed> $product
+     * @return string
+     */
+    private function additionalAttributes(array $product): string
+    {
+        $pairs = ['brand=' . $product['brand']];
+        foreach ((array) ($product['details'] ?? []) as $code => $value) {
+            $pairs[] = $code . '=' . $value;
+        }
+
+        return implode(',', $pairs);
     }
 
     /**
