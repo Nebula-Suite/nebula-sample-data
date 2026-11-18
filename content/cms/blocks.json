@@ -83,6 +83,12 @@
       "title": "Category intro: Electrical and lighting",
       "is_active": true,
       "content_file": "blocks/category-electrical-lighting.html"
+    },
+    {
+      "identifier": "sample-pdp-trust",
+      "title": "Product page: delivery, returns and help",
+      "is_active": true,
+      "content_file": "blocks/pdp-trust.html"
     }
   ]
 }

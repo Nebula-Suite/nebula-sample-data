@@ -14,7 +14,9 @@
         "web/default/cms_no_route": "sample-no-route",
         "nebula_nft/home/theme_sections": "hide",
         "nebula_nft/catalog/subcategory_nav": "1",
-        "nebula_nft/catalog/bottom_block": "sample-category-bottom"
+        "nebula_nft/catalog/bottom_block": "sample-category-bottom",
+        "nebula_nft/catalog/in_stock_text": "Available to order",
+        "nebula_nft/catalog/brand_line_attribute": "brand"
     },
     "currency": {
         "base": "EUR",
