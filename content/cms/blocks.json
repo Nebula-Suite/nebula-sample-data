@@ -49,6 +49,12 @@
       "content_file": "blocks/cookie-notice.html"
     },
     {
+      "identifier": "sample-category-bottom",
+      "title": "Category footer: checklist and next steps",
+      "is_active": true,
+      "content_file": "blocks/category-bottom.html"
+    },
+    {
       "identifier": "sample-category-tools-workshop",
       "title": "Category intro: Tools and workshop",
       "is_active": true,

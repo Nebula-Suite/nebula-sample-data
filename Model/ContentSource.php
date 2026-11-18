@@ -217,7 +217,7 @@ class ContentSource
                 'label' => ucwords(str_replace('_', ' ', $code)),
                 'input' => 'select',
                 'options' => array_keys($values),
-                'filterable' => $code === 'brand' ? 1 : 0,
+                'filterable' => 1,
             ];
         }
 
@@ -429,6 +429,8 @@ class ContentSource
                 'product_type' => 'grouped',
                 'price' => '',
                 'special_price' => '',
+                'qty' => '0',
+                'is_in_stock' => '1',
                 'associated_skus' => implode(',', array_map(static fn (string $sku): string => $sku . '=1', $skus)),
             ];
         }
@@ -442,6 +444,8 @@ class ContentSource
             'product_type' => 'bundle',
             'price' => '',
             'special_price' => '',
+            'qty' => '0',
+            'is_in_stock' => '1',
             'bundle_price_type' => 'dynamic',
             'bundle_sku_type' => 'dynamic',
             'bundle_price_view' => 'Price range',
