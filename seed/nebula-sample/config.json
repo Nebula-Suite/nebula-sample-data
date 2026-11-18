@@ -11,7 +11,8 @@
         "catalog/frontend/grid_per_page": "12",
         "catalog/frontend/grid_per_page_values": "12,24,36",
         "web/default/cms_home_page": "sample-home",
-        "web/default/cms_no_route": "sample-no-route"
+        "web/default/cms_no_route": "sample-no-route",
+        "nebula_nft/home/theme_sections": "hide"
     },
     "currency": {
         "base": "EUR",
