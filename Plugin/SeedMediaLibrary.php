@@ -10,6 +10,7 @@ use Magento\MediaGalleryApi\Api\Data\AssetInterfaceFactory;
 use Magento\MediaGalleryApi\Api\GetAssetsByPathsInterface;
 use Magento\MediaGalleryApi\Api\SaveAssetsInterface;
 use Nebula\SampleData\Model\ContentSource;
+use Nebula\SampleData\Model\FileSync;
 use Nebula\SampleData\Model\ProfileMaterializer;
 use Siteation\Seed\Model\Generator\CmsGenerator;
 use Siteation\Seed\Model\Run\RunContext;
@@ -47,15 +48,20 @@ class SeedMediaLibrary
 
         $media = $this->filesystem->getDirectoryWrite(DirectoryList::MEDIA);
         $created = 0;
+        $refreshed = 0;
         foreach ((array) $this->content->json('media/slots.json')['slots'] as $slot) {
             $relative = ContentSource::MEDIA_DIR . '/' . $slot['slot'] . '.webp';
             $source = $this->content->assetsDir() . '/media/' . $slot['slot'] . '.webp';
-            if (!is_file($source) || $this->tracker->findEntityId($profile, EntityTracker::TYPE_MEDIA_ASSET, $relative) !== null) {
+            if (!is_file($source)) {
                 continue;
             }
 
-            $media->create(ContentSource::MEDIA_DIR);
-            $media->getDriver()->copy($source, $media->getAbsolutePath($relative));
+            $replaced = FileSync::copy($source, $media->getAbsolutePath($relative));
+            if ($this->tracker->findEntityId($profile, EntityTracker::TYPE_MEDIA_ASSET, $relative) !== null) {
+                $refreshed += $replaced ? 1 : 0;
+                continue;
+            }
+
             $this->saveAssets->execute([$this->assetFactory->create([
                 'path' => $relative,
                 'title' => (string) $slot['slot'],
@@ -70,7 +76,7 @@ class SeedMediaLibrary
             $this->tracker->record($context->runId, $profile, EntityTracker::TYPE_MEDIA_ASSET, (string) $assetId, $relative);
             $created++;
         }
-        $output->writeln(sprintf('  <info>Sample media library: %d image(s) registered.</info>', $created));
+        $output->writeln(sprintf('  <info>Sample media library: %d image(s) registered, %d refreshed.</info>', $created, $refreshed));
 
         return null;
     }

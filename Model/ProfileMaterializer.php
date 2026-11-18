@@ -79,10 +79,7 @@ class ProfileMaterializer
             throw new \RuntimeException(sprintf('Cannot create %s.', $target));
         }
         foreach (glob($this->content->assetsDir() . '/products/*.webp') ?: [] as $file) {
-            $copy = $target . '/' . basename($file);
-            if (!is_file($copy)) {
-                copy($file, $copy);
-            }
+            FileSync::copy($file, $target . '/' . basename($file));
         }
     }
 
