@@ -1,0 +1,31 @@
+{
+    "name": "nebula/sample-data",
+    "description": "Hollin Yard Supply sample data for Nebula Free: a magento2-seed profile, labels, landing pages and install commands.",
+    "type": "magento2-module",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Qoliber",
+            "homepage": "https://qoliber.com"
+        },
+        {
+            "name": "Siteation",
+            "homepage": "https://siteation.dev"
+        }
+    ],
+    "require": {
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+        "nebula/module-landing-page": "^1.0",
+        "nebula/module-product-label": "^1.0",
+        "nebula/sample-theme": "self.version",
+        "siteation/magento2-seed": ">=1.1.x-dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nebula\\SampleData\\": ""
+        },
+        "files": [
+            "registration.php"
+        ]
+    }
+}

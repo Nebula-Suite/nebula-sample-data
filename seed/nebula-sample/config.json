@@ -1,0 +1,22 @@
+{
+    "values": {
+        "general/store_information/name": "Hollin Yard Supply",
+        "general/store_information/hours": "Mon to Fri 07:00 to 17:30, Sat 08:00 to 12:00",
+        "design/head/default_title": "Hollin Yard Supply",
+        "design/head/default_description": "Power tools, hand tools, building materials, workwear and fixings. Order by 3 pm for next working day delivery.",
+        "design/footer/copyright": "Hollin Yard Supply is a fictional company used as sample content.",
+        "payment/banktransfer/active": "1",
+        "payment/cashondelivery/active": "1",
+        "payment/checkmo/active": "1",
+        "catalog/frontend/grid_per_page": "12",
+        "catalog/frontend/grid_per_page_values": "12,24,36",
+        "web/default/cms_home_page": "sample-home",
+        "web/default/cms_no_route": "sample-no-route"
+    },
+    "currency": {
+        "base": "EUR",
+        "default": "EUR",
+        "allow": ["EUR", "GBP"],
+        "rates": {"EUR": {"GBP": 0.86}}
+    }
+}

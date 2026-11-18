@@ -1,0 +1,2764 @@
+{
+ "note": "Engine neutral product list. images are the source products.csv image paths (Magento import paths inside the Construction media archive), first one is the base image. Names and copy are original; source_sku traces the structure and specs. No images, only slot names. variants are configurable children, components are bundle or grouped members (not visible individually). position is the order inside the category.",
+ "products": [
+  {
+   "sku": "HY-CM-001",
+   "source_sku": "DIY-CEMENT-MORTAR-001",
+   "type": "simple",
+   "category": "building-materials/cement-mortar",
+   "name": "Hollin Trade Cement And Mortar Mix 15.2 L",
+   "brand": "Hollin",
+   "short_description": "Built for bricklaying, rendering and small concrete repairs, this cement and mortar mix is easy to handle and simple to store. Specification: 15.2 L.",
+   "price": 12.15,
+   "qty": 66,
+   "images": [
+    "product/5/2/521520440545-diy-cement-mortar-001-01.webp",
+    "product/4/7/479b92278dd3-diy-cement-mortar-001-02.webp",
+    "product/2/2/22510e2dcead-diy-cement-mortar-001-03.webp",
+    "product/f/9/f9f6975ce64b-diy-cement-mortar-001-04.webp"
+   ],
+   "position": 1,
+   "new": true
+  },
+  {
+   "sku": "HY-CM-002",
+   "source_sku": "DIY-CEMENT-MORTAR-002",
+   "type": "simple",
+   "category": "building-materials/cement-mortar",
+   "name": "Yardline Trade Cement And Mortar Mix 12.9 L",
+   "brand": "Yardline",
+   "short_description": "A cement and mortar mix for bricklaying, rendering and small concrete repairs, easy to handle and simple to store. Specification: 12.9 L.",
+   "price": 19.66,
+   "qty": 74,
+   "images": [
+    "product/2/2/22fcd2d7e3be-diy-cement-mortar-002-01.webp",
+    "product/e/f/ef19f5bb081e-diy-cement-mortar-002-02.webp",
+    "product/2/1/2151724992c4-diy-cement-mortar-002-03.webp",
+    "product/0/f/0f85689d21bb-diy-cement-mortar-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-CM-003",
+   "source_sku": "DIY-CEMENT-MORTAR-003",
+   "type": "simple",
+   "category": "building-materials/cement-mortar",
+   "name": "Fellcraft Trade Cement And Mortar Mix 1.5 L",
+   "brand": "Fellcraft",
+   "short_description": "Our Fellcraft cement and mortar mix handles bricklaying, rendering and small concrete repairs and is easy to handle and simple to store. Specification: 1.5 L.",
+   "price": 40.9,
+   "qty": 65,
+   "images": [
+    "product/0/2/020a8df64539-diy-cement-mortar-003-01.webp",
+    "product/d/4/d4fca18996aa-diy-cement-mortar-003-02.webp",
+    "product/e/0/e0d64d5b0f3e-diy-cement-mortar-003-03.webp",
+    "product/2/6/26f717c86875-diy-cement-mortar-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-CM-004",
+   "source_sku": "DIY-CEMENT-MORTAR-004",
+   "type": "simple",
+   "category": "building-materials/cement-mortar",
+   "name": "Brackwater Trade Cement And Mortar Mix 19.8 L",
+   "brand": "Brackwater",
+   "short_description": "For bricklaying, rendering and small concrete repairs: a cement and mortar mix that is easy to handle and simple to store. Specification: 19.8 L.",
+   "price": 29.96,
+   "qty": 66,
+   "images": [
+    "product/8/7/879d01921bce-diy-cement-mortar-004-01.webp",
+    "product/7/b/7b4a9a319d8a-diy-cement-mortar-004-02.webp",
+    "product/5/a/5a23d93ba51f-diy-cement-mortar-004-03.webp",
+    "product/4/e/4ec8863fde3d-diy-cement-mortar-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-CM-005",
+   "source_sku": "DIY-CEMENT-MORTAR-019",
+   "type": "configurable",
+   "category": "building-materials/cement-mortar",
+   "name": "Stonerow Trade Cement And Mortar Mix 9.7 L",
+   "brand": "Stonerow",
+   "short_description": "Built for bricklaying, rendering and small concrete repairs, this cement and mortar mix is made to last through daily site use. Specification: 9.7 L.",
+   "price": 29.65,
+   "qty": null,
+   "images": [
+    "product/2/e/2e0d33643ffc-diy-cement-mortar-019-01.webp",
+    "product/4/4/44833336f25c-diy-cement-mortar-019-02.webp",
+    "product/b/5/b56577fc9c07-diy-cement-mortar-019-03.webp",
+    "product/e/1/e1422fe67fcc-diy-cement-mortar-019-04.webp"
+   ],
+   "position": 5,
+   "variants": [
+    {
+     "sku": "HY-CM-005-V1",
+     "source_sku": "DIY-CEMENT-MORTAR-019-V1",
+     "attributes": {
+      "weight_option": "5 kg"
+     },
+     "price": 29.65,
+     "images": [],
+     "qty": 11
+    },
+    {
+     "sku": "HY-CM-005-V2",
+     "source_sku": "DIY-CEMENT-MORTAR-019-V2",
+     "attributes": {
+      "weight_option": "10 kg"
+     },
+     "price": 32.02,
+     "images": [],
+     "qty": 48
+    },
+    {
+     "sku": "HY-CM-005-V3",
+     "source_sku": "DIY-CEMENT-MORTAR-019-V3",
+     "attributes": {
+      "weight_option": "20 kg"
+     },
+     "price": 34.39,
+     "images": [],
+     "qty": 34
+    },
+    {
+     "sku": "HY-CM-005-V4",
+     "source_sku": "DIY-CEMENT-MORTAR-019-V4",
+     "attributes": {
+      "weight_option": "25 kg"
+     },
+     "price": 36.77,
+     "images": [],
+     "qty": 17
+    }
+   ]
+  },
+  {
+   "sku": "HY-CM-006",
+   "source_sku": "DIY-CEMENT-MORTAR-023",
+   "type": "bundle",
+   "category": "building-materials/cement-mortar",
+   "name": "Hollin Site Cement And Mortar Mix 10.4 L",
+   "brand": "Hollin",
+   "short_description": "A cement and mortar mix for bricklaying, rendering and small concrete repairs, made to last through daily site use. Specification: 10.4 L.",
+   "price": 29.9,
+   "qty": null,
+   "images": [
+    "product/4/6/467ed480be60-diy-cement-mortar-023-01.webp",
+    "product/a/5/a54575a93a16-diy-cement-mortar-023-02.webp",
+    "product/8/0/80fe32eeefa7-diy-cement-mortar-023-03.webp",
+    "product/f/1/f12fd83c8aa2-diy-cement-mortar-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-CM-006-C1",
+     "source_sku": "DIY-CEMENT-MORTAR-001-COMP",
+     "price": 12.15,
+     "images": [
+      "product/f/9/f9f6975ce64b-diy-cement-mortar-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-CM-006-C2",
+     "source_sku": "DIY-CEMENT-MORTAR-002-COMP",
+     "price": 19.66,
+     "images": [
+      "product/0/f/0f85689d21bb-diy-cement-mortar-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-TSM-001",
+   "source_sku": "DIY-TIMBER-SHEET-MATERIALS-001",
+   "type": "simple",
+   "category": "building-materials/timber-sheet-materials",
+   "name": "Yardline Site Timber Or Sheet Panel Extra Large",
+   "brand": "Yardline",
+   "short_description": "Our Yardline timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: Extra Large.",
+   "price": 80.47,
+   "qty": 12,
+   "images": [
+    "product/6/b/6b4330ff609f-diy-timber-sheet-materials-001-01.webp",
+    "product/3/3/33564dd7b8e2-diy-timber-sheet-materials-001-02.webp",
+    "product/f/6/f605316fe310-diy-timber-sheet-materials-001-03.webp",
+    "product/e/d/ed7d7d627228-diy-timber-sheet-materials-001-04.webp"
+   ],
+   "position": 1
+  },
+  {
+   "sku": "HY-TSM-002",
+   "source_sku": "DIY-TIMBER-SHEET-MATERIALS-002",
+   "type": "simple",
+   "category": "building-materials/timber-sheet-materials",
+   "name": "Fellcraft Site Timber Or Sheet Panel Standard",
+   "brand": "Fellcraft",
+   "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: Standard.",
+   "price": 21.06,
+   "qty": 89,
+   "images": [
+    "product/e/e/eec0239b4fbb-diy-timber-sheet-materials-002-01.webp",
+    "product/1/1/119313d75c7b-diy-timber-sheet-materials-002-02.webp",
+    "product/a/b/ab9d673b614c-diy-timber-sheet-materials-002-03.webp",
+    "product/3/5/35def0194b76-diy-timber-sheet-materials-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-TSM-003",
+   "source_sku": "DIY-TIMBER-SHEET-MATERIALS-003",
+   "type": "simple",
+   "category": "building-materials/timber-sheet-materials",
+   "name": "Brackwater Site Timber Or Sheet Panel Compact",
+   "brand": "Brackwater",
+   "short_description": "Built for framing, sheathing and joinery work, this timber or sheet panel is a dependable choice for trade and serious DIY. Specification: Compact.",
+   "price": 132.64,
+   "qty": 38,
+   "images": [
+    "product/8/8/88525228057d-diy-timber-sheet-materials-003-01.webp",
+    "product/4/2/4299358f2885-diy-timber-sheet-materials-003-02.webp",
+    "product/b/b/bb1a3e4ee08c-diy-timber-sheet-materials-003-03.webp",
+    "product/1/f/1ffcf3cbf630-diy-timber-sheet-materials-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-TSM-004",
+   "source_sku": "DIY-TIMBER-SHEET-MATERIALS-004",
+   "type": "simple",
+   "category": "building-materials/timber-sheet-materials",
+   "name": "Stonerow Site Timber Or Sheet Panel Compact",
+   "brand": "Stonerow",
+   "short_description": "A timber or sheet panel for framing, sheathing and joinery work, a dependable choice for trade and serious DIY. Specification: Compact.",
+   "price": 138.35,
+   "qty": 86,
+   "images": [
+    "product/9/3/93753506fbbb-diy-timber-sheet-materials-004-01.webp",
+    "product/e/e/ee11a6891eec-diy-timber-sheet-materials-004-02.webp",
+    "product/7/0/70c1d75bf836-diy-timber-sheet-materials-004-03.webp",
+    "product/1/f/1f41a159fd63-diy-timber-sheet-materials-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-TSM-005",
+   "source_sku": "DIY-TIMBER-SHEET-MATERIALS-019",
+   "type": "configurable",
+   "category": "building-materials/timber-sheet-materials",
+   "name": "Hollin Compact Timber Or Sheet Panel 205 mm",
+   "brand": "Hollin",
+   "short_description": "Our Hollin timber or sheet panel handles framing, sheathing and joinery work and is a dependable choice for trade and serious DIY. Specification: 205 mm.",
+   "price": 43.39,
+   "qty": null,
+   "images": [
+    "product/0/f/0f5d28528bc7-diy-timber-sheet-materials-019-01.webp",
+    "product/5/6/56683062986f-diy-timber-sheet-materials-019-02.webp",
+    "product/b/b/bbd6a7af0175-diy-timber-sheet-materials-019-03.webp",
+    "product/6/e/6ed4699878e3-diy-timber-sheet-materials-019-04.webp"
+   ],
+   "position": 5,
+   "variants": [
+    {
+     "sku": "HY-TSM-005-V1",
+     "source_sku": "DIY-TIMBER-SHEET-MATERIALS-019-V1",
+     "attributes": {
+      "size": "Compact"
+     },
+     "price": 43.39,
+     "images": [],
+     "qty": 40
+    },
+    {
+     "sku": "HY-TSM-005-V2",
+     "source_sku": "DIY-TIMBER-SHEET-MATERIALS-019-V2",
+     "attributes": {
+      "size": "Standard"
+     },
+     "price": 46.86,
+     "images": [],
+     "qty": 47
+    },
+    {
+     "sku": "HY-TSM-005-V3",
+     "source_sku": "DIY-TIMBER-SHEET-MATERIALS-019-V3",
+     "attributes": {
+      "size": "Large"
+     },
+     "price": 50.33,
+     "images": [],
+     "qty": 11
+    },
+    {
+     "sku": "HY-TSM-005-V4",
+     "source_sku": "DIY-TIMBER-SHEET-MATERIALS-019-V4",
+     "attributes": {
+      "size": "Extra Large"
+     },
+     "price": 53.8,
+     "images": [],
+     "qty": 49
+    }
+   ]
+  },
+  {
+   "sku": "HY-TSM-006",
+   "source_sku": "DIY-TIMBER-SHEET-MATERIALS-023",
+   "type": "bundle",
+   "category": "building-materials/timber-sheet-materials",
+   "name": "Yardline Compact Timber Or Sheet Panel Compact",
+   "brand": "Yardline",
+   "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is a dependable choice for trade and serious DIY. Specification: Compact.",
+   "price": 95.44,
+   "qty": null,
+   "images": [
+    "product/6/5/654e1bd1a5f1-diy-timber-sheet-materials-023-01.webp",
+    "product/7/7/7751fe6cdd94-diy-timber-sheet-materials-023-02.webp",
+    "product/1/2/12b8c73d291b-diy-timber-sheet-materials-023-03.webp",
+    "product/a/f/affac41923ab-diy-timber-sheet-materials-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-TSM-006-C1",
+     "source_sku": "DIY-TIMBER-SHEET-MATERIALS-001-COMP",
+     "price": 80.47,
+     "images": [
+      "product/e/d/ed7d7d627228-diy-timber-sheet-materials-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-TSM-006-C2",
+     "source_sku": "DIY-TIMBER-SHEET-MATERIALS-002-COMP",
+     "price": 21.06,
+     "images": [
+      "product/3/5/35def0194b76-diy-timber-sheet-materials-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-I-001",
+   "source_sku": "DIY-INSULATION-001",
+   "type": "simple",
+   "category": "building-materials/insulation",
+   "name": "Fellcraft Compact Insulation Batt Or Board Compact",
+   "brand": "Fellcraft",
+   "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: Compact.",
+   "price": 31.05,
+   "qty": 0,
+   "images": [
+    "product/1/3/137a075160e3-diy-insulation-001-01.webp",
+    "product/5/a/5a19283034c4-diy-insulation-001-02.webp",
+    "product/1/6/167a62e85555-diy-insulation-001-03.webp",
+    "product/d/8/d8282d6429fa-diy-insulation-001-04.webp"
+   ],
+   "position": 1
+  },
+  {
+   "sku": "HY-I-002",
+   "source_sku": "DIY-INSULATION-002",
+   "type": "simple",
+   "category": "building-materials/insulation",
+   "name": "Brackwater Compact Insulation Batt Or Board Large",
+   "brand": "Brackwater",
+   "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: Large.",
+   "price": 85.26,
+   "qty": 84,
+   "images": [
+    "product/a/6/a60e57cfacb0-diy-insulation-002-01.webp",
+    "product/a/e/ae8c5ea15e6d-diy-insulation-002-02.webp",
+    "product/d/f/df9fd00ed1c3-diy-insulation-002-03.webp",
+    "product/2/5/25bb8e1fe9ad-diy-insulation-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-I-003",
+   "source_sku": "DIY-INSULATION-003",
+   "type": "simple",
+   "category": "building-materials/insulation",
+   "name": "Stonerow Compact Insulation Batt Or Board Extra Large",
+   "brand": "Stonerow",
+   "short_description": "Our Stonerow insulation batt or board handles lofts, cavity walls and floors and is priced for crews that buy in quantity. Specification: Extra Large.",
+   "price": 26.09,
+   "qty": 98,
+   "images": [
+    "product/0/7/0747e427c391-diy-insulation-003-01.webp",
+    "product/d/5/d5e868c2df4e-diy-insulation-003-02.webp",
+    "product/b/3/b361834f8cc0-diy-insulation-003-03.webp",
+    "product/f/6/f6ff1e48c906-diy-insulation-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-I-004",
+   "source_sku": "DIY-INSULATION-004",
+   "type": "simple",
+   "category": "building-materials/insulation",
+   "name": "Hollin Plus Insulation Batt Or Board Extra Large",
+   "brand": "Hollin",
+   "short_description": "For lofts, cavity walls and floors: a insulation batt or board that is priced for crews that buy in quantity. Specification: Extra Large.",
+   "price": 89.19,
+   "qty": 16,
+   "images": [
+    "product/2/e/2ec1bb1a9c7e-diy-insulation-004-01.webp",
+    "product/4/3/437f759444ae-diy-insulation-004-02.webp",
+    "product/d/0/d0c97fcb5e51-diy-insulation-004-03.webp",
+    "product/f/6/f64918729156-diy-insulation-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-I-005",
+   "source_sku": "DIY-GROUP-006",
+   "type": "grouped",
+   "category": "building-materials/insulation",
+   "name": "Yardline Plus Insulation Batt Or Board Compact",
+   "brand": "Yardline",
+   "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is easy to handle and simple to store. Specification: Compact.",
+   "price": null,
+   "qty": null,
+   "images": [
+    "product/8/f/8ffe3ef1b925-diy-group-006-01.webp",
+    "product/4/2/42ffec336738-diy-group-006-02.webp",
+    "product/a/3/a39a36548f81-diy-group-006-03.webp",
+    "product/e/6/e64ba89f1faf-diy-group-006-04.webp"
+   ],
+   "position": 5,
+   "components": [
+    {
+     "sku": "HY-I-005-C1",
+     "source_sku": "DIY-INSULATION-001-COMP",
+     "price": 31.05,
+     "images": [
+      "product/d/8/d8282d6429fa-diy-insulation-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-I-005-C2",
+     "source_sku": "DIY-INSULATION-007-COMP",
+     "price": 94.74,
+     "images": [
+      "product/1/8/188242379b90-diy-insulation-007-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-I-005-C3",
+     "source_sku": "DIY-INSULATION-013-COMP",
+     "price": 105.13,
+     "images": [
+      "product/9/3/93ba377356d4-diy-insulation-013-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-I-006",
+   "source_sku": "DIY-INSULATION-019",
+   "type": "configurable",
+   "category": "building-materials/insulation",
+   "name": "Fellcraft Plus Insulation Batt Or Board 376 mm",
+   "brand": "Fellcraft",
+   "short_description": "A insulation batt or board for lofts, cavity walls and floors, easy to handle and simple to store. Specification: 376 mm.",
+   "price": 31.49,
+   "qty": null,
+   "images": [
+    "product/c/f/cf2dfade38d0-diy-insulation-019-01.webp",
+    "product/f/8/f82cbdef3255-diy-insulation-019-02.webp",
+    "product/d/1/d1f7de131860-diy-insulation-019-03.webp",
+    "product/3/d/3d7018d042ef-diy-insulation-019-04.webp"
+   ],
+   "position": 6,
+   "variants": [
+    {
+     "sku": "HY-I-006-V1",
+     "source_sku": "DIY-INSULATION-019-V1",
+     "attributes": {
+      "size": "Compact"
+     },
+     "price": 31.49,
+     "images": [],
+     "qty": 39
+    },
+    {
+     "sku": "HY-I-006-V2",
+     "source_sku": "DIY-INSULATION-019-V2",
+     "attributes": {
+      "size": "Standard"
+     },
+     "price": 34.01,
+     "images": [],
+     "qty": 33
+    },
+    {
+     "sku": "HY-I-006-V3",
+     "source_sku": "DIY-INSULATION-019-V3",
+     "attributes": {
+      "size": "Large"
+     },
+     "price": 36.53,
+     "images": [],
+     "qty": 9
+    },
+    {
+     "sku": "HY-I-006-V4",
+     "source_sku": "DIY-INSULATION-019-V4",
+     "attributes": {
+      "size": "Extra Large"
+     },
+     "price": 39.05,
+     "images": [],
+     "qty": 45
+    }
+   ]
+  },
+  {
+   "sku": "HY-CDD-001",
+   "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-001",
+   "type": "simple",
+   "category": "tools-workshop/cordless-drills-drivers",
+   "name": "Brackwater Plus Drill Driver 40 V Cordless",
+   "brand": "Brackwater",
+   "short_description": "Our Brackwater drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 40 V Cordless.",
+   "price": 422.35,
+   "qty": 42,
+   "images": [
+    "product/3/c/3cb4abf0f840-diy-cordless-drills-drivers-001-01.webp",
+    "product/a/b/aba1ab87a286-diy-cordless-drills-drivers-001-02.webp",
+    "product/c/1/c1400b77fcd9-diy-cordless-drills-drivers-001-03.webp",
+    "product/2/0/20b0e232d43c-diy-cordless-drills-drivers-001-04.webp"
+   ],
+   "position": 1
+  },
+  {
+   "sku": "HY-CDD-002",
+   "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-002",
+   "type": "simple",
+   "category": "tools-workshop/cordless-drills-drivers",
+   "name": "Stonerow Plus Drill Driver 12 V Cordless",
+   "brand": "Stonerow",
+   "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 12 V Cordless.",
+   "price": 60.89,
+   "qty": 30,
+   "images": [
+    "product/0/1/01bf56184e2b-diy-cordless-drills-drivers-002-01.webp",
+    "product/8/e/8e010daf6ec5-diy-cordless-drills-drivers-002-02.webp",
+    "product/c/c/ccda1eddbf19-diy-cordless-drills-drivers-002-03.webp",
+    "product/4/8/482144b4d6cc-diy-cordless-drills-drivers-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-CDD-003",
+   "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-003",
+   "type": "simple",
+   "category": "tools-workshop/cordless-drills-drivers",
+   "name": "Hollin Pro Drill Driver 18 V Cordless",
+   "brand": "Hollin",
+   "short_description": "Built for drilling and driving in timber, masonry and steel, this drill driver is made to last through daily site use. Specification: 18 V Cordless.",
+   "price": 218.56,
+   "qty": 65,
+   "images": [
+    "product/6/f/6ffaf457386e-diy-cordless-drills-drivers-003-01.webp",
+    "product/4/d/4d4acfb11727-diy-cordless-drills-drivers-003-02.webp",
+    "product/1/6/16f98723b21b-diy-cordless-drills-drivers-003-03.webp",
+    "product/9/c/9cf61be918da-diy-cordless-drills-drivers-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-CDD-004",
+   "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-004",
+   "type": "simple",
+   "category": "tools-workshop/cordless-drills-drivers",
+   "name": "Yardline Pro Drill Driver 18 V Cordless",
+   "brand": "Yardline",
+   "short_description": "A drill driver for drilling and driving in timber, masonry and steel, made to last through daily site use. Specification: 18 V Cordless.",
+   "price": 196.36,
+   "qty": 60,
+   "images": [
+    "product/5/a/5ab60cb279a6-diy-cordless-drills-drivers-004-01.webp",
+    "product/d/d/dd6080c6d11f-diy-cordless-drills-drivers-004-02.webp",
+    "product/8/9/8912b0ce1e41-diy-cordless-drills-drivers-004-03.webp",
+    "product/3/d/3d2dd43a2f8e-diy-cordless-drills-drivers-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-CDD-005",
+   "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-019",
+   "type": "configurable",
+   "category": "tools-workshop/cordless-drills-drivers",
+   "name": "Fellcraft Pro Drill Driver 462 mm",
+   "brand": "Fellcraft",
+   "short_description": "Our Fellcraft drill driver handles drilling and driving in timber, masonry and steel and is made to last through daily site use. Specification: 462 mm.",
+   "price": 309.57,
+   "qty": null,
+   "images": [
+    "product/c/3/c39737402d81-diy-cordless-drills-drivers-019-01.webp",
+    "product/c/5/c5d9837c3911-diy-cordless-drills-drivers-019-02.webp",
+    "product/f/e/feb6f9807ccb-diy-cordless-drills-drivers-019-03.webp",
+    "product/c/3/c30c9dc13297-diy-cordless-drills-drivers-019-04.webp"
+   ],
+   "position": 5,
+   "variants": [
+    {
+     "sku": "HY-CDD-005-V1",
+     "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-019-V1",
+     "attributes": {
+      "power_platform": "12 V Cordless"
+     },
+     "price": 309.57,
+     "images": [],
+     "qty": 50
+    },
+    {
+     "sku": "HY-CDD-005-V2",
+     "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-019-V2",
+     "attributes": {
+      "power_platform": "18 V Cordless"
+     },
+     "price": 334.34,
+     "images": [],
+     "qty": 32
+    },
+    {
+     "sku": "HY-CDD-005-V3",
+     "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-019-V3",
+     "attributes": {
+      "power_platform": "40 V Cordless"
+     },
+     "price": 359.1,
+     "images": [],
+     "qty": 37
+    },
+    {
+     "sku": "HY-CDD-005-V4",
+     "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-019-V4",
+     "attributes": {
+      "power_platform": "230 V Corded"
+     },
+     "price": 383.87,
+     "images": [],
+     "qty": 16
+    }
+   ]
+  },
+  {
+   "sku": "HY-CDD-006",
+   "source_sku": "DIY-GROUP-011",
+   "type": "grouped",
+   "category": "tools-workshop/cordless-drills-drivers",
+   "name": "Brackwater Pro Drill Driver 40 V Cordless",
+   "brand": "Brackwater",
+   "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is made to last through daily site use. Specification: 40 V Cordless.",
+   "price": null,
+   "qty": null,
+   "images": [
+    "product/3/9/396491f66666-diy-group-011-01.webp",
+    "product/6/3/63a20a2d6973-diy-group-011-02.webp",
+    "product/8/7/871c217ebbdf-diy-group-011-03.webp",
+    "product/0/e/0ecd6061ded7-diy-group-011-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-CDD-006-C1",
+     "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-001-COMP",
+     "price": 422.35,
+     "images": [
+      "product/2/0/20b0e232d43c-diy-cordless-drills-drivers-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-CDD-006-C2",
+     "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-007-COMP",
+     "price": 195.68,
+     "images": [
+      "product/d/a/da970869fcb8-diy-cordless-drills-drivers-007-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-CDD-006-C3",
+     "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-013-COMP",
+     "price": 65.83,
+     "images": [
+      "product/d/4/d41845f31eff-diy-cordless-drills-drivers-013-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-SCT-001",
+   "source_sku": "DIY-SAWS-CUTTING-TOOLS-001",
+   "type": "simple",
+   "category": "tools-workshop/saws-cutting-tools",
+   "name": "Stonerow Pro Powered Saw 18 V Cordless",
+   "brand": "Stonerow",
+   "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 18 V Cordless.",
+   "price": 632.41,
+   "qty": 27,
+   "images": [
+    "product/2/b/2b9a3c530222-diy-saws-cutting-tools-001-01.webp",
+    "product/7/f/7f5c42b78e30-diy-saws-cutting-tools-001-02.webp",
+    "product/8/5/850a3c6e049b-diy-saws-cutting-tools-001-03.webp",
+    "product/c/1/c1dc0c256f9a-diy-saws-cutting-tools-001-04.webp"
+   ],
+   "position": 1
+  },
+  {
+   "sku": "HY-SCT-002",
+   "source_sku": "DIY-SAWS-CUTTING-TOOLS-002",
+   "type": "simple",
+   "category": "tools-workshop/saws-cutting-tools",
+   "name": "Hollin Trade Powered Saw 230 V Corded",
+   "brand": "Hollin",
+   "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 230 V Corded.",
+   "price": 513.67,
+   "qty": 65,
+   "images": [
+    "product/d/6/d6948239d90a-diy-saws-cutting-tools-002-01.webp",
+    "product/5/d/5dec7b323d9c-diy-saws-cutting-tools-002-02.webp",
+    "product/a/8/a86aaeed3d22-diy-saws-cutting-tools-002-03.webp",
+    "product/0/6/0680d14d59af-diy-saws-cutting-tools-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-SCT-003",
+   "source_sku": "DIY-SAWS-CUTTING-TOOLS-003",
+   "type": "simple",
+   "category": "tools-workshop/saws-cutting-tools",
+   "name": "Yardline Trade Powered Saw 40 V Cordless",
+   "brand": "Yardline",
+   "short_description": "Our Yardline powered saw handles straight, mitre and curved cuts and is a dependable choice for trade and serious DIY. Specification: 40 V Cordless.",
+   "price": 59.92,
+   "qty": 55,
+   "images": [
+    "product/8/b/8b562dc9b706-diy-saws-cutting-tools-003-01.webp",
+    "product/0/d/0d1d5ce53d01-diy-saws-cutting-tools-003-02.webp",
+    "product/2/9/29955d136d9e-diy-saws-cutting-tools-003-03.webp",
+    "product/1/f/1f29dcf084a2-diy-saws-cutting-tools-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-SCT-004",
+   "source_sku": "DIY-SAWS-CUTTING-TOOLS-004",
+   "type": "simple",
+   "category": "tools-workshop/saws-cutting-tools",
+   "name": "Fellcraft Trade Powered Saw 40 V Cordless",
+   "brand": "Fellcraft",
+   "short_description": "For straight, mitre and curved cuts: a powered saw that is a dependable choice for trade and serious DIY. Specification: 40 V Cordless.",
+   "price": 628.31,
+   "qty": 37,
+   "images": [
+    "product/3/8/383293717f4e-diy-saws-cutting-tools-004-01.webp",
+    "product/a/d/add339b86094-diy-saws-cutting-tools-004-02.webp",
+    "product/8/8/8846b006a513-diy-saws-cutting-tools-004-03.webp",
+    "product/0/7/07803cd96622-diy-saws-cutting-tools-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-SCT-005",
+   "source_sku": "DIY-SAWS-CUTTING-TOOLS-019",
+   "type": "configurable",
+   "category": "tools-workshop/saws-cutting-tools",
+   "name": "Brackwater Trade Powered Saw 527 mm",
+   "brand": "Brackwater",
+   "short_description": "Built for straight, mitre and curved cuts, this powered saw is priced for crews that buy in quantity. Specification: 527 mm.",
+   "price": 358.18,
+   "qty": null,
+   "images": [
+    "product/c/4/c4fc9fe057b8-diy-saws-cutting-tools-019-01.webp",
+    "product/d/6/d67717c52fc0-diy-saws-cutting-tools-019-02.webp",
+    "product/a/d/ad469e5b6e92-diy-saws-cutting-tools-019-03.webp",
+    "product/a/c/acfb5428f1c1-diy-saws-cutting-tools-019-04.webp"
+   ],
+   "position": 5,
+   "variants": [
+    {
+     "sku": "HY-SCT-005-V1",
+     "source_sku": "DIY-SAWS-CUTTING-TOOLS-019-V1",
+     "attributes": {
+      "power_platform": "12 V Cordless"
+     },
+     "price": 358.18,
+     "images": [],
+     "qty": 9
+    },
+    {
+     "sku": "HY-SCT-005-V2",
+     "source_sku": "DIY-SAWS-CUTTING-TOOLS-019-V2",
+     "attributes": {
+      "power_platform": "18 V Cordless"
+     },
+     "price": 386.83,
+     "images": [],
+     "qty": 50
+    },
+    {
+     "sku": "HY-SCT-005-V3",
+     "source_sku": "DIY-SAWS-CUTTING-TOOLS-019-V3",
+     "attributes": {
+      "power_platform": "40 V Cordless"
+     },
+     "price": 415.49,
+     "images": [],
+     "qty": 37
+    },
+    {
+     "sku": "HY-SCT-005-V4",
+     "source_sku": "DIY-SAWS-CUTTING-TOOLS-019-V4",
+     "attributes": {
+      "power_platform": "230 V Corded"
+     },
+     "price": 444.14,
+     "images": [],
+     "qty": 26
+    }
+   ]
+  },
+  {
+   "sku": "HY-SCT-006",
+   "source_sku": "DIY-SAWS-CUTTING-TOOLS-023",
+   "type": "bundle",
+   "category": "tools-workshop/saws-cutting-tools",
+   "name": "Stonerow Trade Powered Saw 40 V Cordless",
+   "brand": "Stonerow",
+   "short_description": "A powered saw for straight, mitre and curved cuts, priced for crews that buy in quantity. Specification: 40 V Cordless.",
+   "price": 1077.32,
+   "qty": null,
+   "images": [
+    "product/e/3/e37e9e1f6781-diy-saws-cutting-tools-023-01.webp",
+    "product/6/3/63638580bc77-diy-saws-cutting-tools-023-02.webp",
+    "product/9/1/91531afa1ea7-diy-saws-cutting-tools-023-03.webp",
+    "product/8/7/87393227f90e-diy-saws-cutting-tools-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-SCT-006-C1",
+     "source_sku": "DIY-SAWS-CUTTING-TOOLS-001-COMP",
+     "price": 632.41,
+     "images": [
+      "product/c/1/c1dc0c256f9a-diy-saws-cutting-tools-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-SCT-006-C2",
+     "source_sku": "DIY-SAWS-CUTTING-TOOLS-002-COMP",
+     "price": 513.67,
+     "images": [
+      "product/0/6/0680d14d59af-diy-saws-cutting-tools-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-HT-001",
+   "source_sku": "DIY-HAND-TOOLS-001",
+   "type": "simple",
+   "category": "tools-workshop/hand-tools",
+   "name": "Hollin Site Hand Tool Standard",
+   "brand": "Hollin",
+   "short_description": "Our Hollin hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: Standard.",
+   "price": 138.3,
+   "qty": 27,
+   "images": [
+    "product/8/c/8c53805f0e67-diy-hand-tools-001-01.webp",
+    "product/b/3/b3de338a5df2-diy-hand-tools-001-02.webp",
+    "product/d/6/d61db3d09e92-diy-hand-tools-001-03.webp",
+    "product/0/3/03f748ad3ca1-diy-hand-tools-001-04.webp"
+   ],
+   "position": 1
+  },
+  {
+   "sku": "HY-HT-002",
+   "source_sku": "DIY-HAND-TOOLS-002",
+   "type": "simple",
+   "category": "tools-workshop/hand-tools",
+   "name": "Yardline Site Hand Tool Extra Large",
+   "brand": "Yardline",
+   "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: Extra Large.",
+   "price": 57.52,
+   "qty": 77,
+   "images": [
+    "product/6/3/6300cbacd3d9-diy-hand-tools-002-01.webp",
+    "product/c/c/cc6ecba95a93-diy-hand-tools-002-02.webp",
+    "product/1/4/14e0c8eabb23-diy-hand-tools-002-03.webp",
+    "product/a/0/a077874620f1-diy-hand-tools-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-HT-003",
+   "source_sku": "DIY-HAND-TOOLS-003",
+   "type": "simple",
+   "category": "tools-workshop/hand-tools",
+   "name": "Fellcraft Site Hand Tool Large",
+   "brand": "Fellcraft",
+   "short_description": "Built for the everyday kit in the van, this hand tool is easy to handle and simple to store. Specification: Large.",
+   "price": 52.76,
+   "qty": 67,
+   "images": [
+    "product/6/0/60c26561832a-diy-hand-tools-003-01.webp",
+    "product/4/4/44fe10732e28-diy-hand-tools-003-02.webp",
+    "product/9/6/9687d327d7e2-diy-hand-tools-003-03.webp",
+    "product/6/0/603306a66788-diy-hand-tools-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-HT-004",
+   "source_sku": "DIY-HAND-TOOLS-004",
+   "type": "simple",
+   "category": "tools-workshop/hand-tools",
+   "name": "Brackwater Site Hand Tool Large",
+   "brand": "Brackwater",
+   "short_description": "A hand tool for the everyday kit in the van, easy to handle and simple to store. Specification: Large.",
+   "price": 106.09,
+   "qty": 53,
+   "images": [
+    "product/6/d/6d167d255192-diy-hand-tools-004-01.webp",
+    "product/a/0/a02fa03d6797-diy-hand-tools-004-02.webp",
+    "product/f/8/f8d6ef127f91-diy-hand-tools-004-03.webp",
+    "product/9/0/90676c73e6d2-diy-hand-tools-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-HT-005",
+   "source_sku": "DIY-GROUP-014",
+   "type": "grouped",
+   "category": "tools-workshop/hand-tools",
+   "name": "Stonerow Site Hand Tool Large",
+   "brand": "Stonerow",
+   "short_description": "Our Stonerow hand tool handles the everyday kit in the van and is easy to handle and simple to store. Specification: Large.",
+   "price": null,
+   "qty": null,
+   "images": [
+    "product/f/e/feb37d450b84-diy-group-014-01.webp",
+    "product/4/3/4363c682da8d-diy-group-014-02.webp",
+    "product/b/6/b6607eaab056-diy-group-014-03.webp",
+    "product/8/d/8d46e7647aec-diy-group-014-04.webp"
+   ],
+   "position": 5,
+   "components": [
+    {
+     "sku": "HY-HT-005-C1",
+     "source_sku": "DIY-HAND-TOOLS-001-COMP",
+     "price": 138.3,
+     "images": [
+      "product/0/3/03f748ad3ca1-diy-hand-tools-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-HT-005-C2",
+     "source_sku": "DIY-HAND-TOOLS-007-COMP",
+     "price": 100.92,
+     "images": [
+      "product/c/8/c8e260a960a0-diy-hand-tools-007-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-HT-005-C3",
+     "source_sku": "DIY-HAND-TOOLS-013-COMP",
+     "price": 47.78,
+     "images": [
+      "product/0/3/030c3476d0db-diy-hand-tools-013-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-HT-006",
+   "source_sku": "DIY-HAND-TOOLS-019",
+   "type": "configurable",
+   "category": "tools-workshop/hand-tools",
+   "name": "Hollin Compact Hand Tool 418 mm",
+   "brand": "Hollin",
+   "short_description": "For the everyday kit in the van: a hand tool that is easy to handle and simple to store. Specification: 418 mm.",
+   "price": 15.37,
+   "qty": null,
+   "images": [
+    "product/2/5/25581ccb21d3-diy-hand-tools-019-01.webp",
+    "product/6/f/6fa092a001f7-diy-hand-tools-019-02.webp",
+    "product/6/5/653aac202dbc-diy-hand-tools-019-03.webp",
+    "product/5/5/556eb919117a-diy-hand-tools-019-04.webp"
+   ],
+   "position": 6,
+   "variants": [
+    {
+     "sku": "HY-HT-006-V1",
+     "source_sku": "DIY-HAND-TOOLS-019-V1",
+     "attributes": {
+      "size": "Compact"
+     },
+     "price": 15.37,
+     "images": [],
+     "qty": 11
+    },
+    {
+     "sku": "HY-HT-006-V2",
+     "source_sku": "DIY-HAND-TOOLS-019-V2",
+     "attributes": {
+      "size": "Standard"
+     },
+     "price": 16.6,
+     "images": [],
+     "qty": 21
+    },
+    {
+     "sku": "HY-HT-006-V3",
+     "source_sku": "DIY-HAND-TOOLS-019-V3",
+     "attributes": {
+      "size": "Large"
+     },
+     "price": 17.83,
+     "images": [],
+     "qty": 37
+    },
+    {
+     "sku": "HY-HT-006-V4",
+     "source_sku": "DIY-HAND-TOOLS-019-V4",
+     "attributes": {
+      "size": "Extra Large"
+     },
+     "price": 19.06,
+     "images": [],
+     "qty": 48
+    }
+   ]
+  },
+  {
+   "sku": "HY-ML-001",
+   "source_sku": "DIY-MEASURING-LAYOUT-001",
+   "type": "simple",
+   "category": "tools-workshop/measuring-layout",
+   "name": "Yardline Compact Measuring Tool Standard",
+   "brand": "Yardline",
+   "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: Standard.",
+   "price": 198.22,
+   "qty": 53,
+   "images": [
+    "product/c/0/c0097201906b-diy-measuring-layout-001-01.webp",
+    "product/7/b/7bdc6ff03343-diy-measuring-layout-001-02.webp",
+    "product/6/3/63f3b7a08de6-diy-measuring-layout-001-03.webp",
+    "product/d/2/d27d2113f61f-diy-measuring-layout-001-04.webp"
+   ],
+   "position": 1,
+   "new": true
+  },
+  {
+   "sku": "HY-ML-002",
+   "source_sku": "DIY-MEASURING-LAYOUT-002",
+   "type": "simple",
+   "category": "tools-workshop/measuring-layout",
+   "name": "Fellcraft Compact Measuring Tool Extra Large",
+   "brand": "Fellcraft",
+   "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: Extra Large.",
+   "price": 208.07,
+   "qty": 99,
+   "images": [
+    "product/a/b/ab130264b7f6-diy-measuring-layout-002-01.webp",
+    "product/b/d/bdb2a8c94d9f-diy-measuring-layout-002-02.webp",
+    "product/5/e/5e4e83769494-diy-measuring-layout-002-03.webp",
+    "product/b/0/b08ab8c2f406-diy-measuring-layout-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-ML-003",
+   "source_sku": "DIY-MEASURING-LAYOUT-003",
+   "type": "simple",
+   "category": "tools-workshop/measuring-layout",
+   "name": "Brackwater Compact Measuring Tool Large",
+   "brand": "Brackwater",
+   "short_description": "Our Brackwater measuring tool handles setting out, levelling and marking and is made to last through daily site use. Specification: Large.",
+   "price": 48.16,
+   "qty": 26,
+   "images": [
+    "product/f/a/fad8c179ea3a-diy-measuring-layout-003-01.webp",
+    "product/d/1/d19ce04a9f9c-diy-measuring-layout-003-02.webp",
+    "product/9/8/98f53da86db5-diy-measuring-layout-003-03.webp",
+    "product/a/3/a3062d88708a-diy-measuring-layout-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-ML-004",
+   "source_sku": "DIY-MEASURING-LAYOUT-004",
+   "type": "simple",
+   "category": "tools-workshop/measuring-layout",
+   "name": "Stonerow Compact Measuring Tool Large",
+   "brand": "Stonerow",
+   "short_description": "For setting out, levelling and marking: a measuring tool that is made to last through daily site use. Specification: Large.",
+   "price": 366.94,
+   "qty": 48,
+   "images": [
+    "product/1/6/169907929218-diy-measuring-layout-004-01.webp",
+    "product/c/a/cae25b491122-diy-measuring-layout-004-02.webp",
+    "product/4/8/489475819097-diy-measuring-layout-004-03.webp",
+    "product/0/4/046cd53406a5-diy-measuring-layout-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-ML-005",
+   "source_sku": "DIY-MEASURING-LAYOUT-019",
+   "type": "configurable",
+   "category": "tools-workshop/measuring-layout",
+   "name": "Hollin Plus Measuring Tool 289 mm",
+   "brand": "Hollin",
+   "short_description": "Built for setting out, levelling and marking, this measuring tool is a dependable choice for trade and serious DIY. Specification: 289 mm.",
+   "price": 331.63,
+   "qty": null,
+   "images": [
+    "product/6/d/6d6b1eb13945-diy-measuring-layout-019-01.webp",
+    "product/c/3/c3c35623847c-diy-measuring-layout-019-02.webp",
+    "product/4/3/433f1a5c349d-diy-measuring-layout-019-03.webp",
+    "product/2/3/23dd7611ee36-diy-measuring-layout-019-04.webp"
+   ],
+   "position": 5,
+   "variants": [
+    {
+     "sku": "HY-ML-005-V1",
+     "source_sku": "DIY-MEASURING-LAYOUT-019-V1",
+     "attributes": {
+      "size": "Compact"
+     },
+     "price": 331.63,
+     "images": [],
+     "qty": 19
+    },
+    {
+     "sku": "HY-ML-005-V2",
+     "source_sku": "DIY-MEASURING-LAYOUT-019-V2",
+     "attributes": {
+      "size": "Standard"
+     },
+     "price": 358.16,
+     "images": [],
+     "qty": 24
+    },
+    {
+     "sku": "HY-ML-005-V3",
+     "source_sku": "DIY-MEASURING-LAYOUT-019-V3",
+     "attributes": {
+      "size": "Large"
+     },
+     "price": 384.69,
+     "images": [],
+     "qty": 38
+    },
+    {
+     "sku": "HY-ML-005-V4",
+     "source_sku": "DIY-MEASURING-LAYOUT-019-V4",
+     "attributes": {
+      "size": "Extra Large"
+     },
+     "price": 411.22,
+     "images": [],
+     "qty": 29
+    }
+   ]
+  },
+  {
+   "sku": "HY-ML-006",
+   "source_sku": "DIY-MEASURING-LAYOUT-023",
+   "type": "bundle",
+   "category": "tools-workshop/measuring-layout",
+   "name": "Yardline Plus Measuring Tool Large",
+   "brand": "Yardline",
+   "short_description": "A measuring tool for setting out, levelling and marking, a dependable choice for trade and serious DIY. Specification: Large.",
+   "price": 381.91,
+   "qty": null,
+   "images": [
+    "product/5/2/5238ee9e025e-diy-measuring-layout-023-01.webp",
+    "product/7/9/79f6ec4af192-diy-measuring-layout-023-02.webp",
+    "product/0/a/0a01c141e684-diy-measuring-layout-023-03.webp",
+    "product/c/3/c3f19f3e63aa-diy-measuring-layout-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-ML-006-C1",
+     "source_sku": "DIY-MEASURING-LAYOUT-001-COMP",
+     "price": 198.22,
+     "images": [
+      "product/d/2/d27d2113f61f-diy-measuring-layout-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-ML-006-C2",
+     "source_sku": "DIY-MEASURING-LAYOUT-002-COMP",
+     "price": 208.07,
+     "images": [
+      "product/b/0/b08ab8c2f406-diy-measuring-layout-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-IWP-001",
+   "source_sku": "DIY-INTERIOR-WALL-PAINT-001",
+   "type": "simple",
+   "category": "paint-decorating/interior-wall-paint",
+   "name": "Fellcraft Plus Interior Emulsion Paint 5.9 L",
+   "brand": "Fellcraft",
+   "short_description": "Our Fellcraft interior emulsion paint handles walls and ceilings indoors and is a dependable choice for trade and serious DIY. Specification: 5.9 L.",
+   "price": 35.82,
+   "qty": 73,
+   "images": [
+    "product/7/d/7de8604f996d-diy-interior-wall-paint-001-01.webp",
+    "product/f/8/f877b8defd7d-diy-interior-wall-paint-001-02.webp",
+    "product/1/f/1f4d08b75290-diy-interior-wall-paint-001-03.webp",
+    "product/5/1/513d09b8dada-diy-interior-wall-paint-001-04.webp"
+   ],
+   "position": 1,
+   "special_price": 26.87
+  },
+  {
+   "sku": "HY-IWP-002",
+   "source_sku": "DIY-INTERIOR-WALL-PAINT-002",
+   "type": "simple",
+   "category": "paint-decorating/interior-wall-paint",
+   "name": "Brackwater Plus Interior Emulsion Paint 19.5 L",
+   "brand": "Brackwater",
+   "short_description": "For walls and ceilings indoors: a interior emulsion paint that is a dependable choice for trade and serious DIY. Specification: 19.5 L.",
+   "price": 71.43,
+   "qty": 31,
+   "images": [
+    "product/5/0/5044ff78201f-diy-interior-wall-paint-002-01.webp",
+    "product/5/f/5f328b856964-diy-interior-wall-paint-002-02.webp",
+    "product/8/0/808bf733a7a2-diy-interior-wall-paint-002-03.webp",
+    "product/6/0/608bb4b7a350-diy-interior-wall-paint-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-IWP-003",
+   "source_sku": "DIY-INTERIOR-WALL-PAINT-003",
+   "type": "simple",
+   "category": "paint-decorating/interior-wall-paint",
+   "name": "Stonerow Plus Interior Emulsion Paint 5.6 L",
+   "brand": "Stonerow",
+   "short_description": "Built for walls and ceilings indoors, this interior emulsion paint is priced for crews that buy in quantity. Specification: 5.6 L.",
+   "price": 40.02,
+   "qty": 60,
+   "images": [
+    "product/2/d/2da570ef10ab-diy-interior-wall-paint-003-01.webp",
+    "product/f/4/f4110a56ed1f-diy-interior-wall-paint-003-02.webp",
+    "product/7/f/7fdfa65f893f-diy-interior-wall-paint-003-03.webp",
+    "product/c/e/cef7153651d5-diy-interior-wall-paint-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-IWP-004",
+   "source_sku": "DIY-INTERIOR-WALL-PAINT-004",
+   "type": "simple",
+   "category": "paint-decorating/interior-wall-paint",
+   "name": "Hollin Pro Interior Emulsion Paint 10.9 L",
+   "brand": "Hollin",
+   "short_description": "A interior emulsion paint for walls and ceilings indoors, priced for crews that buy in quantity. Specification: 10.9 L.",
+   "price": 75.91,
+   "qty": 87,
+   "images": [
+    "product/a/b/abcfb3f37509-diy-interior-wall-paint-004-01.webp",
+    "product/b/2/b2d787010f13-diy-interior-wall-paint-004-02.webp",
+    "product/5/7/57c80c655d29-diy-interior-wall-paint-004-03.webp",
+    "product/b/b/bbc0ce01b89a-diy-interior-wall-paint-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-IWP-005",
+   "source_sku": "DIY-GROUP-021",
+   "type": "grouped",
+   "category": "paint-decorating/interior-wall-paint",
+   "name": "Yardline Pro Interior Emulsion Paint 1.3 L",
+   "brand": "Yardline",
+   "short_description": "Our Yardline interior emulsion paint handles walls and ceilings indoors and is priced for crews that buy in quantity. Specification: 1.3 L.",
+   "price": null,
+   "qty": null,
+   "images": [
+    "product/c/a/ca35f6dc9d03-diy-group-021-01.webp",
+    "product/6/9/69663520f9ba-diy-group-021-02.webp",
+    "product/b/e/be75d966ec5e-diy-group-021-03.webp",
+    "product/e/e/eea0f4a07d63-diy-group-021-04.webp"
+   ],
+   "position": 5,
+   "components": [
+    {
+     "sku": "HY-IWP-005-C1",
+     "source_sku": "DIY-INTERIOR-WALL-PAINT-001-COMP",
+     "price": 35.82,
+     "images": [
+      "product/5/1/513d09b8dada-diy-interior-wall-paint-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-IWP-005-C2",
+     "source_sku": "DIY-INTERIOR-WALL-PAINT-007-COMP",
+     "price": 53.35,
+     "images": [
+      "product/2/a/2a6c76ac9751-diy-interior-wall-paint-007-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-IWP-005-C3",
+     "source_sku": "DIY-INTERIOR-WALL-PAINT-013-COMP",
+     "price": 75.8,
+     "images": [
+      "product/8/b/8bf93fbac2ec-diy-interior-wall-paint-013-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-IWP-006",
+   "source_sku": "DIY-INTERIOR-WALL-PAINT-023",
+   "type": "bundle",
+   "category": "paint-decorating/interior-wall-paint",
+   "name": "Fellcraft Pro Interior Emulsion Paint 12.9 L",
+   "brand": "Fellcraft",
+   "short_description": "For walls and ceilings indoors: a interior emulsion paint that is priced for crews that buy in quantity. Specification: 12.9 L.",
+   "price": 100.82,
+   "qty": null,
+   "images": [
+    "product/3/d/3db5dc24c83b-diy-interior-wall-paint-023-01.webp",
+    "product/1/2/12a03a7e527f-diy-interior-wall-paint-023-02.webp",
+    "product/f/e/fe7bfd6a322f-diy-interior-wall-paint-023-03.webp",
+    "product/f/a/fa1807b6a8bc-diy-interior-wall-paint-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-IWP-006-C1",
+     "source_sku": "DIY-INTERIOR-WALL-PAINT-001-COMP",
+     "price": 35.82,
+     "images": [
+      "product/5/1/513d09b8dada-diy-interior-wall-paint-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-IWP-006-C2",
+     "source_sku": "DIY-INTERIOR-WALL-PAINT-002-COMP",
+     "price": 71.43,
+     "images": [
+      "product/6/0/608bb4b7a350-diy-interior-wall-paint-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-SA-001",
+   "source_sku": "DIY-SEALANTS-ADHESIVES-001",
+   "type": "simple",
+   "category": "paint-decorating/sealants-adhesives",
+   "name": "Brackwater Pro Sealant Or Adhesive 0.4 L",
+   "brand": "Brackwater",
+   "short_description": "Built for joints, gaps and bonding, this sealant or adhesive is easy to handle and simple to store. Specification: 0.4 L.",
+   "price": 8.37,
+   "qty": 38,
+   "images": [
+    "product/1/7/1749584fedc8-diy-sealants-adhesives-001-01.webp",
+    "product/7/e/7ee2601a3a15-diy-sealants-adhesives-001-02.webp",
+    "product/b/9/b9549bcb9e0c-diy-sealants-adhesives-001-03.webp",
+    "product/5/9/59d28580c2e4-diy-sealants-adhesives-001-04.webp"
+   ],
+   "position": 1
+  },
+  {
+   "sku": "HY-SA-002",
+   "source_sku": "DIY-SEALANTS-ADHESIVES-002",
+   "type": "simple",
+   "category": "paint-decorating/sealants-adhesives",
+   "name": "Stonerow Pro Sealant Or Adhesive 11.2 L",
+   "brand": "Stonerow",
+   "short_description": "A sealant or adhesive for joints, gaps and bonding, easy to handle and simple to store. Specification: 11.2 L.",
+   "price": 20.5,
+   "qty": 77,
+   "images": [
+    "product/d/7/d7d084d3e066-diy-sealants-adhesives-002-01.webp",
+    "product/e/5/e5802e5de151-diy-sealants-adhesives-002-02.webp",
+    "product/d/3/d30d2a26c110-diy-sealants-adhesives-002-03.webp",
+    "product/3/5/3540b23681d4-diy-sealants-adhesives-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-SA-003",
+   "source_sku": "DIY-SEALANTS-ADHESIVES-003",
+   "type": "simple",
+   "category": "paint-decorating/sealants-adhesives",
+   "name": "Hollin Trade Sealant Or Adhesive 9.8 L",
+   "brand": "Hollin",
+   "short_description": "Our Hollin sealant or adhesive handles joints, gaps and bonding and is easy to handle and simple to store. Specification: 9.8 L.",
+   "price": 25.02,
+   "qty": 57,
+   "images": [
+    "product/7/5/757ea26fa24e-diy-sealants-adhesives-003-01.webp",
+    "product/6/5/65fd94afe7c1-diy-sealants-adhesives-003-02.webp",
+    "product/9/5/95b8d3c54932-diy-sealants-adhesives-003-03.webp",
+    "product/a/9/a97fd0096c57-diy-sealants-adhesives-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-SA-004",
+   "source_sku": "DIY-SEALANTS-ADHESIVES-004",
+   "type": "simple",
+   "category": "paint-decorating/sealants-adhesives",
+   "name": "Yardline Trade Sealant Or Adhesive 16.3 L",
+   "brand": "Yardline",
+   "short_description": "For joints, gaps and bonding: a sealant or adhesive that is easy to handle and simple to store. Specification: 16.3 L.",
+   "price": 18.35,
+   "qty": 92,
+   "images": [
+    "product/a/4/a41a9492b7bf-diy-sealants-adhesives-004-01.webp",
+    "product/1/0/1021c1bdcc35-diy-sealants-adhesives-004-02.webp",
+    "product/8/b/8be1b7a49120-diy-sealants-adhesives-004-03.webp",
+    "product/b/4/b45708923b11-diy-sealants-adhesives-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-SA-005",
+   "source_sku": "DIY-GROUP-028",
+   "type": "grouped",
+   "category": "paint-decorating/sealants-adhesives",
+   "name": "Fellcraft Trade Sealant Or Adhesive 8.9 L",
+   "brand": "Fellcraft",
+   "short_description": "Built for joints, gaps and bonding, this sealant or adhesive is made to last through daily site use. Specification: 8.9 L.",
+   "price": null,
+   "qty": null,
+   "images": [
+    "product/5/8/583768c25dc5-diy-group-028-01.webp",
+    "product/a/6/a6d34b121116-diy-group-028-02.webp",
+    "product/7/1/712f222266f7-diy-group-028-03.webp",
+    "product/3/7/37fdfd07508e-diy-group-028-04.webp"
+   ],
+   "position": 5,
+   "components": [
+    {
+     "sku": "HY-SA-005-C1",
+     "source_sku": "DIY-SEALANTS-ADHESIVES-001-COMP",
+     "price": 8.37,
+     "images": [
+      "product/5/9/59d28580c2e4-diy-sealants-adhesives-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-SA-005-C2",
+     "source_sku": "DIY-SEALANTS-ADHESIVES-007-COMP",
+     "price": 7.53,
+     "images": [
+      "product/b/2/b28c68f43480-diy-sealants-adhesives-007-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-SA-005-C3",
+     "source_sku": "DIY-SEALANTS-ADHESIVES-013-COMP",
+     "price": 4.63,
+     "images": [
+      "product/f/2/f21fb89ae8b6-diy-sealants-adhesives-013-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-SA-006",
+   "source_sku": "DIY-SEALANTS-ADHESIVES-019",
+   "type": "configurable",
+   "category": "paint-decorating/sealants-adhesives",
+   "name": "Brackwater Trade Sealant Or Adhesive 19.6 L",
+   "brand": "Brackwater",
+   "short_description": "A sealant or adhesive for joints, gaps and bonding, made to last through daily site use. Specification: 19.6 L.",
+   "price": 30.31,
+   "qty": null,
+   "images": [
+    "product/0/a/0a10c5ad37b7-diy-sealants-adhesives-019-01.webp",
+    "product/c/d/cd46b70dea17-diy-sealants-adhesives-019-02.webp",
+    "product/b/b/bb66a5f20f97-diy-sealants-adhesives-019-03.webp",
+    "product/5/4/546d853e3515-diy-sealants-adhesives-019-04.webp"
+   ],
+   "position": 6,
+   "variants": [
+    {
+     "sku": "HY-SA-006-V1",
+     "source_sku": "DIY-SEALANTS-ADHESIVES-019-V1",
+     "attributes": {
+      "colour": "White"
+     },
+     "price": 30.31,
+     "images": [],
+     "qty": 49
+    },
+    {
+     "sku": "HY-SA-006-V2",
+     "source_sku": "DIY-SEALANTS-ADHESIVES-019-V2",
+     "attributes": {
+      "colour": "Anthracite"
+     },
+     "price": 32.73,
+     "images": [],
+     "qty": 32
+    },
+    {
+     "sku": "HY-SA-006-V3",
+     "source_sku": "DIY-SEALANTS-ADHESIVES-019-V3",
+     "attributes": {
+      "colour": "Natural"
+     },
+     "price": 35.16,
+     "images": [],
+     "qty": 16
+    },
+    {
+     "sku": "HY-SA-006-V4",
+     "source_sku": "DIY-SEALANTS-ADHESIVES-019-V4",
+     "attributes": {
+      "colour": "Terracotta"
+     },
+     "price": 37.58,
+     "images": [],
+     "qty": 33
+    }
+   ]
+  },
+  {
+   "sku": "HY-PT-001",
+   "source_sku": "DIY-PAINTING-TOOLS-001",
+   "type": "simple",
+   "category": "paint-decorating/painting-tools",
+   "name": "Stonerow Trade Decorating Tool Standard",
+   "brand": "Stonerow",
+   "short_description": "Our Stonerow decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: Standard.",
+   "price": 71.81,
+   "qty": 41,
+   "images": [
+    "product/e/6/e6fc0a2c3aff-diy-painting-tools-001-01.webp",
+    "product/2/f/2f51f733cbeb-diy-painting-tools-001-02.webp",
+    "product/0/f/0fffa35687a7-diy-painting-tools-001-03.webp",
+    "product/1/0/103b2bc86c3c-diy-painting-tools-001-04.webp"
+   ],
+   "position": 1
+  },
+  {
+   "sku": "HY-PT-002",
+   "source_sku": "DIY-PAINTING-TOOLS-002",
+   "type": "simple",
+   "category": "paint-decorating/painting-tools",
+   "name": "Hollin Site Decorating Tool Extra Large",
+   "brand": "Hollin",
+   "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: Extra Large.",
+   "price": 32.02,
+   "qty": 57,
+   "images": [
+    "product/5/c/5cef862674e8-diy-painting-tools-002-01.webp",
+    "product/8/c/8ce7616192ad-diy-painting-tools-002-02.webp",
+    "product/a/2/a2dfda546967-diy-painting-tools-002-03.webp",
+    "product/7/a/7ac0eb172978-diy-painting-tools-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-PT-003",
+   "source_sku": "DIY-PAINTING-TOOLS-003",
+   "type": "simple",
+   "category": "paint-decorating/painting-tools",
+   "name": "Yardline Site Decorating Tool Large",
+   "brand": "Yardline",
+   "short_description": "Built for cutting in, rolling and clean up, this decorating tool is a dependable choice for trade and serious DIY. Specification: Large.",
+   "price": 19.09,
+   "qty": 33,
+   "images": [
+    "product/7/7/770b40e9351c-diy-painting-tools-003-01.webp",
+    "product/0/6/06b6d922286d-diy-painting-tools-003-02.webp",
+    "product/f/b/fb4c72c3c87b-diy-painting-tools-003-03.webp",
+    "product/b/b/bb2e3d38beb5-diy-painting-tools-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-PT-004",
+   "source_sku": "DIY-PAINTING-TOOLS-004",
+   "type": "simple",
+   "category": "paint-decorating/painting-tools",
+   "name": "Fellcraft Site Decorating Tool Large",
+   "brand": "Fellcraft",
+   "short_description": "A decorating tool for cutting in, rolling and clean up, a dependable choice for trade and serious DIY. Specification: Large.",
+   "price": 50.94,
+   "qty": 77,
+   "images": [
+    "product/5/3/53116482db71-diy-painting-tools-004-01.webp",
+    "product/4/5/452bfbab812e-diy-painting-tools-004-02.webp",
+    "product/2/b/2be7137e4b23-diy-painting-tools-004-03.webp",
+    "product/c/0/c0e0d0168951-diy-painting-tools-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-PT-005",
+   "source_sku": "DIY-PAINTING-TOOLS-019",
+   "type": "configurable",
+   "category": "paint-decorating/painting-tools",
+   "name": "Brackwater Site Decorating Tool 610 mm",
+   "brand": "Brackwater",
+   "short_description": "Our Brackwater decorating tool handles cutting in, rolling and clean up and is a dependable choice for trade and serious DIY. Specification: 610 mm.",
+   "price": 58.26,
+   "qty": null,
+   "images": [
+    "product/0/e/0e455042b26f-diy-painting-tools-019-01.webp",
+    "product/f/9/f9aa74dc4277-diy-painting-tools-019-02.webp",
+    "product/a/6/a63af0d17f0a-diy-painting-tools-019-03.webp",
+    "product/2/c/2cb13219d153-diy-painting-tools-019-04.webp"
+   ],
+   "position": 5,
+   "variants": [
+    {
+     "sku": "HY-PT-005-V1",
+     "source_sku": "DIY-PAINTING-TOOLS-019-V1",
+     "attributes": {
+      "size": "Compact"
+     },
+     "price": 58.26,
+     "images": [],
+     "qty": 34
+    },
+    {
+     "sku": "HY-PT-005-V2",
+     "source_sku": "DIY-PAINTING-TOOLS-019-V2",
+     "attributes": {
+      "size": "Standard"
+     },
+     "price": 62.92,
+     "images": [],
+     "qty": 42
+    },
+    {
+     "sku": "HY-PT-005-V3",
+     "source_sku": "DIY-PAINTING-TOOLS-019-V3",
+     "attributes": {
+      "size": "Large"
+     },
+     "price": 67.58,
+     "images": [],
+     "qty": 44
+    },
+    {
+     "sku": "HY-PT-005-V4",
+     "source_sku": "DIY-PAINTING-TOOLS-019-V4",
+     "attributes": {
+      "size": "Extra Large"
+     },
+     "price": 72.24,
+     "images": [],
+     "qty": 11
+    }
+   ]
+  },
+  {
+   "sku": "HY-PT-006",
+   "source_sku": "DIY-PAINTING-TOOLS-023",
+   "type": "bundle",
+   "category": "paint-decorating/painting-tools",
+   "name": "Stonerow Site Decorating Tool Large",
+   "brand": "Stonerow",
+   "short_description": "For cutting in, rolling and clean up: a decorating tool that is a dependable choice for trade and serious DIY. Specification: Large.",
+   "price": 97.6,
+   "qty": null,
+   "images": [
+    "product/b/b/bb9ad68ed80e-diy-painting-tools-023-01.webp",
+    "product/6/9/697022b2c920-diy-painting-tools-023-02.webp",
+    "product/9/f/9f4c68986d62-diy-painting-tools-023-03.webp",
+    "product/8/f/8fd9cd42acd1-diy-painting-tools-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-PT-006-C1",
+     "source_sku": "DIY-PAINTING-TOOLS-001-COMP",
+     "price": 71.81,
+     "images": [
+      "product/1/0/103b2bc86c3c-diy-painting-tools-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-PT-006-C2",
+     "source_sku": "DIY-PAINTING-TOOLS-002-COMP",
+     "price": 32.02,
+     "images": [
+      "product/7/a/7ac0eb172978-diy-painting-tools-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-SS-001",
+   "source_sku": "DIY-SOCKETS-SWITCHES-001",
+   "type": "simple",
+   "category": "electrical-lighting/sockets-switches",
+   "name": "Hollin Compact Wiring Accessory 233 mm",
+   "brand": "Hollin",
+   "short_description": "Built for replacing and adding outlets, this wiring accessory is priced for crews that buy in quantity. Specification: 233 mm.",
+   "price": 33.16,
+   "qty": 88,
+   "images": [
+    "product/4/9/49249edcf7da-diy-sockets-switches-001-01.webp",
+    "product/d/d/ddd3117bd4ec-diy-sockets-switches-001-02.webp",
+    "product/f/5/f5c05cfc62d8-diy-sockets-switches-001-03.webp",
+    "product/e/7/e7f347551097-diy-sockets-switches-001-04.webp"
+   ],
+   "position": 1
+  },
+  {
+   "sku": "HY-SS-002",
+   "source_sku": "DIY-SOCKETS-SWITCHES-002",
+   "type": "simple",
+   "category": "electrical-lighting/sockets-switches",
+   "name": "Yardline Compact Wiring Accessory 305 mm",
+   "brand": "Yardline",
+   "short_description": "A wiring accessory for replacing and adding outlets, priced for crews that buy in quantity. Specification: 305 mm.",
+   "price": 41.25,
+   "qty": 67,
+   "images": [
+    "product/b/1/b1aedccdec17-diy-sockets-switches-002-01.webp",
+    "product/c/6/c64825e53b84-diy-sockets-switches-002-02.webp",
+    "product/d/d/dd498f8afa45-diy-sockets-switches-002-03.webp",
+    "product/b/e/bec2d03cc6c1-diy-sockets-switches-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-SS-003",
+   "source_sku": "DIY-SOCKETS-SWITCHES-003",
+   "type": "simple",
+   "category": "electrical-lighting/sockets-switches",
+   "name": "Fellcraft Compact Wiring Accessory 296 mm",
+   "brand": "Fellcraft",
+   "short_description": "Our Fellcraft wiring accessory handles replacing and adding outlets and is priced for crews that buy in quantity. Specification: 296 mm.",
+   "price": 59.0,
+   "qty": 32,
+   "images": [
+    "product/3/4/34e4065c522a-diy-sockets-switches-003-01.webp",
+    "product/1/5/15798c37ab20-diy-sockets-switches-003-02.webp",
+    "product/a/2/a20bc3e2f5f2-diy-sockets-switches-003-03.webp",
+    "product/a/1/a11edfe38880-diy-sockets-switches-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-SS-004",
+   "source_sku": "DIY-SOCKETS-SWITCHES-004",
+   "type": "simple",
+   "category": "electrical-lighting/sockets-switches",
+   "name": "Brackwater Compact Wiring Accessory 701 mm",
+   "brand": "Brackwater",
+   "short_description": "For replacing and adding outlets: a wiring accessory that is priced for crews that buy in quantity. Specification: 701 mm.",
+   "price": 83.07,
+   "qty": 55,
+   "images": [
+    "product/0/f/0f69a2b61554-diy-sockets-switches-004-01.webp",
+    "product/a/9/a921556fc1dd-diy-sockets-switches-004-02.webp",
+    "product/b/0/b0a940c44e21-diy-sockets-switches-004-03.webp",
+    "product/2/7/276b81acdac1-diy-sockets-switches-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-SS-005",
+   "source_sku": "DIY-SOCKETS-SWITCHES-019",
+   "type": "configurable",
+   "category": "electrical-lighting/sockets-switches",
+   "name": "Stonerow Compact Wiring Accessory 408 mm",
+   "brand": "Stonerow",
+   "short_description": "Built for replacing and adding outlets, this wiring accessory is easy to handle and simple to store. Specification: 408 mm.",
+   "price": 43.38,
+   "qty": null,
+   "images": [
+    "product/3/4/34400eaa8f03-diy-sockets-switches-019-01.webp",
+    "product/4/c/4c398fb76c72-diy-sockets-switches-019-02.webp",
+    "product/1/8/18ecfc14589d-diy-sockets-switches-019-03.webp",
+    "product/9/b/9b5fea3a3846-diy-sockets-switches-019-04.webp"
+   ],
+   "position": 5,
+   "variants": [
+    {
+     "sku": "HY-SS-005-V1",
+     "source_sku": "DIY-SOCKETS-SWITCHES-019-V1",
+     "attributes": {
+      "metal_finish": "Polished Chrome"
+     },
+     "price": 43.38,
+     "images": [],
+     "qty": 8
+    },
+    {
+     "sku": "HY-SS-005-V2",
+     "source_sku": "DIY-SOCKETS-SWITCHES-019-V2",
+     "attributes": {
+      "metal_finish": "Brushed Nickel"
+     },
+     "price": 46.85,
+     "images": [],
+     "qty": 19
+    },
+    {
+     "sku": "HY-SS-005-V3",
+     "source_sku": "DIY-SOCKETS-SWITCHES-019-V3",
+     "attributes": {
+      "metal_finish": "Matt Black"
+     },
+     "price": 50.32,
+     "images": [],
+     "qty": 11
+    },
+    {
+     "sku": "HY-SS-005-V4",
+     "source_sku": "DIY-SOCKETS-SWITCHES-019-V4",
+     "attributes": {
+      "metal_finish": "Antique Brass"
+     },
+     "price": 53.79,
+     "images": [],
+     "qty": 48
+    }
+   ]
+  },
+  {
+   "sku": "HY-SS-006",
+   "source_sku": "DIY-SOCKETS-SWITCHES-023",
+   "type": "bundle",
+   "category": "electrical-lighting/sockets-switches",
+   "name": "Hollin Plus Wiring Accessory 455 mm",
+   "brand": "Hollin",
+   "short_description": "A wiring accessory for replacing and adding outlets, easy to handle and simple to store. Specification: 455 mm.",
+   "price": 69.95,
+   "qty": null,
+   "images": [
+    "product/3/9/397f4ea62055-diy-sockets-switches-023-01.webp",
+    "product/f/c/fc3ab6ed90f7-diy-sockets-switches-023-02.webp",
+    "product/4/f/4f55a123e247-diy-sockets-switches-023-03.webp",
+    "product/a/a/aaae9c6b69dc-diy-sockets-switches-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-SS-006-C1",
+     "source_sku": "DIY-SOCKETS-SWITCHES-001-COMP",
+     "price": 33.16,
+     "images": [
+      "product/e/7/e7f347551097-diy-sockets-switches-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-SS-006-C2",
+     "source_sku": "DIY-SOCKETS-SWITCHES-002-COMP",
+     "price": 41.25,
+     "images": [
+      "product/b/e/bec2d03cc6c1-diy-sockets-switches-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-IL-001",
+   "source_sku": "DIY-INDOOR-LIGHTING-001",
+   "type": "simple",
+   "category": "electrical-lighting/indoor-lighting",
+   "name": "Yardline Plus Indoor Light Fitting 2110 mm",
+   "brand": "Yardline",
+   "short_description": "Our Yardline indoor light fitting handles kitchens, hallways and living rooms and is easy to handle and simple to store. Specification: 2110 mm.",
+   "price": 303.94,
+   "qty": 33,
+   "images": [
+    "product/0/4/04d4be3a6ca4-diy-indoor-lighting-001-01.webp",
+    "product/0/9/09c9d12c9aa1-diy-indoor-lighting-001-02.webp",
+    "product/8/d/8d608376ce1e-diy-indoor-lighting-001-03.webp",
+    "product/d/b/db708169a440-diy-indoor-lighting-001-04.webp"
+   ],
+   "position": 1,
+   "new": true
+  },
+  {
+   "sku": "HY-IL-002",
+   "source_sku": "DIY-INDOOR-LIGHTING-002",
+   "type": "simple",
+   "category": "electrical-lighting/indoor-lighting",
+   "name": "Fellcraft Plus Indoor Light Fitting 2087 mm",
+   "brand": "Fellcraft",
+   "short_description": "For kitchens, hallways and living rooms: a indoor light fitting that is easy to handle and simple to store. Specification: 2087 mm.",
+   "price": 259.02,
+   "qty": 28,
+   "images": [
+    "product/6/b/6b30d373a906-diy-indoor-lighting-002-01.webp",
+    "product/0/8/08c07282944a-diy-indoor-lighting-002-02.webp",
+    "product/f/3/f31df1e93aab-diy-indoor-lighting-002-03.webp",
+    "product/1/4/14662cbb1bd8-diy-indoor-lighting-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-IL-003",
+   "source_sku": "DIY-INDOOR-LIGHTING-003",
+   "type": "simple",
+   "category": "electrical-lighting/indoor-lighting",
+   "name": "Brackwater Plus Indoor Light Fitting 2016 mm",
+   "brand": "Brackwater",
+   "short_description": "Built for kitchens, hallways and living rooms, this indoor light fitting is made to last through daily site use. Specification: 2016 mm.",
+   "price": 237.72,
+   "qty": 78,
+   "images": [
+    "product/c/a/caabb61f40b6-diy-indoor-lighting-003-01.webp",
+    "product/8/f/8f292aa01112-diy-indoor-lighting-003-02.webp",
+    "product/2/8/28fc65fb93f3-diy-indoor-lighting-003-03.webp",
+    "product/0/6/060d336aa99e-diy-indoor-lighting-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-IL-004",
+   "source_sku": "DIY-INDOOR-LIGHTING-004",
+   "type": "simple",
+   "category": "electrical-lighting/indoor-lighting",
+   "name": "Stonerow Plus Indoor Light Fitting 1985 mm",
+   "brand": "Stonerow",
+   "short_description": "A indoor light fitting for kitchens, hallways and living rooms, made to last through daily site use. Specification: 1985 mm.",
+   "price": 155.35,
+   "qty": 29,
+   "images": [
+    "product/0/9/0940d078862f-diy-indoor-lighting-004-01.webp",
+    "product/5/e/5ede497b81dc-diy-indoor-lighting-004-02.webp",
+    "product/2/9/2987f6e9dbf2-diy-indoor-lighting-004-03.webp",
+    "product/2/d/2d97338ce3c8-diy-indoor-lighting-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-IL-005",
+   "source_sku": "DIY-INDOOR-LIGHTING-019",
+   "type": "configurable",
+   "category": "electrical-lighting/indoor-lighting",
+   "name": "Hollin Pro Indoor Light Fitting 2052 mm",
+   "brand": "Hollin",
+   "short_description": "Our Hollin indoor light fitting handles kitchens, hallways and living rooms and is made to last through daily site use. Specification: 2052 mm.",
+   "price": 47.68,
+   "qty": null,
+   "images": [
+    "product/4/b/4bac9cdf4718-diy-indoor-lighting-019-01.webp",
+    "product/5/b/5b1ed8d1cbf0-diy-indoor-lighting-019-02.webp",
+    "product/5/d/5d2203fa3c40-diy-indoor-lighting-019-03.webp",
+    "product/c/3/c38d0b26df67-diy-indoor-lighting-019-04.webp"
+   ],
+   "position": 5,
+   "variants": [
+    {
+     "sku": "HY-IL-005-V1",
+     "source_sku": "DIY-INDOOR-LIGHTING-019-V1",
+     "attributes": {
+      "metal_finish": "Polished Chrome"
+     },
+     "price": 47.68,
+     "images": [],
+     "qty": 26
+    },
+    {
+     "sku": "HY-IL-005-V2",
+     "source_sku": "DIY-INDOOR-LIGHTING-019-V2",
+     "attributes": {
+      "metal_finish": "Brushed Nickel"
+     },
+     "price": 51.49,
+     "images": [],
+     "qty": 41
+    },
+    {
+     "sku": "HY-IL-005-V3",
+     "source_sku": "DIY-INDOOR-LIGHTING-019-V3",
+     "attributes": {
+      "metal_finish": "Matt Black"
+     },
+     "price": 55.31,
+     "images": [],
+     "qty": 12
+    },
+    {
+     "sku": "HY-IL-005-V4",
+     "source_sku": "DIY-INDOOR-LIGHTING-019-V4",
+     "attributes": {
+      "metal_finish": "Antique Brass"
+     },
+     "price": 59.12,
+     "images": [],
+     "qty": 15
+    }
+   ]
+  },
+  {
+   "sku": "HY-IL-006",
+   "source_sku": "DIY-INDOOR-LIGHTING-023",
+   "type": "bundle",
+   "category": "electrical-lighting/indoor-lighting",
+   "name": "Yardline Pro Indoor Light Fitting 2075 mm",
+   "brand": "Yardline",
+   "short_description": "For kitchens, hallways and living rooms: a indoor light fitting that is made to last through daily site use. Specification: 2075 mm.",
+   "price": 529.18,
+   "qty": null,
+   "images": [
+    "product/c/3/c3910abfbe9d-diy-indoor-lighting-023-01.webp",
+    "product/9/5/9524ab9b5288-diy-indoor-lighting-023-02.webp",
+    "product/2/8/285d966cb304-diy-indoor-lighting-023-03.webp",
+    "product/6/6/66ac6b4c3ff3-diy-indoor-lighting-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-IL-006-C1",
+     "source_sku": "DIY-INDOOR-LIGHTING-001-COMP",
+     "price": 303.94,
+     "images": [
+      "product/d/b/db708169a440-diy-indoor-lighting-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-IL-006-C2",
+     "source_sku": "DIY-INDOOR-LIGHTING-002-COMP",
+     "price": 259.02,
+     "images": [
+      "product/1/4/14662cbb1bd8-diy-indoor-lighting-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-WL-001",
+   "source_sku": "DIY-WORK-LIGHTS-001",
+   "type": "simple",
+   "category": "electrical-lighting/work-lights",
+   "name": "Fellcraft Pro Work Light 230 V Corded",
+   "brand": "Fellcraft",
+   "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 230 V Corded.",
+   "price": 69.43,
+   "qty": 15,
+   "images": [
+    "product/0/3/0342fda777a6-diy-work-lights-001-01.webp",
+    "product/d/5/d5d8f53c392a-diy-work-lights-001-02.webp",
+    "product/6/6/66142b93446e-diy-work-lights-001-03.webp",
+    "product/4/2/42cc80becd98-diy-work-lights-001-04.webp"
+   ],
+   "position": 1,
+   "special_price": 52.07
+  },
+  {
+   "sku": "HY-WL-002",
+   "source_sku": "DIY-WORK-LIGHTS-002",
+   "type": "simple",
+   "category": "electrical-lighting/work-lights",
+   "name": "Brackwater Pro Work Light 18 V Cordless",
+   "brand": "Brackwater",
+   "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 18 V Cordless.",
+   "price": 193.41,
+   "qty": 62,
+   "images": [
+    "product/6/5/65b860a88138-diy-work-lights-002-01.webp",
+    "product/6/1/6140028077bd-diy-work-lights-002-02.webp",
+    "product/4/0/40f94dfb8053-diy-work-lights-002-03.webp",
+    "product/b/e/bea97a3dfc8b-diy-work-lights-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-WL-003",
+   "source_sku": "DIY-WORK-LIGHTS-003",
+   "type": "simple",
+   "category": "electrical-lighting/work-lights",
+   "name": "Stonerow Pro Work Light 12 V Cordless",
+   "brand": "Stonerow",
+   "short_description": "Our Stonerow work light handles lighting a site or workshop after dark and is a dependable choice for trade and serious DIY. Specification: 12 V Cordless.",
+   "price": 96.59,
+   "qty": 43,
+   "images": [
+    "product/1/c/1c3b54bec24d-diy-work-lights-003-01.webp",
+    "product/2/e/2ea52a0af581-diy-work-lights-003-02.webp",
+    "product/2/4/24d044f4016f-diy-work-lights-003-03.webp",
+    "product/a/4/a4ad3cba4b0d-diy-work-lights-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-WL-004",
+   "source_sku": "DIY-WORK-LIGHTS-004",
+   "type": "simple",
+   "category": "electrical-lighting/work-lights",
+   "name": "Hollin Trade Work Light 12 V Cordless",
+   "brand": "Hollin",
+   "short_description": "For lighting a site or workshop after dark: a work light that is a dependable choice for trade and serious DIY. Specification: 12 V Cordless.",
+   "price": 122.21,
+   "qty": 23,
+   "images": [
+    "product/f/a/fa908c1546f2-diy-work-lights-004-01.webp",
+    "product/e/d/ed8de73587fc-diy-work-lights-004-02.webp",
+    "product/8/0/808389be0ccf-diy-work-lights-004-03.webp",
+    "product/d/4/d4c9aa9ef50e-diy-work-lights-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-WL-005",
+   "source_sku": "DIY-GROUP-047",
+   "type": "grouped",
+   "category": "electrical-lighting/work-lights",
+   "name": "Yardline Trade Work Light 18 V Cordless",
+   "brand": "Yardline",
+   "short_description": "Built for lighting a site or workshop after dark, this work light is priced for crews that buy in quantity. Specification: 18 V Cordless.",
+   "price": null,
+   "qty": null,
+   "images": [
+    "product/0/d/0d43f9ec71d7-diy-group-047-01.webp",
+    "product/4/7/47a380216eae-diy-group-047-02.webp",
+    "product/9/6/96e5f7f9d9da-diy-group-047-03.webp",
+    "product/3/d/3d8689dbca96-diy-group-047-04.webp"
+   ],
+   "position": 5,
+   "components": [
+    {
+     "sku": "HY-WL-005-C1",
+     "source_sku": "DIY-WORK-LIGHTS-001-COMP",
+     "price": 69.43,
+     "images": [
+      "product/4/2/42cc80becd98-diy-work-lights-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-WL-005-C2",
+     "source_sku": "DIY-WORK-LIGHTS-007-COMP",
+     "price": 260.39,
+     "images": [
+      "product/e/b/ebb051b4d92f-diy-work-lights-007-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-WL-005-C3",
+     "source_sku": "DIY-WORK-LIGHTS-013-COMP",
+     "price": 269.43,
+     "images": [
+      "product/f/a/fad3ad54059d-diy-work-lights-013-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-WL-006",
+   "source_sku": "DIY-WORK-LIGHTS-019",
+   "type": "configurable",
+   "category": "electrical-lighting/work-lights",
+   "name": "Fellcraft Trade Work Light 447 mm",
+   "brand": "Fellcraft",
+   "short_description": "A work light for lighting a site or workshop after dark, priced for crews that buy in quantity. Specification: 447 mm.",
+   "price": 166.11,
+   "qty": null,
+   "images": [
+    "product/6/e/6e775d3cc3ac-diy-work-lights-019-01.webp",
+    "product/3/9/397ea4b76ab2-diy-work-lights-019-02.webp",
+    "product/e/a/eac3cf51fd58-diy-work-lights-019-03.webp",
+    "product/b/1/b1f893cdb785-diy-work-lights-019-04.webp"
+   ],
+   "position": 6,
+   "variants": [
+    {
+     "sku": "HY-WL-006-V1",
+     "source_sku": "DIY-WORK-LIGHTS-019-V1",
+     "attributes": {
+      "power_platform": "12 V Cordless"
+     },
+     "price": 166.11,
+     "images": [],
+     "qty": 9
+    },
+    {
+     "sku": "HY-WL-006-V2",
+     "source_sku": "DIY-WORK-LIGHTS-019-V2",
+     "attributes": {
+      "power_platform": "18 V Cordless"
+     },
+     "price": 179.4,
+     "images": [],
+     "qty": 43
+    },
+    {
+     "sku": "HY-WL-006-V3",
+     "source_sku": "DIY-WORK-LIGHTS-019-V3",
+     "attributes": {
+      "power_platform": "40 V Cordless"
+     },
+     "price": 192.69,
+     "images": [],
+     "qty": 14
+    },
+    {
+     "sku": "HY-WL-006-V4",
+     "source_sku": "DIY-WORK-LIGHTS-019-V4",
+     "attributes": {
+      "power_platform": "230 V Corded"
+     },
+     "price": 205.98,
+     "images": [],
+     "qty": 48
+    }
+   ]
+  },
+  {
+   "sku": "HY-D-001",
+   "source_sku": "DIY-DECKING-001",
+   "type": "simple",
+   "category": "garden-site/decking",
+   "name": "Brackwater Trade Decking Board Or Kit 2062 mm",
+   "brand": "Brackwater",
+   "short_description": "Our Brackwater decking board or kit handles patios, raised decks and garden paths and is priced for crews that buy in quantity. Specification: 2062 mm.",
+   "price": 26.28,
+   "qty": 62,
+   "images": [
+    "product/8/f/8fabbd997fa0-diy-decking-001-01.webp",
+    "product/6/b/6befc42d43cf-diy-decking-001-02.webp",
+    "product/a/4/a45aff95ce67-diy-decking-001-03.webp",
+    "product/6/2/623124719a91-diy-decking-001-04.webp"
+   ],
+   "position": 1,
+   "special_price": 19.71
+  },
+  {
+   "sku": "HY-D-002",
+   "source_sku": "DIY-DECKING-002",
+   "type": "simple",
+   "category": "garden-site/decking",
+   "name": "Stonerow Trade Decking Board Or Kit 1065 mm",
+   "brand": "Stonerow",
+   "short_description": "For patios, raised decks and garden paths: a decking board or kit that is priced for crews that buy in quantity. Specification: 1065 mm.",
+   "price": 171.92,
+   "qty": 60,
+   "images": [
+    "product/e/2/e20f3aa2c92f-diy-decking-002-01.webp",
+    "product/6/9/698ebb1fd94c-diy-decking-002-02.webp",
+    "product/5/1/518225bd780e-diy-decking-002-03.webp",
+    "product/c/4/c497294919cc-diy-decking-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-D-003",
+   "source_sku": "DIY-DECKING-003",
+   "type": "simple",
+   "category": "garden-site/decking",
+   "name": "Hollin Site Decking Board Or Kit 1658 mm",
+   "brand": "Hollin",
+   "short_description": "Built for patios, raised decks and garden paths, this decking board or kit is easy to handle and simple to store. Specification: 1658 mm.",
+   "price": 73.57,
+   "qty": 14,
+   "images": [
+    "product/5/1/517c9d47e8f5-diy-decking-003-01.webp",
+    "product/7/a/7a309994548b-diy-decking-003-02.webp",
+    "product/7/0/702c8994fc26-diy-decking-003-03.webp",
+    "product/6/4/641d3c15ca53-diy-decking-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-D-004",
+   "source_sku": "DIY-DECKING-004",
+   "type": "simple",
+   "category": "garden-site/decking",
+   "name": "Yardline Site Decking Board Or Kit 2689 mm",
+   "brand": "Yardline",
+   "short_description": "A decking board or kit for patios, raised decks and garden paths, easy to handle and simple to store. Specification: 2689 mm.",
+   "price": 36.01,
+   "qty": 85,
+   "images": [
+    "product/8/8/88c5a65b00a3-diy-decking-004-01.webp",
+    "product/5/1/51b6677164ff-diy-decking-004-02.webp",
+    "product/6/2/62ee09e5307d-diy-decking-004-03.webp",
+    "product/0/2/02eb21e4be10-diy-decking-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-D-005",
+   "source_sku": "DIY-DECKING-019",
+   "type": "configurable",
+   "category": "garden-site/decking",
+   "name": "Fellcraft Site Decking Board Or Kit 1288 mm",
+   "brand": "Fellcraft",
+   "short_description": "Our Fellcraft decking board or kit handles patios, raised decks and garden paths and is easy to handle and simple to store. Specification: 1288 mm.",
+   "price": 76.04,
+   "qty": null,
+   "images": [
+    "product/3/8/38236efaa4ed-diy-decking-019-01.webp",
+    "product/5/b/5bd561d821ff-diy-decking-019-02.webp",
+    "product/3/d/3d0f846c5a06-diy-decking-019-03.webp",
+    "product/0/2/0205657d4c37-diy-decking-019-04.webp"
+   ],
+   "position": 5,
+   "variants": [
+    {
+     "sku": "HY-D-005-V1",
+     "source_sku": "DIY-DECKING-019-V1",
+     "attributes": {
+      "colour": "White"
+     },
+     "price": 76.04,
+     "images": [],
+     "qty": 26
+    },
+    {
+     "sku": "HY-D-005-V2",
+     "source_sku": "DIY-DECKING-019-V2",
+     "attributes": {
+      "colour": "Anthracite"
+     },
+     "price": 82.12,
+     "images": [],
+     "qty": 27
+    },
+    {
+     "sku": "HY-D-005-V3",
+     "source_sku": "DIY-DECKING-019-V3",
+     "attributes": {
+      "colour": "Natural"
+     },
+     "price": 88.21,
+     "images": [],
+     "qty": 25
+    },
+    {
+     "sku": "HY-D-005-V4",
+     "source_sku": "DIY-DECKING-019-V4",
+     "attributes": {
+      "colour": "Terracotta"
+     },
+     "price": 94.29,
+     "images": [],
+     "qty": 16
+    }
+   ]
+  },
+  {
+   "sku": "HY-D-006",
+   "source_sku": "DIY-DECKING-023",
+   "type": "bundle",
+   "category": "garden-site/decking",
+   "name": "Brackwater Site Decking Board Or Kit 2542 mm",
+   "brand": "Brackwater",
+   "short_description": "For patios, raised decks and garden paths: a decking board or kit that is easy to handle and simple to store. Specification: 2542 mm.",
+   "price": 186.31,
+   "qty": null,
+   "images": [
+    "product/3/3/33abf20487fe-diy-decking-023-01.webp",
+    "product/f/8/f841fc893653-diy-decking-023-02.webp",
+    "product/6/9/69843283f1af-diy-decking-023-03.webp",
+    "product/4/c/4ce42a0961aa-diy-decking-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-D-006-C1",
+     "source_sku": "DIY-DECKING-001-COMP",
+     "price": 26.28,
+     "images": [
+      "product/6/2/623124719a91-diy-decking-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-D-006-C2",
+     "source_sku": "DIY-DECKING-002-COMP",
+     "price": 171.92,
+     "images": [
+      "product/c/4/c497294919cc-diy-decking-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-HGT-001",
+   "source_sku": "DIY-HAND-GARDEN-TOOLS-001",
+   "type": "simple",
+   "category": "garden-site/hand-garden-tools",
+   "name": "Stonerow Site Garden Hand Tool Compact",
+   "brand": "Stonerow",
+   "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: Compact.",
+   "price": 79.16,
+   "qty": 77,
+   "images": [
+    "product/4/4/440b64452d5d-diy-hand-garden-tools-001-01.webp",
+    "product/b/2/b205d475630c-diy-hand-garden-tools-001-02.webp",
+    "product/1/7/17e14daa2fba-diy-hand-garden-tools-001-03.webp",
+    "product/c/d/cd91f3e66d8d-diy-hand-garden-tools-001-04.webp"
+   ],
+   "position": 1
+  },
+  {
+   "sku": "HY-HGT-002",
+   "source_sku": "DIY-HAND-GARDEN-TOOLS-002",
+   "type": "simple",
+   "category": "garden-site/hand-garden-tools",
+   "name": "Hollin Compact Garden Hand Tool Large",
+   "brand": "Hollin",
+   "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: Large.",
+   "price": 120.65,
+   "qty": 57,
+   "images": [
+    "product/0/9/090ef5dd215c-diy-hand-garden-tools-002-01.webp",
+    "product/c/f/cf8aec41c599-diy-hand-garden-tools-002-02.webp",
+    "product/a/a/aa11a99c402d-diy-hand-garden-tools-002-03.webp",
+    "product/3/0/3037897aac0c-diy-hand-garden-tools-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-HGT-003",
+   "source_sku": "DIY-HAND-GARDEN-TOOLS-003",
+   "type": "simple",
+   "category": "garden-site/hand-garden-tools",
+   "name": "Yardline Compact Garden Hand Tool Extra Large",
+   "brand": "Yardline",
+   "short_description": "Our Yardline garden hand tool handles digging, pruning and tidying and is made to last through daily site use. Specification: Extra Large.",
+   "price": 21.24,
+   "qty": 68,
+   "images": [
+    "product/8/8/88f4648b9006-diy-hand-garden-tools-003-01.webp",
+    "product/7/a/7afbe71ddba7-diy-hand-garden-tools-003-02.webp",
+    "product/f/9/f974b51f1eba-diy-hand-garden-tools-003-03.webp",
+    "product/a/3/a3ddf3baaf07-diy-hand-garden-tools-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-HGT-004",
+   "source_sku": "DIY-HAND-GARDEN-TOOLS-004",
+   "type": "simple",
+   "category": "garden-site/hand-garden-tools",
+   "name": "Fellcraft Compact Garden Hand Tool Extra Large",
+   "brand": "Fellcraft",
+   "short_description": "For digging, pruning and tidying: a garden hand tool that is made to last through daily site use. Specification: Extra Large.",
+   "price": 117.54,
+   "qty": 89,
+   "images": [
+    "product/b/8/b865e07bad37-diy-hand-garden-tools-004-01.webp",
+    "product/e/c/ec898404d9b5-diy-hand-garden-tools-004-02.webp",
+    "product/3/2/326fc535cfaf-diy-hand-garden-tools-004-03.webp",
+    "product/8/0/809edc227171-diy-hand-garden-tools-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-HGT-005",
+   "source_sku": "DIY-GROUP-076",
+   "type": "grouped",
+   "category": "garden-site/hand-garden-tools",
+   "name": "Brackwater Compact Garden Hand Tool Compact",
+   "brand": "Brackwater",
+   "short_description": "Built for digging, pruning and tidying, this garden hand tool is a dependable choice for trade and serious DIY. Specification: Compact.",
+   "price": null,
+   "qty": null,
+   "images": [
+    "product/6/e/6e49d3d15ab7-diy-group-076-01.webp",
+    "product/8/6/8600b637b1de-diy-group-076-02.webp",
+    "product/7/c/7c1451b9fccc-diy-group-076-03.webp",
+    "product/8/7/873a78758c7a-diy-group-076-04.webp"
+   ],
+   "position": 5,
+   "components": [
+    {
+     "sku": "HY-HGT-005-C1",
+     "source_sku": "DIY-HAND-GARDEN-TOOLS-001-COMP",
+     "price": 79.16,
+     "images": [
+      "product/c/d/cd91f3e66d8d-diy-hand-garden-tools-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-HGT-005-C2",
+     "source_sku": "DIY-HAND-GARDEN-TOOLS-007-COMP",
+     "price": 70.67,
+     "images": [
+      "product/a/0/a083216f5f47-diy-hand-garden-tools-007-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-HGT-005-C3",
+     "source_sku": "DIY-HAND-GARDEN-TOOLS-013-COMP",
+     "price": 6.82,
+     "images": [
+      "product/e/7/e7ad38d0d964-diy-hand-garden-tools-013-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-HGT-006",
+   "source_sku": "DIY-HAND-GARDEN-TOOLS-023",
+   "type": "bundle",
+   "category": "garden-site/hand-garden-tools",
+   "name": "Stonerow Compact Garden Hand Tool Extra Large",
+   "brand": "Stonerow",
+   "short_description": "A garden hand tool for digging, pruning and tidying, a dependable choice for trade and serious DIY. Specification: Extra Large.",
+   "price": 187.82,
+   "qty": null,
+   "images": [
+    "product/7/c/7ccce171246a-diy-hand-garden-tools-023-01.webp",
+    "product/3/c/3c47313d2c45-diy-hand-garden-tools-023-02.webp",
+    "product/e/9/e9f55c0a7dc9-diy-hand-garden-tools-023-03.webp",
+    "product/6/7/67d69e001bcc-diy-hand-garden-tools-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-HGT-006-C1",
+     "source_sku": "DIY-HAND-GARDEN-TOOLS-001-COMP",
+     "price": 79.16,
+     "images": [
+      "product/c/d/cd91f3e66d8d-diy-hand-garden-tools-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-HGT-006-C2",
+     "source_sku": "DIY-HAND-GARDEN-TOOLS-002-COMP",
+     "price": 120.65,
+     "images": [
+      "product/3/0/3037897aac0c-diy-hand-garden-tools-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-SWP-001",
+   "source_sku": "DIY-SAFETY-WORKWEAR-PPE-001",
+   "type": "simple",
+   "category": "garden-site/safety-workwear-ppe",
+   "name": "Hollin Plus Personal Protective Product Standard",
+   "brand": "Hollin",
+   "short_description": "Our Hollin personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: Standard.",
+   "price": 91.91,
+   "qty": 76,
+   "images": [
+    "product/d/0/d0a2a3e9e74a-diy-safety-workwear-ppe-001-01.webp",
+    "product/0/3/0336706da568-diy-safety-workwear-ppe-001-02.webp",
+    "product/f/b/fb3585469829-diy-safety-workwear-ppe-001-03.webp",
+    "product/8/2/8249320a941b-diy-safety-workwear-ppe-001-04.webp"
+   ],
+   "position": 1,
+   "new": true
+  },
+  {
+   "sku": "HY-SWP-002",
+   "source_sku": "DIY-SAFETY-WORKWEAR-PPE-002",
+   "type": "simple",
+   "category": "garden-site/safety-workwear-ppe",
+   "name": "Yardline Plus Personal Protective Product Extra Large",
+   "brand": "Yardline",
+   "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: Extra Large.",
+   "price": 128.09,
+   "qty": 90,
+   "images": [
+    "product/1/e/1eb7459fe254-diy-safety-workwear-ppe-002-01.webp",
+    "product/5/e/5ecc99118a77-diy-safety-workwear-ppe-002-02.webp",
+    "product/a/7/a78fc02a3532-diy-safety-workwear-ppe-002-03.webp",
+    "product/6/0/60c93d0fed7c-diy-safety-workwear-ppe-002-04.webp"
+   ],
+   "position": 2
+  },
+  {
+   "sku": "HY-SWP-003",
+   "source_sku": "DIY-SAFETY-WORKWEAR-PPE-003",
+   "type": "simple",
+   "category": "garden-site/safety-workwear-ppe",
+   "name": "Fellcraft Plus Personal Protective Product Large",
+   "brand": "Fellcraft",
+   "short_description": "Built for staying protected on site, this personal protective product is priced for crews that buy in quantity. Specification: Large.",
+   "price": 92.64,
+   "qty": 25,
+   "images": [
+    "product/1/f/1fb3827d88af-diy-safety-workwear-ppe-003-01.webp",
+    "product/8/c/8c35668de1f7-diy-safety-workwear-ppe-003-02.webp",
+    "product/f/e/feb0e06433ee-diy-safety-workwear-ppe-003-03.webp",
+    "product/d/8/d876f5887cd3-diy-safety-workwear-ppe-003-04.webp"
+   ],
+   "position": 3
+  },
+  {
+   "sku": "HY-SWP-004",
+   "source_sku": "DIY-SAFETY-WORKWEAR-PPE-004",
+   "type": "simple",
+   "category": "garden-site/safety-workwear-ppe",
+   "name": "Brackwater Plus Personal Protective Product Large",
+   "brand": "Brackwater",
+   "short_description": "A personal protective product for staying protected on site, priced for crews that buy in quantity. Specification: Large.",
+   "price": 62.6,
+   "qty": 73,
+   "images": [
+    "product/1/a/1a4d6737de45-diy-safety-workwear-ppe-004-01.webp",
+    "product/4/f/4ff51b121190-diy-safety-workwear-ppe-004-02.webp",
+    "product/f/f/ff373c5b5cf5-diy-safety-workwear-ppe-004-03.webp",
+    "product/a/6/a661a83a85f4-diy-safety-workwear-ppe-004-04.webp"
+   ],
+   "position": 4
+  },
+  {
+   "sku": "HY-SWP-005",
+   "source_sku": "DIY-SAFETY-WORKWEAR-PPE-019",
+   "type": "configurable",
+   "category": "garden-site/safety-workwear-ppe",
+   "name": "Stonerow Plus Personal Protective Product 642 mm",
+   "brand": "Stonerow",
+   "short_description": "Our Stonerow personal protective product handles staying protected on site and is priced for crews that buy in quantity. Specification: 642 mm.",
+   "price": 83.58,
+   "qty": null,
+   "images": [
+    "product/e/6/e635fde60272-diy-safety-workwear-ppe-019-01.webp",
+    "product/e/6/e6ff0cb07cfc-diy-safety-workwear-ppe-019-02.webp",
+    "product/8/7/87c820b35f4f-diy-safety-workwear-ppe-019-03.webp",
+    "product/1/8/181d8c384ebb-diy-safety-workwear-ppe-019-04.webp"
+   ],
+   "position": 5,
+   "variants": [
+    {
+     "sku": "HY-SWP-005-V1",
+     "source_sku": "DIY-SAFETY-WORKWEAR-PPE-019-V1",
+     "attributes": {
+      "size": "Compact"
+     },
+     "price": 83.58,
+     "images": [],
+     "qty": 26
+    },
+    {
+     "sku": "HY-SWP-005-V2",
+     "source_sku": "DIY-SAFETY-WORKWEAR-PPE-019-V2",
+     "attributes": {
+      "size": "Standard"
+     },
+     "price": 90.27,
+     "images": [],
+     "qty": 23
+    },
+    {
+     "sku": "HY-SWP-005-V3",
+     "source_sku": "DIY-SAFETY-WORKWEAR-PPE-019-V3",
+     "attributes": {
+      "size": "Large"
+     },
+     "price": 96.95,
+     "images": [],
+     "qty": 27
+    },
+    {
+     "sku": "HY-SWP-005-V4",
+     "source_sku": "DIY-SAFETY-WORKWEAR-PPE-019-V4",
+     "attributes": {
+      "size": "Extra Large"
+     },
+     "price": 103.64,
+     "images": [],
+     "qty": 47
+    }
+   ]
+  },
+  {
+   "sku": "HY-SWP-006",
+   "source_sku": "DIY-SAFETY-WORKWEAR-PPE-023",
+   "type": "bundle",
+   "category": "garden-site/safety-workwear-ppe",
+   "name": "Hollin Pro Personal Protective Product Large",
+   "brand": "Hollin",
+   "short_description": "For staying protected on site: a personal protective product that is priced for crews that buy in quantity. Specification: Large.",
+   "price": 206.8,
+   "qty": null,
+   "images": [
+    "product/5/1/51b9d9301559-diy-safety-workwear-ppe-023-01.webp",
+    "product/3/b/3b6a24e8212d-diy-safety-workwear-ppe-023-02.webp",
+    "product/2/6/269bc334b434-diy-safety-workwear-ppe-023-03.webp",
+    "product/e/a/eaaa5c6438b1-diy-safety-workwear-ppe-023-04.webp"
+   ],
+   "position": 6,
+   "components": [
+    {
+     "sku": "HY-SWP-006-C1",
+     "source_sku": "DIY-SAFETY-WORKWEAR-PPE-001-COMP",
+     "price": 91.91,
+     "images": [
+      "product/8/2/8249320a941b-diy-safety-workwear-ppe-001-04.webp"
+     ],
+     "in_source": true
+    },
+    {
+     "sku": "HY-SWP-006-C2",
+     "source_sku": "DIY-SAFETY-WORKWEAR-PPE-002-COMP",
+     "price": 128.09,
+     "images": [
+      "product/6/0/60c93d0fed7c-diy-safety-workwear-ppe-002-04.webp"
+     ],
+     "in_source": true
+    }
+   ]
+  },
+  {
+   "sku": "HY-SVC-001",
+   "source_sku": null,
+   "type": "virtual",
+   "category": "building-materials",
+   "name": "Hollin Site Delivery Booking",
+   "brand": "Hollin",
+   "short_description": "Book a two hour delivery window for pallet and long load orders. We call ahead on the day.",
+   "price": 35.0,
+   "qty": 999,
+   "images": [],
+   "position": 99
+  }
+ ]
+}

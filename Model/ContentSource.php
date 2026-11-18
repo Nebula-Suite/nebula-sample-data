@@ -1,0 +1,526 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Nebula\SampleData\Model;
+
+use Magento\Framework\Component\ComponentRegistrar;
+use Magento\Framework\Serialize\Serializer\Json;
+
+/**
+ * Reads the engine neutral content set (content/) and shapes it into the sections a magento2-seed
+ * profile and the sample plugins consume. content/ is the only place the sample's text and catalog
+ * live; nothing here repeats it.
+ */
+class ContentSource
+{
+    public const ROOT = 'Default Category';
+    public const MEDIA_DIR = 'wysiwyg/sample';
+    public const BLOCK_PREFIX = 'sample-';
+
+    private const PRODUCT_COLUMNS = [
+        'sku', 'store_view_code', 'attribute_set_code', 'product_type', 'categories', 'product_websites', 'name',
+        'description', 'short_description', 'weight', 'product_online', 'tax_class_name', 'visibility', 'price',
+        'special_price', 'news_from_date', 'url_key', 'qty', 'is_in_stock', 'manage_stock', 'additional_attributes',
+        'base_image', 'small_image', 'thumbnail_image', 'configurable_variations', 'configurable_variation_labels',
+        'bundle_price_type', 'bundle_sku_type', 'bundle_price_view', 'bundle_weight_type', 'bundle_values',
+        'associated_skus',
+    ];
+    private const EMAIL_CONFIG_PATHS = [
+        'sales_email_order_template' => 'sales_email/order/template',
+        'sales_email_invoice_template' => 'sales_email/invoice/template',
+        'sales_email_shipment_template' => 'sales_email/shipment/template',
+        'sales_email_creditmemo_template' => 'sales_email/creditmemo/template',
+        'customer_create_account_email_template' => 'customer/create_account/email_template',
+        'customer_password_forgot_email_template' => 'customer/password/forgot_email_template',
+    ];
+    private const ATTRIBUTE_SET = 'Hollin Yard';
+    private const NOT_VISIBLE = 'Not Visible Individually';
+    private const VISIBLE = 'Catalog, Search';
+
+    public function __construct(
+        private readonly ComponentRegistrar $registrar,
+        private readonly Json $json
+    ) {
+    }
+
+    /**
+     * @return string absolute path of the content directory
+     */
+    public function dir(): string
+    {
+        $module = (string) $this->registrar->getPath(ComponentRegistrar::MODULE, 'Nebula_SampleData');
+
+        return $module . '/content';
+    }
+
+    /**
+     * @return string absolute path of the shipped placeholder images
+     */
+    public function assetsDir(): string
+    {
+        return (string) $this->registrar->getPath(ComponentRegistrar::MODULE, 'Nebula_SampleData') . '/assets';
+    }
+
+    /**
+     * @param string $relative path inside content/
+     * @return array<string, mixed>
+     */
+    public function json(string $relative): array
+    {
+        $raw = file_get_contents($this->dir() . '/' . $relative);
+        if ($raw === false) {
+            throw new \RuntimeException(sprintf('Sample content file %s is missing.', $relative));
+        }
+
+        return (array) $this->json->unserialize($raw);
+    }
+
+    /**
+     * @param string $relative path inside content/
+     * @return string
+     */
+    public function html(string $relative): string
+    {
+        $raw = file_get_contents($this->dir() . '/' . $relative);
+        if ($raw === false) {
+            throw new \RuntimeException(sprintf('Sample content file %s is missing.', $relative));
+        }
+
+        return $raw;
+    }
+
+    /**
+     * Points /media/sample/<slot>.webp references at the media library folder the sample fills.
+     *
+     * @param string $html
+     * @return string
+     */
+    public function withMedia(string $html): string
+    {
+        return (string) preg_replace(
+            '#(["\'])/media/sample/([a-z0-9-]+\.webp)\1#',
+            '$1{{media url="' . self::MEDIA_DIR . '/$2"}}$1',
+            $html
+        );
+    }
+
+    /**
+     * Point sample image references at the media library as a plain path. For consumers that print
+     * content verbatim, such as the free landing page renderer, which does not filter directives.
+     *
+     * @param string $html
+     * @return string
+     */
+    public function withPlainMedia(string $html): string
+    {
+        return str_replace('/media/sample/', '/media/' . self::MEDIA_DIR . '/', $html);
+    }
+
+    /**
+     * cms.json section: pages and blocks with their HTML bodies loaded.
+     *
+     * @return array{pages: array<int, array<string, mixed>>, blocks: array<int, array<string, mixed>>}
+     */
+    public function cms(): array
+    {
+        $result = ['pages' => [], 'blocks' => []];
+        foreach (['pages' => 'cms/pages.json', 'blocks' => 'cms/blocks.json'] as $key => $file) {
+            foreach ((array) $this->json($file)[$key] as $entry) {
+                $entry['content'] = $this->withMedia($this->html('cms/' . $entry['content_file']));
+                unset($entry['content_file']);
+                $result[$key][] = $entry;
+            }
+        }
+
+        return $result;
+    }
+
+    /**
+     * extras.email_templates entries with the template body attached.
+     *
+     * @return array<int, array<string, string>>
+     */
+    public function emailTemplates(): array
+    {
+        $templates = [];
+        foreach ((array) $this->json('email/templates.json')['templates'] as $template) {
+            $templates[] = [
+                'label' => (string) $template['code'],
+                'orig' => (string) $template['replaces'],
+                'subject' => (string) $template['subject'],
+                'config_path' => self::EMAIL_CONFIG_PATHS[$template['replaces']] ?? '',
+                'body' => $this->html('email/' . $template['content_file']),
+            ];
+        }
+
+        return $templates;
+    }
+
+    /**
+     * categories.json section.
+     *
+     * @return array<int, array<string, mixed>>
+     */
+    public function categories(): array
+    {
+        $tree = [];
+        foreach ((array) $this->json('catalog/categories.json')['categories'] as $top) {
+            $node = $this->categoryNode($top);
+            if (!empty($top['intro_block'])) {
+                $node['description'] = '{{block id="' . $top['intro_block'] . '"}}';
+            }
+            foreach ((array) ($top['children'] ?? []) as $child) {
+                $node['children'][] = $this->categoryNode($child);
+            }
+            $tree[] = $node;
+        }
+
+        return $tree;
+    }
+
+    /**
+     * @param array<string, mixed> $source
+     * @return array<string, mixed>
+     */
+    private function categoryNode(array $source): array
+    {
+        $node = ['name' => (string) $source['name'], 'url_key' => (string) $source['url_key']];
+        if (!empty($source['description']) && empty($source['intro_block'])) {
+            $node['description'] = (string) $source['description'];
+        }
+
+        return $node;
+    }
+
+    /**
+     * Select attributes the catalog uses, with every option the products need.
+     *
+     * @return array<string, mixed>
+     */
+    public function attributes(): array
+    {
+        $options = ['brand' => []];
+        foreach ($this->products() as $product) {
+            $options['brand'][$product['brand']] = true;
+            foreach ((array) ($product['variants'] ?? []) as $variant) {
+                foreach ((array) $variant['attributes'] as $code => $value) {
+                    $options[$code][$value] = true;
+                }
+            }
+        }
+
+        $definitions = [];
+        foreach ($options as $code => $values) {
+            $definitions[] = [
+                'code' => $code,
+                'label' => ucwords(str_replace('_', ' ', $code)),
+                'input' => 'select',
+                'options' => array_keys($values),
+                'filterable' => $code === 'brand' ? 1 : 0,
+            ];
+        }
+
+        return [
+            'definitions' => $definitions,
+            'set' => [
+                'name' => self::ATTRIBUTE_SET,
+                'based_on' => 'Default',
+                'attributes' => array_column($definitions, 'code'),
+            ],
+        ];
+    }
+
+    /**
+     * @return array<int, array<string, mixed>>
+     */
+    public function products(): array
+    {
+        return (array) $this->json('catalog/products.json')['products'];
+    }
+
+    /**
+     * Category path (url keys) to the Magento category path with names, root first.
+     *
+     * @return array<string, string>
+     */
+    public function categoryPaths(): array
+    {
+        $paths = [];
+        foreach ((array) $this->json('catalog/categories.json')['categories'] as $top) {
+            $paths[$top['url_key']] = self::ROOT . '/' . $top['name'];
+            foreach ((array) ($top['children'] ?? []) as $child) {
+                $paths[$top['url_key'] . '/' . $child['url_key']] = self::ROOT . '/' . $top['name'] . '/' . $child['name'];
+            }
+        }
+
+        return $paths;
+    }
+
+    /**
+     * products.json positions: the hand sorted category, bestsellers first.
+     *
+     * @return array<string, string[]>
+     */
+    public function positions(): array
+    {
+        $key = (string) ($this->json('catalog/showcase.json')['hand_sorted_category'] ?? '');
+        $paths = $this->categoryPaths();
+        if ($key === '' || !isset($paths[$key])) {
+            return [];
+        }
+
+        $bestsellers = (array) $this->json('catalog/showcase.json')['bestseller'];
+        $skus = [];
+        foreach ($this->products() as $product) {
+            if ($product['category'] === $key) {
+                $skus[] = (string) $product['sku'];
+            }
+        }
+        usort($skus, static fn (string $a, string $b): int => [!in_array($a, $bestsellers, true), $b] <=> [!in_array($b, $bestsellers, true), $a]);
+
+        return [$paths[$key] => $skus];
+    }
+
+    /**
+     * Magento import CSV for the whole catalog, including configurable children and bundle or
+     * grouped members. Every product shares one placeholder per subcategory.
+     *
+     * @param string $newFrom news_from_date for products flagged new, Y-m-d
+     * @return string
+     */
+    public function productsCsv(string $newFrom): string
+    {
+        $paths = $this->categoryPaths();
+        $new = array_flip((array) $this->json('catalog/showcase.json')['new']);
+        $rows = [];
+
+        foreach ($this->products() as $product) {
+            $category = $paths[$product['category']] ?? self::ROOT;
+            $image = $this->placeholderName((string) $product['category']);
+            $base = [
+                'sku' => $product['sku'],
+                'attribute_set_code' => self::ATTRIBUTE_SET,
+                'categories' => $category,
+                'product_websites' => 'base',
+                'name' => $product['name'],
+                'description' => '<p>' . $product['short_description'] . '</p>',
+                'short_description' => $product['short_description'],
+                'weight' => '1',
+                'product_online' => '1',
+                'tax_class_name' => 'Taxable Goods',
+                'visibility' => self::VISIBLE,
+                'url_key' => $this->slug((string) $product['name']),
+                'manage_stock' => '1',
+                'additional_attributes' => 'brand=' . $product['brand'],
+                'base_image' => $image,
+                'small_image' => $image,
+                'thumbnail_image' => $image,
+            ];
+            if (isset($new[$product['sku']]) || !empty($product['new'])) {
+                $base['news_from_date'] = $newFrom;
+            }
+
+            $type = (string) $product['type'];
+            if ($type === 'simple' || $type === 'virtual') {
+                $rows[] = $base + $this->stock($product) + [
+                    'product_type' => $type,
+                    'price' => $this->money($product['price']),
+                    'special_price' => isset($product['special_price']) ? $this->money($product['special_price']) : '',
+                ];
+                continue;
+            }
+
+            if ($type === 'configurable') {
+                $rows[] = $this->configurable($base, $product);
+                foreach ($product['variants'] as $variant) {
+                    $rows[] = $this->variantRow($base, $product, $variant);
+                }
+                continue;
+            }
+
+            $rows[] = $this->composite($base, $product, $type);
+            foreach ((array) $product['components'] as $component) {
+                $rows[] = $this->componentRow($component, $product);
+            }
+        }
+
+        return $this->toCsv($rows);
+    }
+
+    /**
+     * @param array<string, mixed> $base
+     * @param array<string, mixed> $product
+     * @return array<string, string>
+     */
+    private function configurable(array $base, array $product): array
+    {
+        $variations = [];
+        $axes = [];
+        foreach ($product['variants'] as $variant) {
+            $parts = ['sku=' . $variant['sku']];
+            foreach ($variant['attributes'] as $code => $value) {
+                $parts[] = $code . '=' . $value;
+                $axes[$code] = true;
+            }
+            $variations[] = implode(',', $parts);
+        }
+
+        return $base + [
+            'product_type' => 'configurable',
+            'price' => '',
+            'special_price' => '',
+            'qty' => '0',
+            'is_in_stock' => '1',
+            'configurable_variations' => implode('|', $variations),
+            'configurable_variation_labels' => implode(',', array_map(
+                static fn (string $code): string => $code . '=' . ucwords(str_replace('_', ' ', $code)),
+                array_keys($axes)
+            )),
+        ];
+    }
+
+    /**
+     * @param array<string, mixed> $base
+     * @param array<string, mixed> $product
+     * @param array<string, mixed> $variant
+     * @return array<string, string>
+     */
+    private function variantRow(array $base, array $product, array $variant): array
+    {
+        $attributes = ['brand=' . $product['brand']];
+        foreach ($variant['attributes'] as $code => $value) {
+            $attributes[] = $code . '=' . $value;
+        }
+
+        return [
+            'sku' => $variant['sku'],
+            'attribute_set_code' => self::ATTRIBUTE_SET,
+            'product_type' => 'simple',
+            'categories' => '',
+            'product_websites' => 'base',
+            'name' => $product['name'] . ' ' . implode(' ', array_map('strval', $variant['attributes'])),
+            'weight' => '1',
+            'product_online' => '1',
+            'tax_class_name' => 'Taxable Goods',
+            'visibility' => self::NOT_VISIBLE,
+            'price' => $this->money($variant['price']),
+            'url_key' => $this->slug($product['name'] . ' ' . implode(' ', $variant['attributes'])),
+            'qty' => (string) $variant['qty'],
+            'is_in_stock' => (int) $variant['qty'] > 0 ? '1' : '0',
+            'manage_stock' => '1',
+            'additional_attributes' => implode(',', $attributes),
+        ];
+    }
+
+    /**
+     * @param array<string, mixed> $base
+     * @param array<string, mixed> $product
+     * @param string $type bundle or grouped
+     * @return array<string, string>
+     */
+    private function composite(array $base, array $product, string $type): array
+    {
+        $skus = array_column((array) $product['components'], 'sku');
+        if ($type === 'grouped') {
+            return $base + [
+                'product_type' => 'grouped',
+                'price' => '',
+                'special_price' => '',
+                'associated_skus' => implode(',', array_map(static fn (string $sku): string => $sku . '=1', $skus)),
+            ];
+        }
+
+        $values = [];
+        foreach ($skus as $index => $sku) {
+            $values[] = sprintf('name=Choice %d,type=select,required=1,sku=%s,price=0,default=%d,default_qty=1,price_type=fixed', $index + 1, $sku, $index === 0 ? 1 : 0);
+        }
+
+        return $base + [
+            'product_type' => 'bundle',
+            'price' => '',
+            'special_price' => '',
+            'bundle_price_type' => 'dynamic',
+            'bundle_sku_type' => 'dynamic',
+            'bundle_price_view' => 'Price range',
+            'bundle_weight_type' => 'dynamic',
+            'bundle_values' => implode('|', $values),
+        ];
+    }
+
+    /**
+     * @param array<string, mixed> $component
+     * @param array<string, mixed> $parent
+     * @return array<string, string>
+     */
+    private function componentRow(array $component, array $parent): array
+    {
+        $name = $parent['name'] . ' part ' . substr((string) $component['sku'], -2);
+
+        return [
+            'sku' => $component['sku'],
+            'attribute_set_code' => self::ATTRIBUTE_SET,
+            'product_type' => 'simple',
+            'product_websites' => 'base',
+            'name' => $name,
+            'weight' => '1',
+            'product_online' => '1',
+            'tax_class_name' => 'Taxable Goods',
+            'visibility' => self::NOT_VISIBLE,
+            'price' => $this->money($component['price']),
+            'url_key' => $this->slug($name),
+            'qty' => '50',
+            'is_in_stock' => '1',
+            'manage_stock' => '1',
+            'additional_attributes' => 'brand=' . $parent['brand'],
+        ];
+    }
+
+    /**
+     * @param array<string, mixed> $product
+     * @return array<string, string>
+     */
+    private function stock(array $product): array
+    {
+        $qty = (int) ($product['qty'] ?? 0);
+
+        return ['qty' => (string) $qty, 'is_in_stock' => $qty > 0 ? '1' : '0'];
+    }
+
+    /**
+     * File name of the placeholder a category key uses, without directories.
+     *
+     * @param string $categoryKey e.g. tools-workshop/hand-tools
+     * @return string
+     */
+    public function placeholderName(string $categoryKey): string
+    {
+        return str_replace('/', '--', $categoryKey) . '.jpg';
+    }
+
+    private function money(mixed $value): string
+    {
+        return number_format((float) $value, 2, '.', '');
+    }
+
+    private function slug(string $name): string
+    {
+        return trim((string) preg_replace('/[^a-z0-9]+/', '-', strtolower($name)), '-');
+    }
+
+    /**
+     * @param array<int, array<string, string>> $rows
+     * @return string
+     */
+    private function toCsv(array $rows): string
+    {
+        $handle = fopen('php://temp', 'r+');
+        fputcsv($handle, self::PRODUCT_COLUMNS, ',', '"', '\\');
+        foreach ($rows as $row) {
+            fputcsv($handle, array_map(static fn (string $column): string => (string) ($row[$column] ?? ''), self::PRODUCT_COLUMNS), ',', '"', '\\');
+        }
+        rewind($handle);
+
+        return (string) stream_get_contents($handle);
+    }
+}
