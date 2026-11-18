@@ -8,6 +8,7 @@ use Magento\Framework\App\Area;
 use Magento\Framework\App\Config\ScopeConfigInterface;
 use Magento\Framework\App\State;
 use Magento\Framework\Exception\LocalizedException;
+use Nebula\SampleData\Model\LegacyRename;
 use Nebula\SampleData\Model\ProfileMaterializer;
 use Siteation\Seed\Model\Cleaner;
 use Siteation\Seed\Model\Generator\GeneratorPool;
@@ -41,6 +42,7 @@ class SampleInstaller
         private readonly CacheCleaner $cacheCleaner,
         private readonly ProfileMaterializer $materializer,
         private readonly StatisticsRefresher $statistics,
+        private readonly LegacyRename $legacyRename,
         private readonly State $appState,
         private readonly ScopeConfigInterface $scopeConfig
     ) {
@@ -76,6 +78,8 @@ class SampleInstaller
         }
 
         $this->profileLock->run(ProfileMaterializer::PROFILE, function () use ($profile, $output): int {
+            $output->writeln('Phase: <comment>rename</comment>');
+            $this->legacyRename->apply($output);
             $context = $this->runContextFactory->create($profile, (int) ($profile->getSeed() ?? 1), null);
             foreach ($this->generatorPool->getGenerators() as $generator) {
                 $output->writeln('Phase: <comment>' . $generator->label() . '</comment>');
