@@ -33,7 +33,9 @@
         "siteation_storeinfo_menus/services/menu_heading": "Help",
         "siteation_storeinfo_menus/services/menu": "{\"_1\": {\"url\": \"delivery\", \"text\": \"Shipping and delivery\"}, \"_2\": {\"url\": \"returns\", \"text\": \"Returns\"}, \"_3\": {\"url\": \"contact-us\", \"text\": \"Contact\"}, \"_4\": {\"url\": \"sales/guest/form\", \"text\": \"Order status\"}}",
         "siteation_storeinfo_menus/custom_1/menu_heading": "Company",
-        "siteation_storeinfo_menus/custom_1/menu": "{\"_1\": {\"url\": \"about-us\", \"text\": \"About us\"}, \"_2\": {\"url\": \"terms-and-conditions\", \"text\": \"Terms and conditions\"}}"
+        "siteation_storeinfo_menus/custom_1/menu": "{\"_1\": {\"url\": \"about-us\", \"text\": \"About us\"}, \"_2\": {\"url\": \"terms-and-conditions\", \"text\": \"Terms and conditions\"}}",
+        "nebula_nft/catalog/show_card_swatches": "0",
+        "nebula_nft/catalog/card_size_attribute": "material"
     },
     "currency": {
         "base": "EUR",
