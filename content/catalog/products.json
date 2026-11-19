@@ -669,7 +669,8 @@
      "images": [
       "product/d/8/d8282d6429fa-diy-insulation-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline Keystone Rapid Set Insulation Batt Or Board 01"
     },
     {
      "sku": "HY-I-005-C2",
@@ -678,7 +679,8 @@
      "images": [
       "product/1/8/188242379b90-diy-insulation-007-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline Foundation Low Dust Insulation Batt Or Board 07"
     },
     {
      "sku": "HY-I-005-C3",
@@ -687,7 +689,8 @@
      "images": [
       "product/9/3/93ba377356d4-diy-insulation-013-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline CoreLine Structural Insulation Batt Or Board 13"
     }
    ],
    "details": {
@@ -1009,7 +1012,8 @@
      "images": [
       "product/2/0/20b0e232d43c-diy-cordless-drills-drivers-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brackwater Axis Trade Series Drill Driver 01"
     },
     {
      "sku": "HY-CDD-006-C2",
@@ -1018,7 +1022,8 @@
      "images": [
       "product/d/a/da970869fcb8-diy-cordless-drills-drivers-007-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brackwater TradeCore Site Ready Drill Driver 07"
     },
     {
      "sku": "HY-CDD-006-C3",
@@ -1027,7 +1032,8 @@
      "images": [
       "product/d/4/d41845f31eff-diy-cordless-drills-drivers-013-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brackwater Forge Precision Drill Driver 13"
     }
    ],
    "details": {
@@ -1461,7 +1467,8 @@
      "images": [
       "product/0/3/03f748ad3ca1-diy-hand-tools-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Stonerow Torque High Torque Hand Tool 01"
     },
     {
      "sku": "HY-HT-005-C2",
@@ -1470,7 +1477,8 @@
      "images": [
       "product/c/8/c8e260a960a0-diy-hand-tools-007-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Stonerow Vector High Torque Hand Tool 07"
     },
     {
      "sku": "HY-HT-005-C3",
@@ -1479,7 +1487,8 @@
      "images": [
       "product/0/3/030c3476d0db-diy-hand-tools-013-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Stonerow Forge Low Vibration Hand Tool 13"
     }
    ],
    "details": {
@@ -1986,7 +1995,8 @@
      "images": [
       "product/5/1/513d09b8dada-diy-interior-wall-paint-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline Decorator Ultra Matt Interior Emulsion Paint 01"
     },
     {
      "sku": "HY-IWP-005-C2",
@@ -1995,7 +2005,8 @@
      "images": [
       "product/2/a/2a6c76ac9751-diy-interior-wall-paint-007-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline Canvas Easy Clean Interior Emulsion Paint 07"
     },
     {
      "sku": "HY-IWP-005-C3",
@@ -2004,7 +2015,8 @@
      "images": [
       "product/8/b/8bf93fbac2ec-diy-interior-wall-paint-013-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline Pigment Fine Finish Interior Emulsion Paint 13"
     }
    ],
    "details": {
@@ -2231,7 +2243,8 @@
      "images": [
       "product/5/9/59d28580c2e4-diy-sealants-adhesives-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Fellcraft Surface Ultra Matt Sealant Or Adhesive 01"
     },
     {
      "sku": "HY-SA-005-C2",
@@ -2240,7 +2253,8 @@
      "images": [
       "product/b/2/b28c68f43480-diy-sealants-adhesives-007-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Fellcraft Atelier Easy Clean Sealant Or Adhesive 07"
     },
     {
      "sku": "HY-SA-005-C3",
@@ -2249,7 +2263,8 @@
      "images": [
       "product/f/2/f21fb89ae8b6-diy-sealants-adhesives-013-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Fellcraft Pigment Ultra Matt Sealant Or Adhesive 13"
     }
    ],
    "details": {
@@ -3256,7 +3271,8 @@
      "images": [
       "product/4/2/42cc80becd98-diy-work-lights-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline Brightline Safe Line Work Light 01"
     },
     {
      "sku": "HY-WL-005-C2",
@@ -3265,7 +3281,8 @@
      "images": [
       "product/e/b/ebb051b4d92f-diy-work-lights-007-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline VoltEdge Safe Line Work Light 07"
     },
     {
      "sku": "HY-WL-005-C3",
@@ -3274,7 +3291,8 @@
      "images": [
       "product/f/a/fad3ad54059d-diy-work-lights-013-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline Current Energy Smart Work Light 13"
     }
    ],
    "details": {
@@ -3768,7 +3786,8 @@
      "images": [
       "product/c/d/cd91f3e66d8d-diy-hand-garden-tools-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brackwater Yard Outdoor Grade Garden Hand Tool 01"
     },
     {
      "sku": "HY-HGT-005-C2",
@@ -3777,7 +3796,8 @@
      "images": [
       "product/a/0/a083216f5f47-diy-hand-garden-tools-007-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brackwater Landscape Site Ready Garden Hand Tool 07"
     },
     {
      "sku": "HY-HGT-005-C3",
@@ -3786,7 +3806,8 @@
      "images": [
       "product/e/7/e7ad38d0d964-diy-hand-garden-tools-013-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brackwater Groundwork Long Reach Garden Hand Tool 13"
     }
    ],
    "details": {
