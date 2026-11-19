@@ -32,6 +32,7 @@
     </type>
     <type name="Siteation\Seed\Model\Generator\ConfigGenerator">
         <plugin name="nebula_sample_data_refresh_config" type="Nebula\SampleData\Plugin\RefreshConfig"/>
+        <plugin name="nebula_sample_data_panel_display" type="Nebula\SampleData\Plugin\DefaultPanelDisplay"/>
     </type>
     <type name="Siteation\Seed\Model\ExtrasRemover">
         <plugin name="nebula_sample_data_remove" type="Nebula\SampleData\Plugin\RemoveSampleExtras"/>
