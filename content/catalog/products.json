@@ -869,6 +869,7 @@
    "details": {
     "professional_grade": "No",
     "power_source": "Cordless",
+    "material": "Polymer and Steel",
     "suitable_for": "Metal",
     "battery_included": "Yes",
     "case_included": "No",
@@ -907,6 +908,7 @@
    "details": {
     "professional_grade": "No",
     "power_source": "Cordless",
+    "material": "Polymer and Steel",
     "suitable_for": "Wood",
     "battery_included": "Yes",
     "case_included": "No",
@@ -945,6 +947,7 @@
    "details": {
     "professional_grade": "No",
     "power_source": "Cordless",
+    "material": "Polymer and Steel",
     "suitable_for": "Metal",
     "battery_included": "No",
     "case_included": "No",
@@ -983,6 +986,7 @@
    "details": {
     "professional_grade": "Yes",
     "power_source": "Cordless",
+    "material": "Polymer and Steel",
     "suitable_for": "Masonry",
     "battery_included": "No",
     "case_included": "Yes",
@@ -1063,6 +1067,7 @@
    "details": {
     "professional_grade": "No",
     "power_source": "Cordless",
+    "material": "Polymer and Steel",
     "suitable_for": "Metal",
     "battery_included": "Yes",
     "case_included": "Yes",
@@ -1132,6 +1137,7 @@
    "details": {
     "professional_grade": "Yes",
     "power_source": "Cordless",
+    "material": "Polymer and Steel",
     "suitable_for": "Masonry",
     "battery_included": "Yes",
     "case_included": "Yes",
@@ -5197,6 +5203,7 @@
    "details": {
     "professional_grade": "Yes",
     "power_source": "Cordless",
+    "material": "Polymer and Steel",
     "suitable_for": "Masonry",
     "battery_included": "Yes",
     "case_included": "Yes",
@@ -5235,6 +5242,7 @@
    "details": {
     "professional_grade": "No",
     "power_source": "Cordless",
+    "material": "Polymer and Steel",
     "suitable_for": "Wood",
     "battery_included": "Yes",
     "case_included": "Yes",
@@ -5273,6 +5281,7 @@
    "details": {
     "professional_grade": "Yes",
     "power_source": "Corded",
+    "material": "Polymer and Steel",
     "suitable_for": "Multi-material",
     "battery_included": "No",
     "case_included": "No",
@@ -5311,6 +5320,7 @@
    "details": {
     "professional_grade": "Yes",
     "power_source": "Cordless",
+    "material": "Polymer and Steel",
     "suitable_for": "Metal",
     "battery_included": "No",
     "case_included": "No",
@@ -5349,6 +5359,7 @@
    "details": {
     "professional_grade": "No",
     "power_source": "Corded",
+    "material": "Polymer and Steel",
     "suitable_for": "Multi-material",
     "battery_included": "No",
     "case_included": "No",
@@ -5387,6 +5398,7 @@
    "details": {
     "professional_grade": "No",
     "power_source": "Cordless",
+    "material": "Polymer and Steel",
     "suitable_for": "Multi-material",
     "battery_included": "No",
     "case_included": "Yes",
