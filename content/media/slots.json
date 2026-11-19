@@ -109,6 +109,15 @@
       "used_by": "landing page landing/safety-first",
       "source": "import/seed/construction/theme/about/racking.webp",
       "alt_check": true
+    },
+    {
+      "slot": "about-hero",
+      "width": 1600,
+      "height": 900,
+      "alt": "The Brandt Supply yard with stacked timber and a forklift",
+      "used_by": "cms page about-us",
+      "source": "import/seed/construction/theme/about/yard.webp",
+      "alt_check": true
     }
   ]
 }
