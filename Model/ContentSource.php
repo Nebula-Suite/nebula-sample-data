@@ -203,7 +203,8 @@ class ContentSource
 
     /**
      * Select attributes the catalog uses, with every option the products need. The product details
-     * (details.json) are filterable and follow brand in the sidebar, in their declared order.
+     * (details.json) are filterable and follow brand in the sidebar, in their declared order. Price
+     * is turned on for search results too.
      *
      * @return array<string, mixed>
      */
@@ -252,12 +253,16 @@ class ContentSource
             }
         }
 
+        $setCodes = array_column($definitions, 'code');
+        // Core installs price as filterable on categories only, so search results lack the price filter.
+        $definitions[] = ['code' => 'price', 'filterable' => 1, 'filterable_in_search' => 1];
+
         return [
             'definitions' => $definitions,
             'set' => [
                 'name' => self::ATTRIBUTE_SET,
                 'based_on' => 'Default',
-                'attributes' => array_column($definitions, 'code'),
+                'attributes' => $setCodes,
             ],
         ];
     }
