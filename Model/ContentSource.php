@@ -204,8 +204,9 @@ class ContentSource
 
     /**
      * Select attributes the catalog uses, with every option the products need. The product details
-     * (details.json) are filterable and follow brand in the sidebar, in their declared order. Price
-     * is turned on for search results too.
+     * (details.json) are filterable and follow brand in the sidebar, in their declared order. A detail
+     * that variants already own as an attribute shares that definition. Price is turned on for search
+     * results too.
      *
      * @return array<string, mixed>
      */
@@ -221,6 +222,15 @@ class ContentSource
             }
         }
 
+        $details = $this->details();
+        foreach ($details as $detail) {
+            if (isset($options[$detail['code']])) {
+                foreach ($detail['options'] as $option) {
+                    $options[$detail['code']][$option] = true;
+                }
+            }
+        }
+
         $definitions = [];
         foreach ($options as $code => $values) {
             $definitions[] = [
@@ -229,9 +239,13 @@ class ContentSource
                 'input' => 'select',
                 'options' => array_keys($values),
                 'filterable' => 1,
+                'extend' => true,
             ];
         }
-        foreach ($this->details() as $index => $detail) {
+        foreach ($details as $index => $detail) {
+            if (isset($options[$detail['code']])) {
+                continue;
+            }
             $detail['options'] = $this->withFactOptions($detail['code'], $detail['options']);
             $definitions[] = [
                 'code' => $detail['code'],

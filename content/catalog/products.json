@@ -31,7 +31,11 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "Yes",
-    "pack_weight": "Over 25 kg"
+    "pack_weight": "Over 25 kg",
+    "colour": "Sandstone",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Dust Control",
+    "weight_option": "5 kg"
    }
   },
   {
@@ -63,7 +67,11 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "No",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Natural",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Dust Control",
+    "weight_option": "20 kg"
    }
   },
   {
@@ -95,7 +103,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "No",
-    "pack_weight": "Over 25 kg"
+    "pack_weight": "Over 25 kg",
+    "colour": "Cement Grey",
+    "country_of_origin": "Finland",
+    "hazard_class": "Dust Control",
+    "weight_option": "25 kg"
    }
   },
   {
@@ -127,7 +139,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "No",
-    "pack_weight": "Over 25 kg"
+    "pack_weight": "Over 25 kg",
+    "colour": "Terracotta",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Dust Control",
+    "weight_option": "25 kg"
    }
   },
   {
@@ -201,7 +217,10 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "Yes",
-    "pack_weight": "Over 25 kg"
+    "pack_weight": "Over 25 kg",
+    "colour": "Cement Grey",
+    "country_of_origin": "Finland",
+    "hazard_class": "Dust Control"
    }
   },
   {
@@ -255,7 +274,11 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "No",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Cement Grey",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Dust Control",
+    "weight_option": "25 kg"
    }
   },
   {
@@ -287,7 +310,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Hardwood",
     "water_resistant": "Yes",
-    "fire_rating": "B"
+    "fire_rating": "B",
+    "colour": "Natural",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "General",
+    "size": "Extra Large"
    }
   },
   {
@@ -319,7 +346,11 @@
     "indoor_outdoor": "Indoor",
     "material": "Hardwood",
     "water_resistant": "Yes",
-    "fire_rating": "E"
+    "fire_rating": "E",
+    "colour": "Natural",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "size": "Standard"
    }
   },
   {
@@ -351,7 +382,11 @@
     "indoor_outdoor": "Indoor",
     "material": "Hardwood",
     "water_resistant": "No",
-    "fire_rating": "E"
+    "fire_rating": "E",
+    "colour": "Cement Grey",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "size": "Compact"
    }
   },
   {
@@ -383,7 +418,11 @@
     "indoor_outdoor": "Indoor",
     "material": "Softwood",
     "water_resistant": "No",
-    "fire_rating": "C"
+    "fire_rating": "C",
+    "colour": "Sandstone",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "size": "Compact"
    }
   },
   {
@@ -457,7 +496,10 @@
     "indoor_outdoor": "Indoor",
     "material": "Hardwood",
     "water_resistant": "No",
-    "fire_rating": "B"
+    "fire_rating": "B",
+    "colour": "Graphite",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "General"
    }
   },
   {
@@ -511,7 +553,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Hardwood",
     "water_resistant": "No",
-    "fire_rating": "B"
+    "fire_rating": "B",
+    "colour": "Cement Grey",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "size": "Compact"
    }
   },
   {
@@ -542,7 +588,11 @@
     "project_area": "Walls",
     "water_resistant": "No",
     "fire_rating": "A1",
-    "pack_weight": "1 to 5 kg"
+    "pack_weight": "1 to 5 kg",
+    "colour": "Graphite",
+    "country_of_origin": "Poland",
+    "hazard_class": "General",
+    "size": "Compact"
    }
   },
   {
@@ -573,7 +623,11 @@
     "project_area": "Floors",
     "water_resistant": "Yes",
     "fire_rating": "A1",
-    "pack_weight": "1 to 5 kg"
+    "pack_weight": "1 to 5 kg",
+    "colour": "Cement Grey",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "size": "Large"
    }
   },
   {
@@ -604,7 +658,11 @@
     "project_area": "Walls",
     "water_resistant": "No",
     "fire_rating": "E",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Cement Grey",
+    "country_of_origin": "France",
+    "hazard_class": "General",
+    "size": "Extra Large"
    }
   },
   {
@@ -635,7 +693,11 @@
     "project_area": "Floors",
     "water_resistant": "No",
     "fire_rating": "A1",
-    "pack_weight": "10 to 25 kg"
+    "pack_weight": "10 to 25 kg",
+    "colour": "Cement Grey",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "size": "Extra Large"
    }
   },
   {
@@ -698,7 +760,11 @@
     "project_area": "Floors",
     "water_resistant": "Yes",
     "fire_rating": "A1",
-    "pack_weight": "10 to 25 kg"
+    "pack_weight": "10 to 25 kg",
+    "colour": "Terracotta",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "size": "Compact"
    }
   },
   {
@@ -771,7 +837,10 @@
     "project_area": "Walls",
     "water_resistant": "No",
     "fire_rating": "A1",
-    "pack_weight": "10 to 25 kg"
+    "pack_weight": "10 to 25 kg",
+    "colour": "Graphite",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General"
    }
   },
   {
@@ -804,7 +873,12 @@
     "battery_included": "Yes",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General",
+    "power_platform": "40 V Cordless",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -837,7 +911,12 @@
     "battery_included": "Yes",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Deep Blue",
+    "country_of_origin": "Poland",
+    "hazard_class": "General",
+    "power_platform": "12 V Cordless",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -870,7 +949,12 @@
     "battery_included": "No",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Graphite",
+    "country_of_origin": "Poland",
+    "hazard_class": "General",
+    "power_platform": "18 V Cordless",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -903,7 +987,12 @@
     "battery_included": "No",
     "case_included": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Black",
+    "country_of_origin": "France",
+    "hazard_class": "General",
+    "power_platform": "18 V Cordless",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -978,7 +1067,11 @@
     "battery_included": "Yes",
     "case_included": "Yes",
     "pack_weight": "Under 1 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Graphite",
+    "country_of_origin": "France",
+    "hazard_class": "General",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -1043,7 +1136,12 @@
     "battery_included": "Yes",
     "case_included": "Yes",
     "pack_weight": "Under 1 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Graphite",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General",
+    "power_platform": "40 V Cordless",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -1076,7 +1174,12 @@
     "battery_included": "No",
     "case_included": "Yes",
     "pack_weight": "5 to 10 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "France",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "18 V Cordless",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -1109,7 +1212,12 @@
     "battery_included": "No",
     "case_included": "No",
     "pack_weight": "5 to 10 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Black",
+    "country_of_origin": "France",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -1142,7 +1250,12 @@
     "battery_included": "Yes",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Deep Blue",
+    "country_of_origin": "Spain",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "40 V Cordless",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -1175,7 +1288,12 @@
     "battery_included": "No",
     "case_included": "Yes",
     "pack_weight": "5 to 10 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Spain",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "40 V Cordless",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -1250,7 +1368,11 @@
     "battery_included": "No",
     "case_included": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Finland",
+    "hazard_class": "Sharp Edge",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -1305,7 +1427,12 @@
     "battery_included": "No",
     "case_included": "No",
     "pack_weight": "5 to 10 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Black",
+    "country_of_origin": "Finland",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "40 V Cordless",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -1337,7 +1464,12 @@
     "suitable_for": "Wood",
     "case_included": "Yes",
     "pack_weight": "Under 1 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Black",
+    "country_of_origin": "France",
+    "hazard_class": "General",
+    "protection_rating": "Ip44",
+    "size": "Standard"
    }
   },
   {
@@ -1369,7 +1501,12 @@
     "suitable_for": "Metal",
     "case_included": "Yes",
     "pack_weight": "Under 1 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Deep Blue",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "protection_rating": "Ip65",
+    "size": "Extra Large"
    }
   },
   {
@@ -1401,7 +1538,12 @@
     "suitable_for": "Masonry",
     "case_included": "No",
     "pack_weight": "Under 1 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Black",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "protection_rating": "Ip54",
+    "size": "Large"
    }
   },
   {
@@ -1433,7 +1575,12 @@
     "suitable_for": "Masonry",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "protection_rating": "Ip65",
+    "size": "Large"
    }
   },
   {
@@ -1497,7 +1644,12 @@
     "suitable_for": "Metal",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Deep Blue",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "General",
+    "protection_rating": "Ip44",
+    "size": "Large"
    }
   },
   {
@@ -1571,7 +1723,11 @@
     "suitable_for": "Masonry",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Italy",
+    "hazard_class": "General",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -1604,7 +1760,11 @@
     "power_source": "Manual",
     "material": "Steel",
     "case_included": "No",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Black",
+    "country_of_origin": "Finland",
+    "hazard_class": "General",
+    "size": "Standard"
    }
   },
   {
@@ -1636,7 +1796,11 @@
     "power_source": "Manual",
     "material": "Aluminium",
     "case_included": "Yes",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Graphite",
+    "country_of_origin": "Italy",
+    "hazard_class": "General",
+    "size": "Extra Large"
    }
   },
   {
@@ -1668,7 +1832,11 @@
     "power_source": "Manual",
     "material": "Steel",
     "case_included": "No",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Graphite",
+    "country_of_origin": "Germany",
+    "hazard_class": "General",
+    "size": "Large"
    }
   },
   {
@@ -1700,7 +1868,11 @@
     "power_source": "Cordless",
     "material": "Steel",
     "case_included": "Yes",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Graphite",
+    "country_of_origin": "Italy",
+    "hazard_class": "General",
+    "size": "Large"
    }
   },
   {
@@ -1774,7 +1946,10 @@
     "power_source": "Manual",
     "material": "Steel",
     "case_included": "Yes",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Finland",
+    "hazard_class": "General"
    }
   },
   {
@@ -1828,7 +2003,11 @@
     "power_source": "Manual",
     "material": "Plastic",
     "case_included": "Yes",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Black",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "size": "Large"
    }
   },
   {
@@ -1862,7 +2041,11 @@
     "coverage": "Over 100 m²",
     "drying_time": "1 to 4 hours",
     "water_resistant": "Yes",
-    "pack_weight": "1 to 5 kg"
+    "pack_weight": "1 to 5 kg",
+    "colour": "Sage Leaf",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Irritant",
+    "paint_colour": "Chalk White"
    }
   },
   {
@@ -1895,7 +2078,11 @@
     "coverage": "15 to 50 m²",
     "drying_time": "1 to 4 hours",
     "water_resistant": "No",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Deep Ink",
+    "country_of_origin": "Spain",
+    "hazard_class": "Irritant",
+    "paint_colour": "Sage Leaf"
    }
   },
   {
@@ -1928,7 +2115,11 @@
     "coverage": "50 to 100 m²",
     "drying_time": "1 to 4 hours",
     "water_resistant": "No",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Sage Leaf",
+    "country_of_origin": "Finland",
+    "hazard_class": "Irritant",
+    "paint_colour": "Deep Ink"
    }
   },
   {
@@ -1961,7 +2152,11 @@
     "coverage": "15 to 50 m²",
     "drying_time": "Under 1 hour",
     "water_resistant": "No",
-    "pack_weight": "1 to 5 kg"
+    "pack_weight": "1 to 5 kg",
+    "colour": "Warm Stone",
+    "country_of_origin": "Spain",
+    "hazard_class": "Irritant",
+    "paint_colour": "Deep Ink"
    }
   },
   {
@@ -2026,7 +2221,11 @@
     "coverage": "50 to 100 m²",
     "drying_time": "1 to 4 hours",
     "water_resistant": "No",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Deep Ink",
+    "country_of_origin": "Italy",
+    "hazard_class": "Irritant",
+    "paint_colour": "Chalk White"
    }
   },
   {
@@ -2081,7 +2280,11 @@
     "coverage": "15 to 50 m²",
     "drying_time": "Under 1 hour",
     "water_resistant": "Yes",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Deep Ink",
+    "country_of_origin": "France",
+    "hazard_class": "Irritant",
+    "paint_colour": "Deep Ink"
    }
   },
   {
@@ -2113,7 +2316,10 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "suitable_for": "Tiles",
     "drying_time": "Over 24 hours",
-    "water_resistant": "Yes"
+    "water_resistant": "Yes",
+    "colour": "White",
+    "country_of_origin": "Italy",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -2145,7 +2351,10 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "suitable_for": "Wood",
     "drying_time": "4 to 24 hours",
-    "water_resistant": "No"
+    "water_resistant": "No",
+    "colour": "Natural",
+    "country_of_origin": "Italy",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -2177,7 +2386,10 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "suitable_for": "Multi-material",
     "drying_time": "1 to 4 hours",
-    "water_resistant": "No"
+    "water_resistant": "No",
+    "colour": "Terracotta",
+    "country_of_origin": "Germany",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -2209,7 +2421,10 @@
     "indoor_outdoor": "Indoor",
     "suitable_for": "Multi-material",
     "drying_time": "Over 24 hours",
-    "water_resistant": "No"
+    "water_resistant": "No",
+    "colour": "Terracotta",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -2273,7 +2488,10 @@
     "indoor_outdoor": "Indoor",
     "suitable_for": "Wood",
     "drying_time": "1 to 4 hours",
-    "water_resistant": "No"
+    "water_resistant": "No",
+    "colour": "Anthracite",
+    "country_of_origin": "Italy",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -2347,7 +2565,9 @@
     "indoor_outdoor": "Indoor",
     "suitable_for": "Masonry",
     "drying_time": "4 to 24 hours",
-    "water_resistant": "Yes"
+    "water_resistant": "Yes",
+    "country_of_origin": "Spain",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -2378,7 +2598,11 @@
     "project_area": "Ceilings",
     "material": "Plastic",
     "finish": "Matt",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Warm Stone",
+    "country_of_origin": "Italy",
+    "hazard_class": "Irritant",
+    "size": "Standard"
    }
   },
   {
@@ -2409,7 +2633,11 @@
     "project_area": "Woodwork",
     "material": "Synthetic Bristle",
     "finish": "Matt",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Chalk White",
+    "country_of_origin": "Spain",
+    "hazard_class": "Irritant",
+    "size": "Extra Large"
    }
   },
   {
@@ -2440,7 +2668,11 @@
     "project_area": "Ceilings",
     "material": "Plastic",
     "finish": "Satin",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Chalk White",
+    "country_of_origin": "France",
+    "hazard_class": "Irritant",
+    "size": "Large"
    }
   },
   {
@@ -2471,7 +2703,11 @@
     "project_area": "Walls",
     "material": "Synthetic Bristle",
     "finish": "Satin",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Warm Stone",
+    "country_of_origin": "Spain",
+    "hazard_class": "Irritant",
+    "size": "Large"
    }
   },
   {
@@ -2544,7 +2780,10 @@
     "project_area": "Woodwork",
     "material": "Synthetic Bristle",
     "finish": "Gloss",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Chalk White",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -2597,7 +2836,11 @@
     "project_area": "Woodwork",
     "material": "Plastic",
     "finish": "Satin",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Sage Leaf",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Irritant",
+    "size": "Large"
    }
   },
   {
@@ -2628,7 +2871,11 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP20",
     "dimmable": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Brushed Steel",
+    "country_of_origin": "Poland",
+    "hazard_class": "Electrical",
+    "metal_finish": "Antique Brass"
    }
   },
   {
@@ -2659,7 +2906,11 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Black",
+    "country_of_origin": "Italy",
+    "hazard_class": "Electrical",
+    "metal_finish": "Brushed Nickel"
    }
   },
   {
@@ -2690,7 +2941,11 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "Yes",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "France",
+    "hazard_class": "Electrical",
+    "metal_finish": "Polished Chrome"
    }
   },
   {
@@ -2721,7 +2976,11 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP20",
     "dimmable": "Yes",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Black",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Electrical",
+    "metal_finish": "Polished Chrome"
    }
   },
   {
@@ -2794,7 +3053,10 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP44",
     "dimmable": "Yes",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Electrical"
    }
   },
   {
@@ -2847,7 +3109,11 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Black",
+    "country_of_origin": "France",
+    "hazard_class": "Electrical",
+    "metal_finish": "Polished Chrome"
    }
   },
   {
@@ -2880,7 +3146,12 @@
     "ip_rating": "IP44",
     "lamp_type": "Integrated LED",
     "dimmable": "Yes",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "White",
+    "country_of_origin": "Finland",
+    "hazard_class": "Electrical",
+    "metal_finish": "Antique Brass",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -2912,7 +3183,12 @@
     "ip_rating": "IP44",
     "lamp_type": "Integrated LED",
     "dimmable": "No",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Black",
+    "country_of_origin": "Spain",
+    "hazard_class": "Electrical",
+    "metal_finish": "Brushed Nickel",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -2944,7 +3220,12 @@
     "ip_rating": "IP20",
     "lamp_type": "LED Bulb",
     "dimmable": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "White",
+    "country_of_origin": "France",
+    "hazard_class": "Electrical",
+    "metal_finish": "Polished Chrome",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -2976,7 +3257,12 @@
     "ip_rating": "IP20",
     "lamp_type": "LED Bulb",
     "dimmable": "No",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Brushed Steel",
+    "country_of_origin": "Spain",
+    "hazard_class": "Electrical",
+    "metal_finish": "Polished Chrome",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -3050,7 +3336,11 @@
     "ip_rating": "IP20",
     "lamp_type": "LED Bulb",
     "dimmable": "No",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "White",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Electrical",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -3104,7 +3394,12 @@
     "ip_rating": "IP44",
     "lamp_type": "LED Bulb",
     "dimmable": "No",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "France",
+    "hazard_class": "Electrical",
+    "metal_finish": "Polished Chrome",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -3138,7 +3433,12 @@
     "ip_rating": "IP67",
     "lamp_type": "Integrated LED",
     "battery_included": "No",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Brushed Steel",
+    "country_of_origin": "Poland",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -3171,7 +3471,12 @@
     "ip_rating": "IP65",
     "lamp_type": "Halogen",
     "battery_included": "No",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Anthracite",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "Electrical",
+    "power_platform": "18 V Cordless",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -3204,7 +3509,12 @@
     "ip_rating": "IP65",
     "lamp_type": "Halogen",
     "battery_included": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Brushed Steel",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Electrical",
+    "power_platform": "12 V Cordless",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -3237,7 +3547,12 @@
     "ip_rating": "IP65",
     "lamp_type": "Integrated LED",
     "battery_included": "No",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Black",
+    "country_of_origin": "France",
+    "hazard_class": "Electrical",
+    "power_platform": "12 V Cordless",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -3302,7 +3617,12 @@
     "ip_rating": "IP54",
     "lamp_type": "Integrated LED",
     "battery_included": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "White",
+    "country_of_origin": "Poland",
+    "hazard_class": "Electrical",
+    "power_platform": "18 V Cordless",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -3377,7 +3697,11 @@
     "ip_rating": "IP65",
     "lamp_type": "Halogen",
     "battery_included": "No",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Brushed Steel",
+    "country_of_origin": "Germany",
+    "hazard_class": "Electrical",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -3409,7 +3733,10 @@
     "material": "Composite",
     "water_resistant": "Yes",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "White",
+    "country_of_origin": "Finland",
+    "hazard_class": "General"
    }
   },
   {
@@ -3440,7 +3767,10 @@
     "material": "Hardwood",
     "water_resistant": "Yes",
     "pack_weight": "Over 25 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Natural",
+    "country_of_origin": "France",
+    "hazard_class": "General"
    }
   },
   {
@@ -3471,7 +3801,10 @@
     "material": "Hardwood",
     "water_resistant": "No",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Terracotta",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General"
    }
   },
   {
@@ -3502,7 +3835,10 @@
     "material": "Softwood",
     "water_resistant": "Yes",
     "pack_weight": "10 to 25 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Terracotta",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General"
    }
   },
   {
@@ -3575,7 +3911,9 @@
     "material": "Hardwood",
     "water_resistant": "No",
     "pack_weight": "5 to 10 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General"
    }
   },
   {
@@ -3628,7 +3966,10 @@
     "material": "Composite",
     "water_resistant": "Yes",
     "pack_weight": "10 to 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Terracotta",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General"
    }
   },
   {
@@ -3659,7 +4000,12 @@
     "material": "Fibreglass",
     "water_resistant": "Yes",
     "pack_weight": "Under 1 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "General",
+    "protection_rating": "Ip54",
+    "size": "Compact"
    }
   },
   {
@@ -3690,7 +4036,12 @@
     "material": "Steel",
     "water_resistant": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Natural",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "protection_rating": "Ip20",
+    "size": "Large"
    }
   },
   {
@@ -3721,7 +4072,12 @@
     "material": "Aluminium",
     "water_resistant": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Natural",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "protection_rating": "Ip44",
+    "size": "Extra Large"
    }
   },
   {
@@ -3752,7 +4108,12 @@
     "material": "Aluminium",
     "water_resistant": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Forest Green",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "protection_rating": "Ip20",
+    "size": "Extra Large"
    }
   },
   {
@@ -3815,7 +4176,12 @@
     "material": "Steel",
     "water_resistant": "No",
     "pack_weight": "Under 1 kg",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Natural",
+    "country_of_origin": "Germany",
+    "hazard_class": "General",
+    "protection_rating": "Ip54",
+    "size": "Compact"
    }
   },
   {
@@ -3868,7 +4234,12 @@
     "material": "Steel",
     "water_resistant": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Natural",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "protection_rating": "Ip44",
+    "size": "Extra Large"
    }
   },
   {
@@ -3900,7 +4271,11 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "Yes",
     "safety_standard": "EN 397",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Natural",
+    "country_of_origin": "Poland",
+    "hazard_class": "Ppe",
+    "size": "Standard"
    }
   },
   {
@@ -3931,7 +4306,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "water_resistant": "Yes",
     "safety_standard": "EN 166",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Natural",
+    "country_of_origin": "France",
+    "hazard_class": "Ppe",
+    "size": "Extra Large"
    }
   },
   {
@@ -3962,7 +4341,11 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "Yes",
     "safety_standard": "EN ISO 20471",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Forest Green",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Ppe",
+    "size": "Large"
    }
   },
   {
@@ -3993,7 +4376,11 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN 397",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Anthracite",
+    "country_of_origin": "Poland",
+    "hazard_class": "Ppe",
+    "size": "Large"
    }
   },
   {
@@ -4066,7 +4453,10 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "water_resistant": "Yes",
     "safety_standard": "EN 397",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Forest Green",
+    "country_of_origin": "France",
+    "hazard_class": "Ppe"
    }
   },
   {
@@ -4119,7 +4509,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN 352",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Natural",
+    "country_of_origin": "Spain",
+    "hazard_class": "Ppe",
+    "size": "Large"
    }
   },
   {
@@ -4164,7 +4558,11 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "Yes",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Terracotta",
+    "country_of_origin": "Spain",
+    "hazard_class": "Dust Control",
+    "weight_option": "20 kg"
    }
   },
   {
@@ -4196,7 +4594,11 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "Yes",
-    "pack_weight": "10 to 25 kg"
+    "pack_weight": "10 to 25 kg",
+    "colour": "Sandstone",
+    "country_of_origin": "Germany",
+    "hazard_class": "Dust Control",
+    "weight_option": "5 kg"
    }
   },
   {
@@ -4228,7 +4630,11 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "No",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Natural",
+    "country_of_origin": "Italy",
+    "hazard_class": "Dust Control",
+    "weight_option": "10 kg"
    }
   },
   {
@@ -4260,7 +4666,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "No",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Natural",
+    "country_of_origin": "Italy",
+    "hazard_class": "Dust Control",
+    "weight_option": "5 kg"
    }
   },
   {
@@ -4292,7 +4702,11 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "No",
-    "pack_weight": "Over 25 kg"
+    "pack_weight": "Over 25 kg",
+    "colour": "Graphite",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Dust Control",
+    "weight_option": "10 kg"
    }
   },
   {
@@ -4324,7 +4738,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "No",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Cement Grey",
+    "country_of_origin": "Poland",
+    "hazard_class": "Dust Control",
+    "weight_option": "25 kg"
    }
   },
   {
@@ -4356,7 +4774,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Plywood",
     "water_resistant": "Yes",
-    "fire_rating": "E"
+    "fire_rating": "E",
+    "colour": "Terracotta",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "size": "Standard"
    }
   },
   {
@@ -4388,7 +4810,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Hardwood",
     "water_resistant": "No",
-    "fire_rating": "B"
+    "fire_rating": "B",
+    "colour": "Graphite",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General",
+    "size": "Extra Large"
    }
   },
   {
@@ -4420,7 +4846,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Softwood",
     "water_resistant": "Yes",
-    "fire_rating": "B"
+    "fire_rating": "B",
+    "colour": "Terracotta",
+    "country_of_origin": "France",
+    "hazard_class": "General",
+    "size": "Large"
    }
   },
   {
@@ -4452,7 +4882,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Plywood",
     "water_resistant": "No",
-    "fire_rating": "B"
+    "fire_rating": "B",
+    "colour": "Graphite",
+    "country_of_origin": "Poland",
+    "hazard_class": "General",
+    "size": "Extra Large"
    }
   },
   {
@@ -4484,7 +4918,11 @@
     "indoor_outdoor": "Indoor",
     "material": "Hardwood",
     "water_resistant": "No",
-    "fire_rating": "B"
+    "fire_rating": "B",
+    "colour": "Terracotta",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "size": "Large"
    }
   },
   {
@@ -4516,7 +4954,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Plywood",
     "water_resistant": "Yes",
-    "fire_rating": "E"
+    "fire_rating": "E",
+    "colour": "Natural",
+    "country_of_origin": "Italy",
+    "hazard_class": "General",
+    "size": "Compact"
    }
   },
   {
@@ -4547,7 +4989,11 @@
     "project_area": "Walls",
     "water_resistant": "Yes",
     "fire_rating": "A2",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Sandstone",
+    "country_of_origin": "Finland",
+    "hazard_class": "General",
+    "size": "Large"
    }
   },
   {
@@ -4578,7 +5024,11 @@
     "project_area": "Walls",
     "water_resistant": "No",
     "fire_rating": "A2",
-    "pack_weight": "10 to 25 kg"
+    "pack_weight": "10 to 25 kg",
+    "colour": "Cement Grey",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "size": "Compact"
    }
   },
   {
@@ -4609,7 +5059,11 @@
     "project_area": "Floors",
     "water_resistant": "No",
     "fire_rating": "E",
-    "pack_weight": "1 to 5 kg"
+    "pack_weight": "1 to 5 kg",
+    "colour": "Terracotta",
+    "country_of_origin": "Germany",
+    "hazard_class": "General",
+    "size": "Standard"
    }
   },
   {
@@ -4640,7 +5094,11 @@
     "project_area": "Floors",
     "water_resistant": "Yes",
     "fire_rating": "A2",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Graphite",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General",
+    "size": "Compact"
    }
   },
   {
@@ -4671,7 +5129,11 @@
     "project_area": "Roofs",
     "water_resistant": "No",
     "fire_rating": "A1",
-    "pack_weight": "1 to 5 kg"
+    "pack_weight": "1 to 5 kg",
+    "colour": "Cement Grey",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "size": "Standard"
    }
   },
   {
@@ -4702,7 +5164,11 @@
     "project_area": "Floors",
     "water_resistant": "No",
     "fire_rating": "E",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Cement Grey",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "size": "Extra Large"
    }
   },
   {
@@ -4735,7 +5201,12 @@
     "battery_included": "Yes",
     "case_included": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Spain",
+    "hazard_class": "General",
+    "power_platform": "12 V Cordless",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -4768,7 +5239,12 @@
     "battery_included": "Yes",
     "case_included": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Black",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "General",
+    "power_platform": "40 V Cordless",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -4801,7 +5277,12 @@
     "battery_included": "No",
     "case_included": "No",
     "pack_weight": "Under 1 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Germany",
+    "hazard_class": "General",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -4834,7 +5315,12 @@
     "battery_included": "No",
     "case_included": "No",
     "pack_weight": "Under 1 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "France",
+    "hazard_class": "General",
+    "power_platform": "40 V Cordless",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -4867,7 +5353,12 @@
     "battery_included": "No",
     "case_included": "No",
     "pack_weight": "Under 1 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Italy",
+    "hazard_class": "General",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -4900,7 +5391,12 @@
     "battery_included": "No",
     "case_included": "Yes",
     "pack_weight": "Under 1 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Finland",
+    "hazard_class": "General",
+    "power_platform": "18 V Cordless",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -4933,7 +5429,12 @@
     "battery_included": "No",
     "case_included": "Yes",
     "pack_weight": "5 to 10 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Deep Blue",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -4966,7 +5467,12 @@
     "battery_included": "No",
     "case_included": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Black",
+    "country_of_origin": "Italy",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "18 V Cordless",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -4999,7 +5505,12 @@
     "battery_included": "No",
     "case_included": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "12 V Cordless",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -5032,7 +5543,12 @@
     "battery_included": "Yes",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Graphite",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "18 V Cordless",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -5065,7 +5581,12 @@
     "battery_included": "No",
     "case_included": "No",
     "pack_weight": "5 to 10 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Graphite",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "12 V Cordless",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -5098,7 +5619,12 @@
     "battery_included": "No",
     "case_included": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Black",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Sharp Edge",
+    "power_platform": "40 V Cordless",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -5130,7 +5656,12 @@
     "suitable_for": "Wood",
     "case_included": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Finland",
+    "hazard_class": "General",
+    "protection_rating": "Ip54",
+    "size": "Extra Large"
    }
   },
   {
@@ -5162,7 +5693,12 @@
     "suitable_for": "Metal",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Germany",
+    "hazard_class": "General",
+    "protection_rating": "Ip20",
+    "size": "Standard"
    }
   },
   {
@@ -5194,7 +5730,12 @@
     "suitable_for": "Multi-material",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Black",
+    "country_of_origin": "Italy",
+    "hazard_class": "General",
+    "protection_rating": "Ip44",
+    "size": "Compact"
    }
   },
   {
@@ -5226,7 +5767,12 @@
     "suitable_for": "Wood",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "protection_rating": "Ip65",
+    "size": "Standard"
    }
   },
   {
@@ -5258,7 +5804,12 @@
     "suitable_for": "Metal",
     "case_included": "No",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Deep Blue",
+    "country_of_origin": "Germany",
+    "hazard_class": "General",
+    "protection_rating": "Ip54",
+    "size": "Compact"
    }
   },
   {
@@ -5290,7 +5841,12 @@
     "suitable_for": "Wood",
     "case_included": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Deep Blue",
+    "country_of_origin": "France",
+    "hazard_class": "General",
+    "protection_rating": "Ip20",
+    "size": "Large"
    }
   },
   {
@@ -5322,7 +5878,11 @@
     "power_source": "Manual",
     "material": "Plastic",
     "case_included": "No",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Graphite",
+    "country_of_origin": "Germany",
+    "hazard_class": "General",
+    "size": "Extra Large"
    }
   },
   {
@@ -5354,7 +5914,11 @@
     "power_source": "Cordless",
     "material": "Plastic",
     "case_included": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "France",
+    "hazard_class": "General",
+    "size": "Standard"
    }
   },
   {
@@ -5386,7 +5950,11 @@
     "power_source": "Manual",
     "material": "Steel",
     "case_included": "No",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Deep Blue",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General",
+    "size": "Compact"
    }
   },
   {
@@ -5418,7 +5986,11 @@
     "power_source": "Manual",
     "material": "Steel",
     "case_included": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Graphite",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General",
+    "size": "Standard"
    }
   },
   {
@@ -5450,7 +6022,11 @@
     "power_source": "Manual",
     "material": "Plastic",
     "case_included": "Yes",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Poland",
+    "hazard_class": "General",
+    "size": "Compact"
    }
   },
   {
@@ -5482,7 +6058,11 @@
     "power_source": "Manual",
     "material": "Aluminium",
     "case_included": "Yes",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Forest Green",
+    "country_of_origin": "Italy",
+    "hazard_class": "General",
+    "size": "Large"
    }
   },
   {
@@ -6151,7 +6731,11 @@
     "coverage": "50 to 100 m²",
     "drying_time": "1 to 4 hours",
     "water_resistant": "Yes",
-    "pack_weight": "10 to 25 kg"
+    "pack_weight": "10 to 25 kg",
+    "colour": "Deep Ink",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "Irritant",
+    "paint_colour": "Sage Leaf"
    }
   },
   {
@@ -6184,7 +6768,11 @@
     "coverage": "Over 100 m²",
     "drying_time": "Under 1 hour",
     "water_resistant": "Yes",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Sage Leaf",
+    "country_of_origin": "Germany",
+    "hazard_class": "Irritant",
+    "paint_colour": "Chalk White"
    }
   },
   {
@@ -6217,7 +6805,11 @@
     "coverage": "Over 100 m²",
     "drying_time": "1 to 4 hours",
     "water_resistant": "Yes",
-    "pack_weight": "5 to 10 kg"
+    "pack_weight": "5 to 10 kg",
+    "colour": "Deep Ink",
+    "country_of_origin": "Germany",
+    "hazard_class": "Irritant",
+    "paint_colour": "Warm Stone"
    }
   },
   {
@@ -6250,7 +6842,11 @@
     "coverage": "15 to 50 m²",
     "drying_time": "1 to 4 hours",
     "water_resistant": "Yes",
-    "pack_weight": "1 to 5 kg"
+    "pack_weight": "1 to 5 kg",
+    "colour": "Warm Stone",
+    "country_of_origin": "Germany",
+    "hazard_class": "Irritant",
+    "paint_colour": "Chalk White"
    }
   },
   {
@@ -6283,7 +6879,11 @@
     "coverage": "50 to 100 m²",
     "drying_time": "1 to 4 hours",
     "water_resistant": "No",
-    "pack_weight": "10 to 25 kg"
+    "pack_weight": "10 to 25 kg",
+    "colour": "Sage Leaf",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Irritant",
+    "paint_colour": "Warm Stone"
    }
   },
   {
@@ -6316,7 +6916,11 @@
     "coverage": "Over 100 m²",
     "drying_time": "1 to 4 hours",
     "water_resistant": "Yes",
-    "pack_weight": "10 to 25 kg"
+    "pack_weight": "10 to 25 kg",
+    "colour": "Deep Ink",
+    "country_of_origin": "Finland",
+    "hazard_class": "Irritant",
+    "paint_colour": "Deep Ink"
    }
   },
   {
@@ -6348,7 +6952,10 @@
     "indoor_outdoor": "Indoor",
     "suitable_for": "Wood",
     "drying_time": "4 to 24 hours",
-    "water_resistant": "Yes"
+    "water_resistant": "Yes",
+    "colour": "Natural",
+    "country_of_origin": "Finland",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -6380,7 +6987,10 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "suitable_for": "Wood",
     "drying_time": "1 to 4 hours",
-    "water_resistant": "No"
+    "water_resistant": "No",
+    "colour": "White",
+    "country_of_origin": "Finland",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -6412,7 +7022,10 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "suitable_for": "Wood",
     "drying_time": "1 to 4 hours",
-    "water_resistant": "Yes"
+    "water_resistant": "Yes",
+    "colour": "Anthracite",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -6444,7 +7057,10 @@
     "indoor_outdoor": "Indoor",
     "suitable_for": "Tiles",
     "drying_time": "4 to 24 hours",
-    "water_resistant": "No"
+    "water_resistant": "No",
+    "colour": "White",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -6476,7 +7092,10 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "suitable_for": "Multi-material",
     "drying_time": "1 to 4 hours",
-    "water_resistant": "No"
+    "water_resistant": "No",
+    "colour": "Anthracite",
+    "country_of_origin": "Finland",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -6508,7 +7127,10 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "suitable_for": "Wood",
     "drying_time": "Over 24 hours",
-    "water_resistant": "Yes"
+    "water_resistant": "Yes",
+    "colour": "Terracotta",
+    "country_of_origin": "Germany",
+    "hazard_class": "Irritant"
    }
   },
   {
@@ -6539,7 +7161,11 @@
     "project_area": "Walls",
     "material": "Microfibre",
     "finish": "Matt",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Chalk White",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Irritant",
+    "size": "Extra Large"
    }
   },
   {
@@ -6570,7 +7196,11 @@
     "project_area": "Woodwork",
     "material": "Plastic",
     "finish": "Satin",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Chalk White",
+    "country_of_origin": "Germany",
+    "hazard_class": "Irritant",
+    "size": "Standard"
    }
   },
   {
@@ -6601,7 +7231,11 @@
     "project_area": "Walls",
     "material": "Microfibre",
     "finish": "Matt",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Deep Ink",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "Irritant",
+    "size": "Compact"
    }
   },
   {
@@ -6632,7 +7266,11 @@
     "project_area": "Ceilings",
     "material": "Plastic",
     "finish": "Gloss",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Warm Stone",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Irritant",
+    "size": "Standard"
    }
   },
   {
@@ -6663,7 +7301,11 @@
     "project_area": "Woodwork",
     "material": "Microfibre",
     "finish": "Gloss",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Warm Stone",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Irritant",
+    "size": "Compact"
    }
   },
   {
@@ -6694,7 +7336,11 @@
     "project_area": "Ceilings",
     "material": "Synthetic Bristle",
     "finish": "Gloss",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Terracotta",
+    "country_of_origin": "Germany",
+    "hazard_class": "Irritant",
+    "size": "Large"
    }
   },
   {
@@ -6725,7 +7371,11 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP44",
     "dimmable": "No",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "Germany",
+    "hazard_class": "Electrical",
+    "metal_finish": "Brushed Nickel"
    }
   },
   {
@@ -6756,7 +7406,11 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "No",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "France",
+    "hazard_class": "Electrical",
+    "metal_finish": "Antique Brass"
    }
   },
   {
@@ -6787,7 +7441,11 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP20",
     "dimmable": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Electrical",
+    "metal_finish": "Matt Black"
    }
   },
   {
@@ -6818,7 +7476,11 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP44",
     "dimmable": "No",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "Finland",
+    "hazard_class": "Electrical",
+    "metal_finish": "Antique Brass"
    }
   },
   {
@@ -6849,7 +7511,11 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "Yes",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "White",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Electrical",
+    "metal_finish": "Matt Black"
    }
   },
   {
@@ -6880,7 +7546,11 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "No",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Finland",
+    "hazard_class": "Electrical",
+    "metal_finish": "Polished Chrome"
    }
   },
   {
@@ -6912,7 +7582,12 @@
     "ip_rating": "IP44",
     "lamp_type": "Integrated LED",
     "dimmable": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "Electrical",
+    "metal_finish": "Brushed Nickel",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -6944,7 +7619,12 @@
     "ip_rating": "IP20",
     "lamp_type": "Integrated LED",
     "dimmable": "Yes",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "Poland",
+    "hazard_class": "Electrical",
+    "metal_finish": "Antique Brass",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -6976,7 +7656,12 @@
     "ip_rating": "IP44",
     "lamp_type": "LED Bulb",
     "dimmable": "No",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Black",
+    "country_of_origin": "Germany",
+    "hazard_class": "Electrical",
+    "metal_finish": "Matt Black",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -7008,7 +7693,12 @@
     "ip_rating": "IP44",
     "lamp_type": "LED Bulb",
     "dimmable": "No",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Brushed Steel",
+    "country_of_origin": "Finland",
+    "hazard_class": "Electrical",
+    "metal_finish": "Antique Brass",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -7040,7 +7730,12 @@
     "ip_rating": "IP44",
     "lamp_type": "Integrated LED",
     "dimmable": "Yes",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "Germany",
+    "hazard_class": "Electrical",
+    "metal_finish": "Matt Black",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -7072,7 +7767,12 @@
     "ip_rating": "IP44",
     "lamp_type": "Integrated LED",
     "dimmable": "No",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Brushed Steel",
+    "country_of_origin": "Germany",
+    "hazard_class": "Electrical",
+    "metal_finish": "Polished Chrome",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -7105,7 +7805,12 @@
     "ip_rating": "IP67",
     "lamp_type": "Halogen",
     "battery_included": "No",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Anthracite",
+    "country_of_origin": "Germany",
+    "hazard_class": "Electrical",
+    "power_platform": "18 V Cordless",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -7138,7 +7843,12 @@
     "ip_rating": "IP54",
     "lamp_type": "Halogen",
     "battery_included": "No",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Brushed Steel",
+    "country_of_origin": "Finland",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -7171,7 +7881,12 @@
     "ip_rating": "IP67",
     "lamp_type": "Halogen",
     "battery_included": "Yes",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "White",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "Electrical",
+    "power_platform": "40 V Cordless",
+    "protection_rating": "Ip44"
    }
   },
   {
@@ -7204,7 +7919,12 @@
     "ip_rating": "IP65",
     "lamp_type": "Halogen",
     "battery_included": "No",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip65"
    }
   },
   {
@@ -7237,7 +7957,12 @@
     "ip_rating": "IP65",
     "lamp_type": "Halogen",
     "battery_included": "Yes",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "Spain",
+    "hazard_class": "Electrical",
+    "power_platform": "40 V Cordless",
+    "protection_rating": "Ip54"
    }
   },
   {
@@ -7270,7 +7995,12 @@
     "ip_rating": "IP65",
     "lamp_type": "Integrated LED",
     "battery_included": "Yes",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Black",
+    "country_of_origin": "Poland",
+    "hazard_class": "Electrical",
+    "power_platform": "12 V Cordless",
+    "protection_rating": "Ip20"
    }
   },
   {
@@ -7301,7 +8031,10 @@
     "material": "Hardwood",
     "water_resistant": "Yes",
     "pack_weight": "Over 25 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Natural",
+    "country_of_origin": "Finland",
+    "hazard_class": "General"
    }
   },
   {
@@ -7332,7 +8065,10 @@
     "material": "Hardwood",
     "water_resistant": "No",
     "pack_weight": "5 to 10 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "White",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General"
    }
   },
   {
@@ -7363,7 +8099,10 @@
     "material": "Composite",
     "water_resistant": "Yes",
     "pack_weight": "5 to 10 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "Poland",
+    "hazard_class": "General"
    }
   },
   {
@@ -7394,7 +8133,10 @@
     "material": "Softwood",
     "water_resistant": "Yes",
     "pack_weight": "5 to 10 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "White",
+    "country_of_origin": "Italy",
+    "hazard_class": "General"
    }
   },
   {
@@ -7425,7 +8167,10 @@
     "material": "Hardwood",
     "water_resistant": "No",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "France",
+    "hazard_class": "General"
    }
   },
   {
@@ -7456,7 +8201,10 @@
     "material": "Composite",
     "water_resistant": "Yes",
     "pack_weight": "Over 25 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Terracotta",
+    "country_of_origin": "Italy",
+    "hazard_class": "General"
    }
   },
   {
@@ -7487,7 +8235,12 @@
     "material": "Steel",
     "water_resistant": "No",
     "pack_weight": "Under 1 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Terracotta",
+    "country_of_origin": "Germany",
+    "hazard_class": "General",
+    "protection_rating": "Ip44",
+    "size": "Large"
    }
   },
   {
@@ -7518,7 +8271,12 @@
     "material": "Fibreglass",
     "water_resistant": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Natural",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General",
+    "protection_rating": "Ip65",
+    "size": "Compact"
    }
   },
   {
@@ -7549,7 +8307,12 @@
     "material": "Aluminium",
     "water_resistant": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Terracotta",
+    "country_of_origin": "Italy",
+    "hazard_class": "General",
+    "protection_rating": "Ip54",
+    "size": "Standard"
    }
   },
   {
@@ -7580,7 +8343,12 @@
     "material": "Fibreglass",
     "water_resistant": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Galvanised",
+    "country_of_origin": "Germany",
+    "hazard_class": "General",
+    "protection_rating": "Ip20",
+    "size": "Compact"
    }
   },
   {
@@ -7611,7 +8379,12 @@
     "material": "Steel",
     "water_resistant": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Forest Green",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "General",
+    "protection_rating": "Ip44",
+    "size": "Standard"
    }
   },
   {
@@ -7642,7 +8415,12 @@
     "material": "Aluminium",
     "water_resistant": "Yes",
     "pack_weight": "1 to 5 kg",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Galvanised",
+    "country_of_origin": "France",
+    "hazard_class": "General",
+    "protection_rating": "Ip65",
+    "size": "Extra Large"
    }
   },
   {
@@ -7673,7 +8451,11 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN ISO 20345",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Anthracite",
+    "country_of_origin": "Spain",
+    "hazard_class": "Ppe",
+    "size": "Extra Large"
    }
   },
   {
@@ -7704,7 +8486,11 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN 397",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Finland",
+    "hazard_class": "Ppe",
+    "size": "Standard"
    }
   },
   {
@@ -7735,7 +8521,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN ISO 20471",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Galvanised",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Ppe",
+    "size": "Compact"
    }
   },
   {
@@ -7766,7 +8556,11 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "water_resistant": "Yes",
     "safety_standard": "EN 166",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Anthracite",
+    "country_of_origin": "Poland",
+    "hazard_class": "Ppe",
+    "size": "Standard"
    }
   },
   {
@@ -7797,7 +8591,11 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN ISO 20471",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Galvanised",
+    "country_of_origin": "Germany",
+    "hazard_class": "Ppe",
+    "size": "Compact"
    }
   },
   {
@@ -7828,7 +8626,11 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN 352",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Anthracite",
+    "country_of_origin": "Germany",
+    "hazard_class": "Ppe",
+    "size": "Large"
    }
   }
  ]

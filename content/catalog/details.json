@@ -207,6 +207,116 @@
                 "3 Years",
                 "5 Years"
             ]
+        },
+        {
+            "code": "colour",
+            "label": "Colour",
+            "options": [
+                "Anthracite",
+                "Black",
+                "Brushed Steel",
+                "Cement Grey",
+                "Chalk White",
+                "Deep Blue",
+                "Deep Ink",
+                "Forest Green",
+                "Galvanised",
+                "Graphite",
+                "Natural",
+                "Safety Yellow",
+                "Sage Leaf",
+                "Sandstone",
+                "Terracotta",
+                "Warm Stone",
+                "White"
+            ]
+        },
+        {
+            "code": "country_of_origin",
+            "label": "Country Of Origin",
+            "options": [
+                "Czech Republic",
+                "Finland",
+                "France",
+                "Germany",
+                "Italy",
+                "Netherlands",
+                "Poland",
+                "Spain",
+                "Sweden"
+            ]
+        },
+        {
+            "code": "hazard_class",
+            "label": "Hazard Class",
+            "options": [
+                "Dust Control",
+                "Electrical",
+                "General",
+                "Irritant",
+                "Ppe",
+                "Sharp Edge"
+            ]
+        },
+        {
+            "code": "metal_finish",
+            "label": "Metal Finish",
+            "options": [
+                "Antique Brass",
+                "Brushed Nickel",
+                "Matt Black",
+                "Polished Chrome"
+            ]
+        },
+        {
+            "code": "paint_colour",
+            "label": "Paint Colour",
+            "options": [
+                "Chalk White",
+                "Deep Ink",
+                "Sage Leaf",
+                "Warm Stone"
+            ]
+        },
+        {
+            "code": "power_platform",
+            "label": "Power Platform",
+            "options": [
+                "12 V Cordless",
+                "18 V Cordless",
+                "230 V Corded",
+                "40 V Cordless"
+            ]
+        },
+        {
+            "code": "protection_rating",
+            "label": "Protection Rating",
+            "options": [
+                "Ip20",
+                "Ip44",
+                "Ip54",
+                "Ip65"
+            ]
+        },
+        {
+            "code": "size",
+            "label": "Size",
+            "options": [
+                "Compact",
+                "Extra Large",
+                "Large",
+                "Standard"
+            ]
+        },
+        {
+            "code": "weight_option",
+            "label": "Weight Option",
+            "options": [
+                "10 kg",
+                "20 kg",
+                "25 kg",
+                "5 kg"
+            ]
         }
     ]
 }
