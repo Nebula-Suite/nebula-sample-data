@@ -6088,7 +6088,13 @@
     "material": "Steel",
     "suitable_for": "Metal",
     "pack_weight": "Over 25 kg",
-    "warranty": "1 Year"
+    "warranty": "1 Year",
+    "colour": "Deep Blue",
+    "country_of_origin": "France",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip44",
+    "size": "Compact"
    }
   },
   {
@@ -6114,7 +6120,13 @@
     "material": "Steel",
     "suitable_for": "Wood",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Graphite",
+    "country_of_origin": "Italy",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip54",
+    "size": "Large"
    }
   },
   {
@@ -6140,7 +6152,13 @@
     "material": "Steel",
     "suitable_for": "Multi-material",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Black",
+    "country_of_origin": "Poland",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip20",
+    "size": "Extra Large"
    }
   },
   {
@@ -6166,7 +6184,13 @@
     "material": "Steel",
     "suitable_for": "Metal",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Sweden",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip44",
+    "size": "Extra Large"
    }
   },
   {
@@ -6192,7 +6216,13 @@
     "material": "Steel",
     "suitable_for": "Wood",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Forest Green",
+    "country_of_origin": "Finland",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip54",
+    "size": "Large"
    }
   },
   {
@@ -6218,7 +6248,13 @@
     "material": "Steel",
     "suitable_for": "Multi-material",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Deep Blue",
+    "country_of_origin": "Germany",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip20",
+    "size": "Compact"
    }
   },
   {
@@ -6244,7 +6280,13 @@
     "material": "Steel",
     "suitable_for": "Metal",
     "pack_weight": "Over 25 kg",
-    "warranty": "2 Years"
+    "warranty": "2 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip44",
+    "size": "Standard"
    }
   },
   {
@@ -6270,7 +6312,13 @@
     "material": "Steel",
     "suitable_for": "Wood",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Graphite",
+    "country_of_origin": "Spain",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip54",
+    "size": "Compact"
    }
   },
   {
@@ -6296,7 +6344,13 @@
     "material": "Steel",
     "suitable_for": "Multi-material",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Safety Yellow",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip20",
+    "size": "Standard"
    }
   },
   {
@@ -6322,7 +6376,13 @@
     "material": "Steel",
     "suitable_for": "Metal",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Graphite",
+    "country_of_origin": "France",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip44",
+    "size": "Extra Large"
    }
   },
   {
@@ -6348,7 +6408,13 @@
     "material": "Steel",
     "suitable_for": "Wood",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Graphite",
+    "country_of_origin": "Italy",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip54",
+    "size": "Large"
    }
   },
   {
@@ -6374,7 +6440,13 @@
     "material": "Steel",
     "suitable_for": "Multi-material",
     "pack_weight": "Over 25 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Black",
+    "country_of_origin": "Poland",
+    "hazard_class": "Electrical",
+    "power_platform": "230 V Corded",
+    "protection_rating": "Ip20",
+    "size": "Compact"
    }
   },
   {
@@ -6401,7 +6473,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 10",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Black",
+    "country_of_origin": "Germany",
+    "hazard_class": "General"
    }
   },
   {
@@ -6428,7 +6503,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 5",
     "pack_weight": "Under 1 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Black",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "General"
    }
   },
   {
@@ -6455,7 +6533,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 10",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Galvanised",
+    "country_of_origin": "Spain",
+    "hazard_class": "General"
    }
   },
   {
@@ -6482,7 +6563,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 10",
     "pack_weight": "1 to 5 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Natural",
+    "country_of_origin": "Czech Republic",
+    "hazard_class": "General"
    }
   },
   {
@@ -6509,7 +6593,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Galvanised",
+    "country_of_origin": "France",
+    "hazard_class": "General"
    }
   },
   {
@@ -6536,7 +6623,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 10",
     "pack_weight": "1 to 5 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Black",
+    "country_of_origin": "Italy",
+    "hazard_class": "General"
    }
   },
   {
@@ -6563,7 +6653,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 10",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Galvanised",
+    "country_of_origin": "Poland",
+    "hazard_class": "General"
    }
   },
   {
@@ -6590,7 +6683,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 10",
     "pack_weight": "Under 1 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Black",
+    "country_of_origin": "Sweden",
+    "hazard_class": "General"
    }
   },
   {
@@ -6617,7 +6713,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 10",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Galvanised",
+    "country_of_origin": "Finland",
+    "hazard_class": "General"
    }
   },
   {
@@ -6644,7 +6743,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 10",
     "pack_weight": "1 to 5 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Black",
+    "country_of_origin": "Germany",
+    "hazard_class": "General"
    }
   },
   {
@@ -6671,7 +6773,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg",
-    "warranty": "3 Years"
+    "warranty": "3 Years",
+    "colour": "Natural",
+    "country_of_origin": "Netherlands",
+    "hazard_class": "General"
    }
   },
   {
@@ -6698,7 +6803,10 @@
     "water_resistant": "No",
     "unit_of_sale": "Pack of 10",
     "pack_weight": "1 to 5 kg",
-    "warranty": "5 Years"
+    "warranty": "5 Years",
+    "colour": "Black",
+    "country_of_origin": "Spain",
+    "hazard_class": "General"
    }
   },
   {
