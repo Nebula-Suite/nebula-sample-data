@@ -36,6 +36,7 @@ class ContentSource
     ];
     private const ATTRIBUTE_SET = 'Brandt';
     private const NOT_VISIBLE = 'Not Visible Individually';
+    private const BUNDLE_OPTIONS = ['Core project product', 'Coordinating project product'];
     private const VISIBLE = 'Catalog, Search';
     /** Key fact attribute => seed input; select facts are filterable, free values are not. */
     private const FACTS = [
@@ -542,7 +543,7 @@ class ContentSource
 
         $values = [];
         foreach ($skus as $index => $sku) {
-            $values[] = sprintf('name=Choice %d,type=select,required=1,sku=%s,price=0,default=%d,default_qty=1,price_type=fixed', $index + 1, $sku, $index === 0 ? 1 : 0);
+            $values[] = sprintf('name=%s,type=select,required=1,sku=%s,price=0,default=%d,default_qty=1,price_type=fixed', self::BUNDLE_OPTIONS[$index] ?? 'Project product ' . ($index + 1), $sku, $index === 0 ? 1 : 0);
         }
 
         return $base + [
@@ -566,7 +567,7 @@ class ContentSource
      */
     private function componentRow(array $component, array $parent): array
     {
-        $name = $parent['name'] . ' part ' . substr((string) $component['sku'], -2);
+        $name = (string) ($component['name'] ?? $parent['name'] . ' part ' . substr((string) $component['sku'], -2));
 
         return [
             'sku' => $component['sku'],

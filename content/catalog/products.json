@@ -235,7 +235,8 @@
      "images": [
       "product/f/9/f9f6975ce64b-diy-cement-mortar-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brandt CoreLine Frost Safe Cement And Mortar Mix 01"
     },
     {
      "sku": "HY-CM-006-C2",
@@ -244,7 +245,8 @@
      "images": [
       "product/0/f/0f85689d21bb-diy-cement-mortar-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brandt Bedrock Moisture Control Cement And Mortar Mix 02"
     }
    ],
    "details": {
@@ -489,7 +491,8 @@
      "images": [
       "product/e/d/ed7d7d627228-diy-timber-sheet-materials-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline CoreLine Frost Safe Timber Or Sheet Panel 01"
     },
     {
      "sku": "HY-TSM-006-C2",
@@ -498,7 +501,8 @@
      "images": [
       "product/3/5/35def0194b76-diy-timber-sheet-materials-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline Foundation Thermal Guard Timber Or Sheet Panel 02"
     }
    ],
    "details": {
@@ -1274,7 +1278,8 @@
      "images": [
       "product/c/1/c1dc0c256f9a-diy-saws-cutting-tools-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Stonerow Torque Site Ready Powered Saw 01"
     },
     {
      "sku": "HY-SCT-006-C2",
@@ -1283,7 +1288,8 @@
      "images": [
       "product/0/6/0680d14d59af-diy-saws-cutting-tools-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Stonerow TradeCore Low Vibration Powered Saw 02"
     }
    ],
    "details": {
@@ -1793,7 +1799,8 @@
      "images": [
       "product/d/2/d27d2113f61f-diy-measuring-layout-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline Forge Site Ready Measuring Tool 01"
     },
     {
      "sku": "HY-ML-006-C2",
@@ -1802,7 +1809,8 @@
      "images": [
       "product/b/0/b08ab8c2f406-diy-measuring-layout-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline TradeCore High Torque Measuring Tool 02"
     }
    ],
    "details": {
@@ -2040,7 +2048,8 @@
      "images": [
       "product/5/1/513d09b8dada-diy-interior-wall-paint-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Fellcraft Decorator Ultra Matt Interior Emulsion Paint 01"
     },
     {
      "sku": "HY-IWP-006-C2",
@@ -2049,7 +2058,8 @@
      "images": [
       "product/6/0/608bb4b7a350-diy-interior-wall-paint-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Fellcraft Canvas Scrub Resistant Interior Emulsion Paint 02"
     }
    ],
    "details": {
@@ -2553,7 +2563,8 @@
      "images": [
       "product/1/0/103b2bc86c3c-diy-painting-tools-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Stonerow Surface Quick Dry Decorating Tool 01"
     },
     {
      "sku": "HY-PT-006-C2",
@@ -2562,7 +2573,8 @@
      "images": [
       "product/7/a/7ac0eb172978-diy-painting-tools-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Stonerow Canvas Ultra Matt Decorating Tool 02"
     }
    ],
    "details": {
@@ -2801,7 +2813,8 @@
      "images": [
       "product/e/7/e7f347551097-diy-sockets-switches-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brandt Circuit Bright Core Wiring Accessory 01"
     },
     {
      "sku": "HY-SS-006-C2",
@@ -2810,7 +2823,8 @@
      "images": [
       "product/b/e/bec2d03cc6c1-diy-sockets-switches-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brandt Brightline High Output Wiring Accessory 02"
     }
    ],
    "details": {
@@ -3055,7 +3069,8 @@
      "images": [
       "product/d/b/db708169a440-diy-indoor-lighting-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline VoltEdge Low Profile Indoor Light Fitting 01"
     },
     {
      "sku": "HY-IL-006-C2",
@@ -3064,7 +3079,8 @@
      "images": [
       "product/1/4/14662cbb1bd8-diy-indoor-lighting-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Yardline Brightline Safe Line Indoor Light Fitting 02"
     }
    ],
    "details": {
@@ -3575,7 +3591,8 @@
      "images": [
       "product/6/2/623124719a91-diy-decking-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brackwater Landscape Outdoor Grade Decking Board Or Kit 01"
     },
     {
      "sku": "HY-D-006-C2",
@@ -3584,7 +3601,8 @@
      "images": [
       "product/c/4/c497294919cc-diy-decking-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brackwater Groundwork Load Rated Decking Board Or Kit 02"
     }
    ],
    "details": {
@@ -3810,7 +3828,8 @@
      "images": [
       "product/c/d/cd91f3e66d8d-diy-hand-garden-tools-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Stonerow Yard Outdoor Grade Garden Hand Tool 01"
     },
     {
      "sku": "HY-HGT-006-C2",
@@ -3819,7 +3838,8 @@
      "images": [
       "product/3/0/3037897aac0c-diy-hand-garden-tools-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Stonerow Field All Weather Garden Hand Tool 02"
     }
    ],
    "details": {
@@ -4059,7 +4079,8 @@
      "images": [
       "product/8/2/8249320a941b-diy-safety-workwear-ppe-001-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brandt Landscape Water Wise Personal Protective Product 01"
     },
     {
      "sku": "HY-SWP-006-C2",
@@ -4068,7 +4089,8 @@
      "images": [
       "product/6/0/60c93d0fed7c-diy-safety-workwear-ppe-002-04.webp"
      ],
-     "in_source": true
+     "in_source": true,
+     "name": "Brandt Yard Outdoor Grade Personal Protective Product 02"
     }
    ],
    "details": {
