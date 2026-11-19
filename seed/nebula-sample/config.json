@@ -19,7 +19,21 @@
         "nebula_nft/catalog/brand_line_attribute": "brand",
         "nebula_nft/catalog/expand_first_filter": "1",
         "nebula_nft/catalog/review_form_disclosure": "1",
-        "nebula_nft/catalog/review_form_disclosure_label": "Share your experience"
+        "nebula_nft/catalog/review_form_disclosure_label": "Share your experience",
+        "nebula_nft/announcement_bar/alignment": "split",
+        "nebula_nft/newsletter_band/enabled": "1",
+        "nebula_nft/newsletter_band/heading": "Keep your next job moving.",
+        "nebula_nft/newsletter_band/text": "Site news, stock alerts and offers for trade customers.",
+        "nebula_nft/appearance/footer_tagline": "Trade supplies.|Delivered to site.",
+        "nebula_nft/appearance/footer_centre_text": "Built to order. Delivered to site.",
+        "nebula_nft/appearance/footer_back_to_top": "1",
+        "siteation_storeinfo_usps/header/usps": "{\"_1\": {\"icon_name\": \"check\", \"content\": \"Order by 3 pm for next working day delivery.\"}, \"_2\": {\"icon_name\": \"\", \"content\": \"<a href=\\\"/delivery\\\">Delivery</a>\"}, \"_3\": {\"icon_name\": \"\", \"content\": \"<a href=\\\"/sales/guest/form\\\">Order status</a>\"}}",
+        "siteation_storeinfo_menus/about/menu_heading": "Shop",
+        "siteation_storeinfo_menus/about/menu": "{\"_1\": {\"url\": \"tools-workshop.html\", \"text\": \"Tools and workshop\"}, \"_2\": {\"url\": \"paint-decorating.html\", \"text\": \"Paint and decorating\"}, \"_3\": {\"url\": \"building-materials.html\", \"text\": \"Building materials\"}, \"_4\": {\"url\": \"garden-site.html\", \"text\": \"Garden and site\"}, \"_5\": {\"url\": \"electrical-lighting.html\", \"text\": \"Electrical and lighting\"}}",
+        "siteation_storeinfo_menus/services/menu_heading": "Help",
+        "siteation_storeinfo_menus/services/menu": "{\"_1\": {\"url\": \"delivery\", \"text\": \"Shipping and delivery\"}, \"_2\": {\"url\": \"returns\", \"text\": \"Returns\"}, \"_3\": {\"url\": \"contact-us\", \"text\": \"Contact\"}, \"_4\": {\"url\": \"sales/guest/form\", \"text\": \"Order status\"}}",
+        "siteation_storeinfo_menus/custom_1/menu_heading": "Company",
+        "siteation_storeinfo_menus/custom_1/menu": "{\"_1\": {\"url\": \"about-us\", \"text\": \"About us\"}, \"_2\": {\"url\": \"terms-and-conditions\", \"text\": \"Terms and conditions\"}}"
     },
     "currency": {
         "base": "EUR",
