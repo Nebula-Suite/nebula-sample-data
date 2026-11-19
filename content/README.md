@@ -24,8 +24,8 @@ Content is plain HTML, written for Nebula Free: no builder output, no Pro featur
 | labels/labels.json | 4 product labels: Bestseller (manual), New, Sale (20% minimum discount), Out of stock | Catalog, Product Labels |
 | seo/url-rewrites.json | 3 custom URL rewrites (two permanent, one temporary) on the default store view | Marketing, SEO and Search, URL Rewrites |
 | media/slots.json | 10 image slots with size, alt text, where each is used and the source image it reuses | Content, Media library |
-| catalog/categories.json | 5 top categories, 16 subcategories, with source keys and images | Catalog, Categories |
-| catalog/products.json | 193 products (160 simple, 14 configurable, 11 bundle, 7 grouped, 1 virtual) plus 99 configurable children and bundle or grouped members, each with its source SKU, source image paths and filterable details | Catalog, Products |
+| catalog/categories.json | 5 top categories, 18 subcategories, with source keys and images | Catalog, Categories |
+| catalog/products.json | 217 products (184 simple, 14 configurable, 11 bundle, 7 grouped, 1 virtual) plus 99 configurable children and bundle or grouped members, each with its source SKU, source image paths and filterable details | Catalog, Products |
 | catalog/details.json | 20 filterable product details (pack weight, project area, finish and so on) with their options, in sidebar order; each leaf category uses six or seven | Stores, Attributes |
 | catalog/showcase.json | Which products carry each label, the hand sorted category and the products each landing page features | Product Labels, Landing Pages, Merchandiser |
 
@@ -35,7 +35,7 @@ Content is plain HTML, written for Nebula Free: no builder output, no Pro featur
 * Block identifiers start with sample-, so they never clash with merchant content.
 * Image references in HTML use /media/sample/&lt;slot&gt;.webp. media/slots.json maps each slot to its source image (pub/media relative). Product images are the Magento import paths from the source products.csv. The files live in the Construction media archive (release media-construction-d2daa65d24ec in Siteation/nebula-demos); how they ship is the data package's choice.
 * Slots marked alt_check had their alt text written before the image was picked; check it against the image.
-* Products: 10 simple items per subcategory plus the configurable, bundle and grouped products the source has there. Per top category: Building Materials 37, Tools and Workshop 48, Paint and Decorating 36, Electrical and Lighting 36, Garden and Site 36. The virtual product (site delivery booking) has no source.
+* Products: 10 simple items per subcategory plus the configurable, bundle and grouped products the source has there. Per top category: Building Materials 37, Tools and Workshop 72, Paint and Decorating 36, Electrical and Lighting 36, Garden and Site 36. The virtual product (site delivery booking) has no source.
 * Sale label products get a special price 25% under price; one product has qty 0 for the out of stock label; products marked new need a news from date set at load time.
 * Email variables use the common double brace syntax. Header and footer come from the design configuration.
 * Category url keys (building-materials, tools-workshop, paint-decorating, electrical-lighting, garden-site) match the source. Subcategory links use the path form, such as /tools-workshop/hand-tools.html.

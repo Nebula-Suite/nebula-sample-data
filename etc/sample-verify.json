@@ -11,7 +11,7 @@
         {"grid": "Catalog > Bundle products", "table": "catalog_product_entity", "where": "type_id = 'bundle'", "min": 5},
         {"grid": "Catalog > Grouped products", "table": "catalog_product_entity", "where": "type_id = 'grouped'", "min": 3},
         {"grid": "Catalog > Virtual products", "table": "catalog_product_entity", "where": "type_id = 'virtual'", "min": 1},
-        {"grid": "Catalog > Categories", "table": "catalog_category_entity", "where": "level >= 2", "min": 21},
+        {"grid": "Catalog > Categories", "table": "catalog_category_entity", "where": "level >= 2", "min": 23},
         {"grid": "Catalog > Products with a special price", "table": "catalog_product_entity_decimal", "where": "attribute_id = (SELECT attribute_id FROM eav_attribute WHERE attribute_code = 'special_price' AND entity_type_id = 4) AND store_id = 0", "min": 3},
         {"grid": "Stores > Attributes (filterable)", "table": "catalog_eav_attribute", "where": "is_filterable > 0", "min": 21},
         {"grid": "Catalog > Product labels", "table": "nebula_product_label", "min": 4},

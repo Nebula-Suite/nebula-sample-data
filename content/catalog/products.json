@@ -5443,6 +5443,642 @@
    }
   },
   {
+   "sku": "HY-WM-001",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-001",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Brandt Bench Drill and Shaping Machine Compact 2278 W",
+   "brand": "Brandt",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Compact.",
+   "price": 1211.16,
+   "qty": 79,
+   "images": [
+    "product/4/b/4b634ced922c-diy-workshop-machinery-001-01.webp",
+    "product/3/a/3a7b7bebd465-diy-workshop-machinery-001-02.webp",
+    "product/0/1/015ab8a672aa-diy-workshop-machinery-001-03.webp",
+    "product/e/2/e2b2e10bcc6f-diy-workshop-machinery-001-04.webp"
+   ],
+   "position": 1,
+   "details": {
+    "professional_grade": "No",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Metal",
+    "pack_weight": "Over 25 kg",
+    "warranty": "1 Year"
+   }
+  },
+  {
+   "sku": "HY-WM-002",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-002",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Yardline Bench Drill and Shaping Machine Large 479 W",
+   "brand": "Yardline",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Large.",
+   "price": 1037.84,
+   "qty": 15,
+   "images": [
+    "product/e/a/ea1d75124aff-diy-workshop-machinery-002-01.webp",
+    "product/8/d/8dd8d8f20a08-diy-workshop-machinery-002-02.webp",
+    "product/f/8/f8bfefc7478e-diy-workshop-machinery-002-03.webp",
+    "product/4/9/4992e0812dcc-diy-workshop-machinery-002-04.webp"
+   ],
+   "position": 2,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Wood",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WM-003",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-003",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Fellcraft Bench Drill and Shaping Machine Extra Large 1080 W",
+   "brand": "Fellcraft",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Extra Large.",
+   "price": 1230.06,
+   "qty": 57,
+   "images": [
+    "product/3/9/39023c4f478d-diy-workshop-machinery-003-01.webp",
+    "product/e/e/ee33b02a1f8b-diy-workshop-machinery-003-02.webp",
+    "product/3/d/3d41bee919fe-diy-workshop-machinery-003-03.webp",
+    "product/f/e/fed767b022b5-diy-workshop-machinery-003-04.webp"
+   ],
+   "position": 3,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Multi-material",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WM-004",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-004",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Brackwater Bench Drill and Shaping Machine Extra Large 838 W",
+   "brand": "Brackwater",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Extra Large.",
+   "price": 973.02,
+   "qty": 64,
+   "images": [
+    "product/1/c/1c5b9f0cfe3b-diy-workshop-machinery-004-01.webp",
+    "product/7/3/73afd521d5b9-diy-workshop-machinery-004-02.webp",
+    "product/b/f/bf116fe0922a-diy-workshop-machinery-004-03.webp",
+    "product/c/d/cdc28c551e75-diy-workshop-machinery-004-04.webp"
+   ],
+   "position": 4,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Metal",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WM-005",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-005",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Stonerow Bench Drill and Shaping Machine Large 285 W",
+   "brand": "Stonerow",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Large.",
+   "price": 127.7,
+   "qty": 15,
+   "images": [
+    "product/d/e/defa4e1dd77c-diy-workshop-machinery-005-01.webp",
+    "product/c/4/c446c28b9c5d-diy-workshop-machinery-005-02.webp",
+    "product/a/e/aee06f7d3dd4-diy-workshop-machinery-005-03.webp",
+    "product/0/8/089425715cc1-diy-workshop-machinery-005-04.webp"
+   ],
+   "position": 5,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Wood",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WM-006",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-006",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Brandt Bench Drill and Shaping Machine Compact 120 W",
+   "brand": "Brandt",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Compact.",
+   "price": 436.26,
+   "qty": 29,
+   "images": [
+    "product/4/e/4efd6fd45bfa-diy-workshop-machinery-006-01.webp",
+    "product/3/6/361ec2a6499c-diy-workshop-machinery-006-02.webp",
+    "product/d/3/d312cfdc40b0-diy-workshop-machinery-006-03.webp",
+    "product/b/4/b4c634af4e89-diy-workshop-machinery-006-04.webp"
+   ],
+   "position": 6,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Multi-material",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WM-007",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-007",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Yardline Bench Drill and Shaping Machine Standard 1333 W",
+   "brand": "Yardline",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Standard.",
+   "price": 587.32,
+   "qty": 22,
+   "images": [
+    "product/b/d/bd2af8acce98-diy-workshop-machinery-007-01.webp",
+    "product/5/7/57f7adf451b1-diy-workshop-machinery-007-02.webp",
+    "product/5/f/5f53fffe6364-diy-workshop-machinery-007-03.webp",
+    "product/b/3/b3a001730866-diy-workshop-machinery-007-04.webp"
+   ],
+   "position": 7,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Metal",
+    "pack_weight": "Over 25 kg",
+    "warranty": "2 Years"
+   }
+  },
+  {
+   "sku": "HY-WM-008",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-008",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Fellcraft Bench Drill and Shaping Machine Compact 1771 W",
+   "brand": "Fellcraft",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Compact.",
+   "price": 949.92,
+   "qty": 78,
+   "images": [
+    "product/a/9/a9ffa7c78907-diy-workshop-machinery-008-01.webp",
+    "product/4/a/4a6153c665a8-diy-workshop-machinery-008-02.webp",
+    "product/d/e/defa26416313-diy-workshop-machinery-008-03.webp",
+    "product/c/c/ccf34f3afe5a-diy-workshop-machinery-008-04.webp"
+   ],
+   "position": 8,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Wood",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WM-009",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-009",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Brackwater Bench Drill and Shaping Machine Standard 1671 W",
+   "brand": "Brackwater",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Standard.",
+   "price": 286.6,
+   "qty": 84,
+   "images": [
+    "product/c/8/c8544e1bef82-diy-workshop-machinery-009-01.webp",
+    "product/6/3/6329dfe3af0e-diy-workshop-machinery-009-02.webp",
+    "product/e/f/ef0ef00df8f8-diy-workshop-machinery-009-03.webp",
+    "product/1/d/1d9908841740-diy-workshop-machinery-009-04.webp"
+   ],
+   "position": 9,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Multi-material",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WM-010",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-010",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Stonerow Bench Drill and Shaping Machine Extra Large 1140 W",
+   "brand": "Stonerow",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Extra Large.",
+   "price": 529.5,
+   "qty": 79,
+   "images": [
+    "product/e/d/ed754c75d393-diy-workshop-machinery-010-01.webp",
+    "product/e/c/ecf9f7b5567d-diy-workshop-machinery-010-02.webp",
+    "product/e/f/ef865503ef04-diy-workshop-machinery-010-03.webp",
+    "product/5/5/5591e4e3cf9a-diy-workshop-machinery-010-04.webp"
+   ],
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Metal",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WM-011",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-011",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Brandt Bench Drill and Shaping Machine Large 221 W",
+   "brand": "Brandt",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Large.",
+   "price": 397.62,
+   "qty": 23,
+   "images": [
+    "product/7/0/7032c5b8431c-diy-workshop-machinery-011-01.webp",
+    "product/8/c/8c5befe5cfea-diy-workshop-machinery-011-02.webp",
+    "product/3/e/3e5b1f14d08d-diy-workshop-machinery-011-03.webp",
+    "product/4/8/48cf7383fd86-diy-workshop-machinery-011-04.webp"
+   ],
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Wood",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WM-012",
+   "source_sku": "DIY-WORKSHOP-MACHINERY-012",
+   "type": "simple",
+   "category": "tools-workshop/workshop-machinery",
+   "name": "Yardline Bench Drill and Shaping Machine Compact 719 W",
+   "brand": "Yardline",
+   "short_description": "A bench machine for the workshop that takes a drill chuck, saw guide or sanding drum, built to stay put on the bench. Specification: Compact.",
+   "price": 198.12,
+   "qty": 47,
+   "images": [
+    "product/6/8/683f8d1a0892-diy-workshop-machinery-012-01.webp",
+    "product/b/a/bac9eb545bd6-diy-workshop-machinery-012-02.webp",
+    "product/e/c/ec180a785637-diy-workshop-machinery-012-03.webp",
+    "product/f/1/f1aad12296a3-diy-workshop-machinery-012-04.webp"
+   ],
+   "position": 12,
+   "details": {
+    "professional_grade": "Yes",
+    "power_source": "Corded",
+    "material": "Steel",
+    "suitable_for": "Multi-material",
+    "pack_weight": "Over 25 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-001",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-001",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Brandt Wall Plug and Anchor Pack of 25 917 kg",
+   "brand": "Brandt",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 25.",
+   "price": 20.46,
+   "qty": 13,
+   "images": [
+    "product/8/7/87f650d4b2fb-diy-wall-plugs-anchors-001-01.webp",
+    "product/8/f/8f58c74fc21f-diy-wall-plugs-anchors-001-02.webp",
+    "product/4/9/49d4eeeaf2f1-diy-wall-plugs-anchors-001-03.webp",
+    "product/0/1/015f5c50a56b-diy-wall-plugs-anchors-001-04.webp"
+   ],
+   "position": 1,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Steel",
+    "suitable_for": "Masonry",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-002",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-002",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Yardline Wall Plug and Anchor Pack of 4 241 kg",
+   "brand": "Yardline",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 4.",
+   "price": 46.74,
+   "qty": 72,
+   "images": [
+    "product/a/e/aec437c20723-diy-wall-plugs-anchors-002-01.webp",
+    "product/d/3/d39ae285ba12-diy-wall-plugs-anchors-002-02.webp",
+    "product/3/3/33fedf5d4eae-diy-wall-plugs-anchors-002-03.webp",
+    "product/e/f/ef3abc9afff1-diy-wall-plugs-anchors-002-04.webp"
+   ],
+   "position": 2,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Plastic",
+    "suitable_for": "Multi-material",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "Under 1 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-003",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-003",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Fellcraft Wall Plug and Anchor Pack of 10 390 kg",
+   "brand": "Fellcraft",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 10.",
+   "price": 41.35,
+   "qty": 13,
+   "images": [
+    "product/3/4/348d363e31ff-diy-wall-plugs-anchors-003-01.webp",
+    "product/b/3/b386e0587bf2-diy-wall-plugs-anchors-003-02.webp",
+    "product/5/a/5aecb0d782cf-diy-wall-plugs-anchors-003-03.webp",
+    "product/0/e/0e66d0e53061-diy-wall-plugs-anchors-003-04.webp"
+   ],
+   "position": 3,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Steel",
+    "suitable_for": "Plastic",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-004",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-004",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Brackwater Wall Plug and Anchor Pack of 10 392 kg",
+   "brand": "Brackwater",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 10.",
+   "price": 19.34,
+   "qty": 67,
+   "images": [
+    "product/c/e/cef64bce12b9-diy-wall-plugs-anchors-004-01.webp",
+    "product/f/0/f0a7d343eaf1-diy-wall-plugs-anchors-004-02.webp",
+    "product/d/0/d05a58679886-diy-wall-plugs-anchors-004-03.webp",
+    "product/6/8/6830e7ef6038-diy-wall-plugs-anchors-004-04.webp"
+   ],
+   "position": 4,
+   "details": {
+    "professional_grade": "No",
+    "material": "Plastic",
+    "suitable_for": "Masonry",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "3 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-005",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-005",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Stonerow Wall Plug and Anchor Pack of 4 974 kg",
+   "brand": "Stonerow",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 4.",
+   "price": 5.29,
+   "qty": 65,
+   "images": [
+    "product/7/7/771aeb8164ad-diy-wall-plugs-anchors-005-01.webp",
+    "product/9/6/9691e2ce7893-diy-wall-plugs-anchors-005-02.webp",
+    "product/3/1/31017d36bc93-diy-wall-plugs-anchors-005-03.webp",
+    "product/f/4/f4039988230f-diy-wall-plugs-anchors-005-04.webp"
+   ],
+   "position": 5,
+   "details": {
+    "professional_grade": "No",
+    "material": "Steel",
+    "suitable_for": "Multi-material",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "3 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-006",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-006",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Brandt Wall Plug and Anchor Pack of 25 15 kg",
+   "brand": "Brandt",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 25.",
+   "price": 26.96,
+   "qty": 67,
+   "images": [
+    "product/3/f/3fdc463f5dff-diy-wall-plugs-anchors-006-01.webp",
+    "product/a/d/ad8ac1b3b222-diy-wall-plugs-anchors-006-02.webp",
+    "product/6/d/6de9a731fe7c-diy-wall-plugs-anchors-006-03.webp",
+    "product/e/4/e4c9b1152dd1-diy-wall-plugs-anchors-006-04.webp"
+   ],
+   "position": 6,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Plastic",
+    "suitable_for": "Plastic",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "3 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-007",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-007",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Yardline Wall Plug and Anchor Pack of 50 939 kg",
+   "brand": "Yardline",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 50.",
+   "price": 11.45,
+   "qty": 73,
+   "images": [
+    "product/d/3/d3ad372fffc3-diy-wall-plugs-anchors-007-01.webp",
+    "product/f/1/f1b6509b400a-diy-wall-plugs-anchors-007-02.webp",
+    "product/0/a/0ae083107335-diy-wall-plugs-anchors-007-03.webp",
+    "product/6/0/60f33e89a6cb-diy-wall-plugs-anchors-007-04.webp"
+   ],
+   "position": 7,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Steel",
+    "suitable_for": "Masonry",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-008",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-008",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Fellcraft Wall Plug and Anchor Pack of 25 1127 kg",
+   "brand": "Fellcraft",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 25.",
+   "price": 18.89,
+   "qty": 35,
+   "images": [
+    "product/4/1/41036456d11c-diy-wall-plugs-anchors-008-01.webp",
+    "product/a/9/a9d2ef6e6355-diy-wall-plugs-anchors-008-02.webp",
+    "product/c/2/c2980d1414c6-diy-wall-plugs-anchors-008-03.webp",
+    "product/2/a/2a0940710248-diy-wall-plugs-anchors-008-04.webp"
+   ],
+   "position": 8,
+   "details": {
+    "professional_grade": "No",
+    "material": "Plastic",
+    "suitable_for": "Multi-material",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "Under 1 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-009",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-009",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Brackwater Wall Plug and Anchor Pack of 50 198 kg",
+   "brand": "Brackwater",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 50.",
+   "price": 18.66,
+   "qty": 55,
+   "images": [
+    "product/1/7/178a604a33d8-diy-wall-plugs-anchors-009-01.webp",
+    "product/b/5/b54f09d89282-diy-wall-plugs-anchors-009-02.webp",
+    "product/6/e/6eb8164da604-diy-wall-plugs-anchors-009-03.webp",
+    "product/9/0/90de612f74b2-diy-wall-plugs-anchors-009-04.webp"
+   ],
+   "position": 9,
+   "details": {
+    "professional_grade": "No",
+    "material": "Steel",
+    "suitable_for": "Plastic",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-010",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-010",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Stonerow Wall Plug and Anchor Pack of 10 307 kg",
+   "brand": "Stonerow",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 10.",
+   "price": 27.86,
+   "qty": 77,
+   "images": [
+    "product/8/0/80ac83e62e72-diy-wall-plugs-anchors-010-01.webp",
+    "product/3/1/31c2848ce667-diy-wall-plugs-anchors-010-02.webp",
+    "product/4/0/40e20954af59-diy-wall-plugs-anchors-010-03.webp",
+    "product/9/d/9d7254d39780-diy-wall-plugs-anchors-010-04.webp"
+   ],
+   "position": 10,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Plastic",
+    "suitable_for": "Masonry",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "3 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-011",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-011",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Brandt Wall Plug and Anchor Pack of 4 1026 kg",
+   "brand": "Brandt",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 4.",
+   "price": 36.17,
+   "qty": 43,
+   "images": [
+    "product/b/b/bb2eb5fec0f5-diy-wall-plugs-anchors-011-01.webp",
+    "product/7/9/7972ad3cebd7-diy-wall-plugs-anchors-011-02.webp",
+    "product/e/b/eb80da4cf23a-diy-wall-plugs-anchors-011-03.webp",
+    "product/6/0/60970a610ab7-diy-wall-plugs-anchors-011-04.webp"
+   ],
+   "position": 11,
+   "details": {
+    "professional_grade": "Yes",
+    "material": "Steel",
+    "suitable_for": "Multi-material",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 5",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "3 Years"
+   }
+  },
+  {
+   "sku": "HY-WPA-012",
+   "source_sku": "DIY-WALL-PLUGS-ANCHORS-012",
+   "type": "simple",
+   "category": "tools-workshop/wall-plugs-anchors",
+   "name": "Yardline Wall Plug and Anchor Pack of 25 855 kg",
+   "brand": "Yardline",
+   "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 25.",
+   "price": 6.63,
+   "qty": 100,
+   "images": [
+    "product/b/a/ba1c152c0527-diy-wall-plugs-anchors-012-01.webp",
+    "product/8/c/8cea683323ce-diy-wall-plugs-anchors-012-02.webp",
+    "product/c/9/c95134393de4-diy-wall-plugs-anchors-012-03.webp",
+    "product/d/8/d8824fe6969e-diy-wall-plugs-anchors-012-04.webp"
+   ],
+   "position": 12,
+   "details": {
+    "professional_grade": "No",
+    "material": "Plastic",
+    "suitable_for": "Plastic",
+    "water_resistant": "No",
+    "unit_of_sale": "Pack of 10",
+    "pack_weight": "1 to 5 kg",
+    "warranty": "5 Years"
+   }
+  },
+  {
    "sku": "HY-IWP-007",
    "source_sku": "DIY-INTERIOR-WALL-PAINT-005",
    "type": "simple",

@@ -62,6 +62,18 @@
      "name": "Measuring & Layout",
      "source_url_key": "measuring-layout",
      "image": "catalog/category/build-department-20.webp"
+    },
+    {
+     "url_key": "workshop-machinery",
+     "name": "Workshop Machinery",
+     "source_url_key": "workshop-machinery",
+     "image": "catalog/category/build-department-25.webp"
+    },
+    {
+     "url_key": "wall-plugs-anchors",
+     "name": "Wall Plugs & Anchors",
+     "source_url_key": "wall-plugs-anchors",
+     "image": "catalog/category/build-department-63.webp"
     }
    ]
   },
