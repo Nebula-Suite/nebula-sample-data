@@ -89,6 +89,12 @@
       "title": "Product page: delivery, returns and help",
       "is_active": true,
       "content_file": "blocks/pdp-trust.html"
+    },
+    {
+      "identifier": "sample-pdp-notebook",
+      "title": "Product page: project notebook and next on your list",
+      "is_active": true,
+      "content_file": "blocks/pdp-notebook.html"
     }
   ]
 }
