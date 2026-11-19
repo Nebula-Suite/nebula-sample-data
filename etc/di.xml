@@ -24,6 +24,9 @@
         <plugin name="nebula_sample_data_labels" type="Nebula\SampleData\Plugin\SeedLabels"/>
         <plugin name="nebula_sample_data_url_rewrites" type="Nebula\SampleData\Plugin\SeedUrlRewrites"/>
     </type>
+    <type name="Siteation\Seed\Model\Generator\MarketingGenerator">
+        <plugin name="nebula_sample_data_scope_catalog_rules" type="Nebula\SampleData\Plugin\ScopeCatalogRules"/>
+    </type>
     <type name="Siteation\Seed\Model\Generator\EmailTemplateGenerator">
         <plugin name="nebula_sample_data_email_bodies" type="Nebula\SampleData\Plugin\ApplyEmailBodies"/>
     </type>

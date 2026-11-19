@@ -17,7 +17,9 @@
         "nebula_nft/catalog/bottom_block": "sample-category-bottom",
         "nebula_nft/catalog/in_stock_text": "Available to order",
         "nebula_nft/catalog/brand_line_attribute": "brand",
-        "nebula_nft/catalog/expand_first_filter": "1"
+        "nebula_nft/catalog/expand_first_filter": "1",
+        "nebula_nft/catalog/review_form_disclosure": "1",
+        "nebula_nft/catalog/review_form_disclosure_label": "Share your experience"
     },
     "currency": {
         "base": "EUR",

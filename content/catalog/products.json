@@ -1,5 +1,5 @@
 {
- "note": "Engine neutral product list. images are the source products.csv image paths (Magento import paths inside the Construction media archive), first one is the base image. Names and copy are original; source_sku traces the structure and specs. No images, only slot names. variants are configurable children, components are bundle or grouped members (not visible individually). position is the order inside the category.",
+ "note": "Engine neutral product list. images are the source products.csv image paths (Magento import paths inside the Construction media archive), first one is the base image. Names and copy are original; source_sku traces the structure and specs. No images, only slot names. variants are configurable children, components are bundle or grouped members (not visible individually). position is the order inside the category. facts are the key fact attributes (unit_of_sale, pack_quantity, length_mm, finish) copied from the source product.",
  "products": [
   {
    "sku": "HY-CM-001",
@@ -8,6 +8,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Brandt Trade Cement And Mortar Mix 15.2 L",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "279",
+    "finish": "Textured"
+   },
    "short_description": "Built for bricklaying, rendering and small concrete repairs, this cement and mortar mix is easy to handle and simple to store. Specification: 15.2 L.",
    "price": 12.15,
    "qty": 66,
@@ -25,7 +31,6 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "Yes",
-    "unit_of_sale": "Bag",
     "pack_weight": "Over 25 kg"
    }
   },
@@ -36,6 +41,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Yardline Trade Cement And Mortar Mix 12.9 L",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "142",
+    "finish": "Smooth"
+   },
    "short_description": "A cement and mortar mix for bricklaying, rendering and small concrete repairs, easy to handle and simple to store. Specification: 12.9 L.",
    "price": 19.66,
    "qty": 74,
@@ -52,7 +63,6 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "No",
-    "unit_of_sale": "Pallet",
     "pack_weight": "5 to 10 kg"
    }
   },
@@ -63,6 +73,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Fellcraft Trade Cement And Mortar Mix 1.5 L",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "689",
+    "finish": "Smooth"
+   },
    "short_description": "Our Fellcraft cement and mortar mix handles bricklaying, rendering and small concrete repairs and is easy to handle and simple to store. Specification: 1.5 L.",
    "price": 40.9,
    "qty": 65,
@@ -79,7 +95,6 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "No",
-    "unit_of_sale": "Pallet",
     "pack_weight": "Over 25 kg"
    }
   },
@@ -90,6 +105,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Brackwater Trade Cement And Mortar Mix 19.8 L",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "586",
+    "finish": "Sawn"
+   },
    "short_description": "For bricklaying, rendering and small concrete repairs: a cement and mortar mix that is easy to handle and simple to store. Specification: 19.8 L.",
    "price": 29.96,
    "qty": 66,
@@ -106,7 +127,6 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "No",
-    "unit_of_sale": "Pallet",
     "pack_weight": "Over 25 kg"
    }
   },
@@ -117,6 +137,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Stonerow Trade Cement And Mortar Mix 9.7 L",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "164",
+    "finish": "Sawn"
+   },
    "short_description": "Built for bricklaying, rendering and small concrete repairs, this cement and mortar mix is made to last through daily site use. Specification: 9.7 L.",
    "price": 29.65,
    "qty": null,
@@ -175,7 +201,6 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "Yes",
-    "unit_of_sale": "Bag",
     "pack_weight": "Over 25 kg"
    }
   },
@@ -186,6 +211,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Brandt Site Cement And Mortar Mix 10.4 L",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "2",
+    "length_mm": "550",
+    "finish": "Natural"
+   },
    "short_description": "A cement and mortar mix for bricklaying, rendering and small concrete repairs, made to last through daily site use. Specification: 10.4 L.",
    "price": 29.9,
    "qty": null,
@@ -222,7 +253,6 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "No",
-    "unit_of_sale": "Bag",
     "pack_weight": "5 to 10 kg"
    }
   },
@@ -233,6 +263,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Yardline Site Timber Or Sheet Panel Extra Large",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "145",
+    "finish": "Textured"
+   },
    "short_description": "Our Yardline timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: Extra Large.",
    "price": 80.47,
    "qty": 12,
@@ -249,8 +285,7 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Hardwood",
     "water_resistant": "Yes",
-    "fire_rating": "B",
-    "unit_of_sale": "Pack of 5"
+    "fire_rating": "B"
    }
   },
   {
@@ -260,6 +295,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Fellcraft Site Timber Or Sheet Panel Standard",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "320",
+    "finish": "Mineral Matt"
+   },
    "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: Standard.",
    "price": 21.06,
    "qty": 89,
@@ -276,8 +317,7 @@
     "indoor_outdoor": "Indoor",
     "material": "Hardwood",
     "water_resistant": "Yes",
-    "fire_rating": "E",
-    "unit_of_sale": "Pack of 10"
+    "fire_rating": "E"
    }
   },
   {
@@ -287,6 +327,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Brackwater Site Timber Or Sheet Panel Compact",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "479",
+    "finish": "Sawn"
+   },
    "short_description": "Built for framing, sheathing and joinery work, this timber or sheet panel is a dependable choice for trade and serious DIY. Specification: Compact.",
    "price": 132.64,
    "qty": 38,
@@ -303,8 +349,7 @@
     "indoor_outdoor": "Indoor",
     "material": "Hardwood",
     "water_resistant": "No",
-    "fire_rating": "E",
-    "unit_of_sale": "Single"
+    "fire_rating": "E"
    }
   },
   {
@@ -314,6 +359,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Stonerow Site Timber Or Sheet Panel Compact",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "508",
+    "finish": "Natural"
+   },
    "short_description": "A timber or sheet panel for framing, sheathing and joinery work, a dependable choice for trade and serious DIY. Specification: Compact.",
    "price": 138.35,
    "qty": 86,
@@ -330,8 +381,7 @@
     "indoor_outdoor": "Indoor",
     "material": "Softwood",
     "water_resistant": "No",
-    "fire_rating": "C",
-    "unit_of_sale": "Pack of 5"
+    "fire_rating": "C"
    }
   },
   {
@@ -341,6 +391,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Brandt Compact Timber Or Sheet Panel 205 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "205",
+    "finish": "Mineral Matt"
+   },
    "short_description": "Our Brandt timber or sheet panel handles framing, sheathing and joinery work and is a dependable choice for trade and serious DIY. Specification: 205 mm.",
    "price": 43.39,
    "qty": null,
@@ -399,8 +455,7 @@
     "indoor_outdoor": "Indoor",
     "material": "Hardwood",
     "water_resistant": "No",
-    "fire_rating": "B",
-    "unit_of_sale": "Pack of 5"
+    "fire_rating": "B"
    }
   },
   {
@@ -410,6 +465,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Yardline Compact Timber Or Sheet Panel Compact",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "2",
+    "length_mm": "715",
+    "finish": "Textured"
+   },
    "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is a dependable choice for trade and serious DIY. Specification: Compact.",
    "price": 95.44,
    "qty": null,
@@ -446,8 +507,7 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Hardwood",
     "water_resistant": "No",
-    "fire_rating": "B",
-    "unit_of_sale": "Single"
+    "fire_rating": "B"
    }
   },
   {
@@ -457,6 +517,12 @@
    "category": "building-materials/insulation",
    "name": "Fellcraft Compact Insulation Batt Or Board Compact",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "10",
+    "length_mm": "379",
+    "finish": "Smooth"
+   },
    "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: Compact.",
    "price": 31.05,
    "qty": 0,
@@ -472,7 +538,6 @@
     "project_area": "Walls",
     "water_resistant": "No",
     "fire_rating": "A1",
-    "unit_of_sale": "Single",
     "pack_weight": "1 to 5 kg"
    }
   },
@@ -483,6 +548,12 @@
    "category": "building-materials/insulation",
    "name": "Brackwater Compact Insulation Batt Or Board Large",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "50",
+    "length_mm": "330",
+    "finish": "Sawn"
+   },
    "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: Large.",
    "price": 85.26,
    "qty": 84,
@@ -498,7 +569,6 @@
     "project_area": "Floors",
     "water_resistant": "Yes",
     "fire_rating": "A1",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg"
    }
   },
@@ -509,6 +579,12 @@
    "category": "building-materials/insulation",
    "name": "Stonerow Compact Insulation Batt Or Board Extra Large",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "25",
+    "length_mm": "120",
+    "finish": "Textured"
+   },
    "short_description": "Our Stonerow insulation batt or board handles lofts, cavity walls and floors and is priced for crews that buy in quantity. Specification: Extra Large.",
    "price": 26.09,
    "qty": 98,
@@ -524,7 +600,6 @@
     "project_area": "Walls",
     "water_resistant": "No",
     "fire_rating": "E",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "5 to 10 kg"
    }
   },
@@ -535,6 +610,12 @@
    "category": "building-materials/insulation",
    "name": "Brandt Plus Insulation Batt Or Board Extra Large",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "25",
+    "length_mm": "97",
+    "finish": "Natural"
+   },
    "short_description": "For lofts, cavity walls and floors: a insulation batt or board that is priced for crews that buy in quantity. Specification: Extra Large.",
    "price": 89.19,
    "qty": 16,
@@ -550,7 +631,6 @@
     "project_area": "Floors",
     "water_resistant": "No",
     "fire_rating": "A1",
-    "unit_of_sale": "Single",
     "pack_weight": "10 to 25 kg"
    }
   },
@@ -561,6 +641,12 @@
    "category": "building-materials/insulation",
    "name": "Yardline Plus Insulation Batt Or Board Compact",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "3",
+    "length_mm": "472",
+    "finish": "Natural"
+   },
    "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is easy to handle and simple to store. Specification: Compact.",
    "price": null,
    "qty": null,
@@ -605,7 +691,6 @@
     "project_area": "Floors",
     "water_resistant": "Yes",
     "fire_rating": "A1",
-    "unit_of_sale": "Single",
     "pack_weight": "10 to 25 kg"
    }
   },
@@ -616,6 +701,12 @@
    "category": "building-materials/insulation",
    "name": "Fellcraft Plus Insulation Batt Or Board 376 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "4",
+    "length_mm": "376",
+    "finish": "Mineral Matt"
+   },
    "short_description": "A insulation batt or board for lofts, cavity walls and floors, easy to handle and simple to store. Specification: 376 mm.",
    "price": 31.49,
    "qty": null,
@@ -673,7 +764,6 @@
     "project_area": "Walls",
     "water_resistant": "No",
     "fire_rating": "A1",
-    "unit_of_sale": "Single",
     "pack_weight": "10 to 25 kg"
    }
   },
@@ -684,6 +774,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Brackwater Plus Drill Driver 40 V Cordless",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "631",
+    "finish": "Polished"
+   },
    "short_description": "Our Brackwater drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 40 V Cordless.",
    "price": 422.35,
    "qty": 42,
@@ -711,6 +807,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Stonerow Plus Drill Driver 12 V Cordless",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "149",
+    "finish": "Rubber Overmould"
+   },
    "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 12 V Cordless.",
    "price": 60.89,
    "qty": 30,
@@ -738,6 +840,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Brandt Pro Drill Driver 18 V Cordless",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "180",
+    "finish": "Brushed"
+   },
    "short_description": "Built for drilling and driving in timber, masonry and steel, this drill driver is made to last through daily site use. Specification: 18 V Cordless.",
    "price": 218.56,
    "qty": 65,
@@ -765,6 +873,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Yardline Pro Drill Driver 18 V Cordless",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "173",
+    "finish": "Rubber Overmould"
+   },
    "short_description": "A drill driver for drilling and driving in timber, masonry and steel, made to last through daily site use. Specification: 18 V Cordless.",
    "price": 196.36,
    "qty": 60,
@@ -792,6 +906,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Fellcraft Pro Drill Driver 462 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "462",
+    "finish": "Polished"
+   },
    "short_description": "Our Fellcraft drill driver handles drilling and driving in timber, masonry and steel and is made to last through daily site use. Specification: 462 mm.",
    "price": 309.57,
    "qty": null,
@@ -861,6 +981,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Brackwater Pro Drill Driver 40 V Cordless",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "3",
+    "length_mm": "656",
+    "finish": "Brushed"
+   },
    "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is made to last through daily site use. Specification: 40 V Cordless.",
    "price": null,
    "qty": null,
@@ -917,6 +1043,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Stonerow Pro Powered Saw 18 V Cordless",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "496",
+    "finish": "Brushed"
+   },
    "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 18 V Cordless.",
    "price": 632.41,
    "qty": 27,
@@ -944,6 +1076,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Brandt Trade Powered Saw 230 V Corded",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "197",
+    "finish": "Brushed"
+   },
    "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 230 V Corded.",
    "price": 513.67,
    "qty": 65,
@@ -971,6 +1109,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Yardline Trade Powered Saw 40 V Cordless",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "355",
+    "finish": "Matte"
+   },
    "short_description": "Our Yardline powered saw handles straight, mitre and curved cuts and is a dependable choice for trade and serious DIY. Specification: 40 V Cordless.",
    "price": 59.92,
    "qty": 55,
@@ -998,6 +1142,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Fellcraft Trade Powered Saw 40 V Cordless",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "208",
+    "finish": "Matte"
+   },
    "short_description": "For straight, mitre and curved cuts: a powered saw that is a dependable choice for trade and serious DIY. Specification: 40 V Cordless.",
    "price": 628.31,
    "qty": 37,
@@ -1025,6 +1175,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Brackwater Trade Powered Saw 527 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "527",
+    "finish": "Brushed"
+   },
    "short_description": "Built for straight, mitre and curved cuts, this powered saw is priced for crews that buy in quantity. Specification: 527 mm.",
    "price": 358.18,
    "qty": null,
@@ -1094,6 +1250,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Stonerow Trade Powered Saw 40 V Cordless",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "2",
+    "length_mm": "402",
+    "finish": "Brushed"
+   },
    "short_description": "A powered saw for straight, mitre and curved cuts, priced for crews that buy in quantity. Specification: 40 V Cordless.",
    "price": 1077.32,
    "qty": null,
@@ -1141,6 +1303,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Brandt Site Hand Tool Standard",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "379",
+    "finish": "Matte"
+   },
    "short_description": "Our Brandt hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: Standard.",
    "price": 138.3,
    "qty": 27,
@@ -1167,6 +1335,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Yardline Site Hand Tool Extra Large",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "681",
+    "finish": "Matte"
+   },
    "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: Extra Large.",
    "price": 57.52,
    "qty": 77,
@@ -1193,6 +1367,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Fellcraft Site Hand Tool Large",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "88",
+    "finish": "Matte"
+   },
    "short_description": "Built for the everyday kit in the van, this hand tool is easy to handle and simple to store. Specification: Large.",
    "price": 52.76,
    "qty": 67,
@@ -1219,6 +1399,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Brackwater Site Hand Tool Large",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "571",
+    "finish": "Powder Coated"
+   },
    "short_description": "A hand tool for the everyday kit in the van, easy to handle and simple to store. Specification: Large.",
    "price": 106.09,
    "qty": 53,
@@ -1245,6 +1431,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Stonerow Site Hand Tool Large",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "3",
+    "length_mm": "120",
+    "finish": "Matte"
+   },
    "short_description": "Our Stonerow hand tool handles the everyday kit in the van and is easy to handle and simple to store. Specification: Large.",
    "price": null,
    "qty": null,
@@ -1300,6 +1492,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Brandt Compact Hand Tool 418 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "418",
+    "finish": "Polished"
+   },
    "short_description": "For the everyday kit in the van: a hand tool that is easy to handle and simple to store. Specification: 418 mm.",
    "price": 15.37,
    "qty": null,
@@ -1368,6 +1566,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Yardline Compact Measuring Tool Standard",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "574",
+    "finish": "Matte"
+   },
    "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: Standard.",
    "price": 198.22,
    "qty": 53,
@@ -1395,6 +1599,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Fellcraft Compact Measuring Tool Extra Large",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "84",
+    "finish": "Powder Coated"
+   },
    "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: Extra Large.",
    "price": 208.07,
    "qty": 99,
@@ -1421,6 +1631,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Brackwater Compact Measuring Tool Large",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "469",
+    "finish": "Polished"
+   },
    "short_description": "Our Brackwater measuring tool handles setting out, levelling and marking and is made to last through daily site use. Specification: Large.",
    "price": 48.16,
    "qty": 26,
@@ -1447,6 +1663,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Stonerow Compact Measuring Tool Large",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "316",
+    "finish": "Brushed"
+   },
    "short_description": "For setting out, levelling and marking: a measuring tool that is made to last through daily site use. Specification: Large.",
    "price": 366.94,
    "qty": 48,
@@ -1473,6 +1695,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Brandt Plus Measuring Tool 289 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "289",
+    "finish": "Matte"
+   },
    "short_description": "Built for setting out, levelling and marking, this measuring tool is a dependable choice for trade and serious DIY. Specification: 289 mm.",
    "price": 331.63,
    "qty": null,
@@ -1541,6 +1769,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Yardline Plus Measuring Tool Large",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "2",
+    "length_mm": "535",
+    "finish": "Matte"
+   },
    "short_description": "A measuring tool for setting out, levelling and marking, a dependable choice for trade and serious DIY. Specification: Large.",
    "price": 381.91,
    "qty": null,
@@ -1587,6 +1821,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Fellcraft Plus Interior Emulsion Paint 5.9 L",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "1",
+    "length_mm": "663",
+    "finish": "Eggshell"
+   },
    "short_description": "Our Fellcraft interior emulsion paint handles walls and ceilings indoors and is a dependable choice for trade and serious DIY. Specification: 5.9 L.",
    "price": 35.82,
    "qty": 73,
@@ -1615,6 +1855,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Brackwater Plus Interior Emulsion Paint 19.5 L",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "1",
+    "length_mm": "380",
+    "finish": "Matt"
+   },
    "short_description": "For walls and ceilings indoors: a interior emulsion paint that is a dependable choice for trade and serious DIY. Specification: 19.5 L.",
    "price": 71.43,
    "qty": 31,
@@ -1642,6 +1888,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Stonerow Plus Interior Emulsion Paint 5.6 L",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "1",
+    "length_mm": "341",
+    "finish": "Eggshell"
+   },
    "short_description": "Built for walls and ceilings indoors, this interior emulsion paint is priced for crews that buy in quantity. Specification: 5.6 L.",
    "price": 40.02,
    "qty": 60,
@@ -1669,6 +1921,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Brandt Pro Interior Emulsion Paint 10.9 L",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "1",
+    "length_mm": "370",
+    "finish": "Satin"
+   },
    "short_description": "A interior emulsion paint for walls and ceilings indoors, priced for crews that buy in quantity. Specification: 10.9 L.",
    "price": 75.91,
    "qty": 87,
@@ -1696,6 +1954,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Yardline Pro Interior Emulsion Paint 1.3 L",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "3",
+    "length_mm": "618",
+    "finish": "Matt"
+   },
    "short_description": "Our Yardline interior emulsion paint handles walls and ceilings indoors and is priced for crews that buy in quantity. Specification: 1.3 L.",
    "price": null,
    "qty": null,
@@ -1752,6 +2016,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Fellcraft Pro Interior Emulsion Paint 12.9 L",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "2",
+    "length_mm": "528",
+    "finish": "Gloss"
+   },
    "short_description": "For walls and ceilings indoors: a interior emulsion paint that is priced for crews that buy in quantity. Specification: 12.9 L.",
    "price": 100.82,
    "qty": null,
@@ -1799,6 +2069,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Brackwater Pro Sealant Or Adhesive 0.4 L",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "165",
+    "finish": "Satin"
+   },
    "short_description": "Built for joints, gaps and bonding, this sealant or adhesive is easy to handle and simple to store. Specification: 0.4 L.",
    "price": 8.37,
    "qty": 38,
@@ -1825,6 +2101,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Stonerow Pro Sealant Or Adhesive 11.2 L",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "676",
+    "finish": "Eggshell"
+   },
    "short_description": "A sealant or adhesive for joints, gaps and bonding, easy to handle and simple to store. Specification: 11.2 L.",
    "price": 20.5,
    "qty": 77,
@@ -1851,6 +2133,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Brandt Trade Sealant Or Adhesive 9.8 L",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "713",
+    "finish": "Ultra Matt"
+   },
    "short_description": "Our Brandt sealant or adhesive handles joints, gaps and bonding and is easy to handle and simple to store. Specification: 9.8 L.",
    "price": 25.02,
    "qty": 57,
@@ -1877,6 +2165,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Yardline Trade Sealant Or Adhesive 16.3 L",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "508",
+    "finish": "Gloss"
+   },
    "short_description": "For joints, gaps and bonding: a sealant or adhesive that is easy to handle and simple to store. Specification: 16.3 L.",
    "price": 18.35,
    "qty": 92,
@@ -1903,6 +2197,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Fellcraft Trade Sealant Or Adhesive 8.9 L",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "3",
+    "length_mm": "90",
+    "finish": "Eggshell"
+   },
    "short_description": "Built for joints, gaps and bonding, this sealant or adhesive is made to last through daily site use. Specification: 8.9 L.",
    "price": null,
    "qty": null,
@@ -1958,6 +2258,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Brackwater Trade Sealant Or Adhesive 19.6 L",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "347",
+    "finish": "Satin"
+   },
    "short_description": "A sealant or adhesive for joints, gaps and bonding, made to last through daily site use. Specification: 19.6 L.",
    "price": 30.31,
    "qty": null,
@@ -2026,6 +2332,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Stonerow Trade Decorating Tool Standard",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "105",
+    "finish": "Eggshell"
+   },
    "short_description": "Our Stonerow decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: Standard.",
    "price": 71.81,
    "qty": 41,
@@ -2041,7 +2353,6 @@
     "project_area": "Ceilings",
     "material": "Plastic",
     "finish": "Matt",
-    "unit_of_sale": "Single",
     "warranty": "1 Year"
    }
   },
@@ -2052,6 +2363,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Brandt Site Decorating Tool Extra Large",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "495",
+    "finish": "Satin"
+   },
    "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: Extra Large.",
    "price": 32.02,
    "qty": 57,
@@ -2067,7 +2384,6 @@
     "project_area": "Woodwork",
     "material": "Synthetic Bristle",
     "finish": "Matt",
-    "unit_of_sale": "Single",
     "warranty": "1 Year"
    }
   },
@@ -2078,6 +2394,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Yardline Site Decorating Tool Large",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "383",
+    "finish": "Eggshell"
+   },
    "short_description": "Built for cutting in, rolling and clean up, this decorating tool is a dependable choice for trade and serious DIY. Specification: Large.",
    "price": 19.09,
    "qty": 33,
@@ -2093,7 +2415,6 @@
     "project_area": "Ceilings",
     "material": "Plastic",
     "finish": "Satin",
-    "unit_of_sale": "Single",
     "warranty": "2 Years"
    }
   },
@@ -2104,6 +2425,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Fellcraft Site Decorating Tool Large",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "174",
+    "finish": "Ultra Matt"
+   },
    "short_description": "A decorating tool for cutting in, rolling and clean up, a dependable choice for trade and serious DIY. Specification: Large.",
    "price": 50.94,
    "qty": 77,
@@ -2119,7 +2446,6 @@
     "project_area": "Walls",
     "material": "Synthetic Bristle",
     "finish": "Satin",
-    "unit_of_sale": "Pack of 5",
     "warranty": "2 Years"
    }
   },
@@ -2130,6 +2456,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Brackwater Site Decorating Tool 610 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "610",
+    "finish": "Ultra Matt"
+   },
    "short_description": "Our Brackwater decorating tool handles cutting in, rolling and clean up and is a dependable choice for trade and serious DIY. Specification: 610 mm.",
    "price": 58.26,
    "qty": null,
@@ -2187,7 +2519,6 @@
     "project_area": "Woodwork",
     "material": "Synthetic Bristle",
     "finish": "Gloss",
-    "unit_of_sale": "Pack of 5",
     "warranty": "2 Years"
    }
   },
@@ -2198,6 +2529,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Stonerow Site Decorating Tool Large",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "2",
+    "length_mm": "515",
+    "finish": "Ultra Matt"
+   },
    "short_description": "For cutting in, rolling and clean up: a decorating tool that is a dependable choice for trade and serious DIY. Specification: Large.",
    "price": 97.6,
    "qty": null,
@@ -2233,7 +2570,6 @@
     "project_area": "Woodwork",
     "material": "Plastic",
     "finish": "Satin",
-    "unit_of_sale": "Single",
     "warranty": "2 Years"
    }
   },
@@ -2244,6 +2580,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Brandt Compact Wiring Accessory 233 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "233",
+    "finish": "Powder Coated"
+   },
    "short_description": "Built for replacing and adding outlets, this wiring accessory is priced for crews that buy in quantity. Specification: 233 mm.",
    "price": 33.16,
    "qty": 88,
@@ -2259,7 +2601,6 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP20",
     "dimmable": "Yes",
-    "unit_of_sale": "Pack of 5",
     "warranty": "2 Years"
    }
   },
@@ -2270,6 +2611,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Yardline Compact Wiring Accessory 305 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "305",
+    "finish": "Matt"
+   },
    "short_description": "A wiring accessory for replacing and adding outlets, priced for crews that buy in quantity. Specification: 305 mm.",
    "price": 41.25,
    "qty": 67,
@@ -2285,7 +2632,6 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "Yes",
-    "unit_of_sale": "Pack of 10",
     "warranty": "2 Years"
    }
   },
@@ -2296,6 +2642,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Fellcraft Compact Wiring Accessory 296 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "296",
+    "finish": "Matt"
+   },
    "short_description": "Our Fellcraft wiring accessory handles replacing and adding outlets and is priced for crews that buy in quantity. Specification: 296 mm.",
    "price": 59.0,
    "qty": 32,
@@ -2311,7 +2663,6 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "Yes",
-    "unit_of_sale": "Pack of 5",
     "warranty": "5 Years"
    }
   },
@@ -2322,6 +2673,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Brackwater Compact Wiring Accessory 701 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "701",
+    "finish": "Brushed"
+   },
    "short_description": "For replacing and adding outlets: a wiring accessory that is priced for crews that buy in quantity. Specification: 701 mm.",
    "price": 83.07,
    "qty": 55,
@@ -2337,7 +2694,6 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP20",
     "dimmable": "Yes",
-    "unit_of_sale": "Pack of 5",
     "warranty": "5 Years"
    }
   },
@@ -2348,6 +2704,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Stonerow Compact Wiring Accessory 408 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "408",
+    "finish": "Powder Coated"
+   },
    "short_description": "Built for replacing and adding outlets, this wiring accessory is easy to handle and simple to store. Specification: 408 mm.",
    "price": 43.38,
    "qty": null,
@@ -2405,7 +2767,6 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP44",
     "dimmable": "Yes",
-    "unit_of_sale": "Pack of 5",
     "warranty": "5 Years"
    }
   },
@@ -2416,6 +2777,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Brandt Plus Wiring Accessory 455 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "2",
+    "length_mm": "455",
+    "finish": "Clear"
+   },
    "short_description": "A wiring accessory for replacing and adding outlets, easy to handle and simple to store. Specification: 455 mm.",
    "price": 69.95,
    "qty": null,
@@ -2451,7 +2818,6 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "Yes",
-    "unit_of_sale": "Pack of 5",
     "warranty": "2 Years"
    }
   },
@@ -2462,6 +2828,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Yardline Plus Indoor Light Fitting 2110 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2110",
+    "finish": "Satin"
+   },
    "short_description": "Our Yardline indoor light fitting handles kitchens, hallways and living rooms and is easy to handle and simple to store. Specification: 2110 mm.",
    "price": 303.94,
    "qty": 33,
@@ -2489,6 +2861,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Fellcraft Plus Indoor Light Fitting 2087 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2087",
+    "finish": "Matt"
+   },
    "short_description": "For kitchens, hallways and living rooms: a indoor light fitting that is easy to handle and simple to store. Specification: 2087 mm.",
    "price": 259.02,
    "qty": 28,
@@ -2515,6 +2893,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Brackwater Plus Indoor Light Fitting 2016 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2016",
+    "finish": "Powder Coated"
+   },
    "short_description": "Built for kitchens, hallways and living rooms, this indoor light fitting is made to last through daily site use. Specification: 2016 mm.",
    "price": 237.72,
    "qty": 78,
@@ -2541,6 +2925,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Stonerow Plus Indoor Light Fitting 1985 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1985",
+    "finish": "Powder Coated"
+   },
    "short_description": "A indoor light fitting for kitchens, hallways and living rooms, made to last through daily site use. Specification: 1985 mm.",
    "price": 155.35,
    "qty": 29,
@@ -2567,6 +2957,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Brandt Pro Indoor Light Fitting 2052 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2052",
+    "finish": "Clear"
+   },
    "short_description": "Our Brandt indoor light fitting handles kitchens, hallways and living rooms and is made to last through daily site use. Specification: 2052 mm.",
    "price": 47.68,
    "qty": null,
@@ -2635,6 +3031,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Yardline Pro Indoor Light Fitting 2075 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "2",
+    "length_mm": "2075",
+    "finish": "Matt"
+   },
    "short_description": "For kitchens, hallways and living rooms: a indoor light fitting that is made to last through daily site use. Specification: 2075 mm.",
    "price": 529.18,
    "qty": null,
@@ -2681,6 +3083,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Fellcraft Pro Work Light 230 V Corded",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "364",
+    "finish": "Brushed"
+   },
    "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 230 V Corded.",
    "price": 69.43,
    "qty": 15,
@@ -2709,6 +3117,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Brackwater Pro Work Light 18 V Cordless",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "402",
+    "finish": "Powder Coated"
+   },
    "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 18 V Cordless.",
    "price": 193.41,
    "qty": 62,
@@ -2736,6 +3150,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Stonerow Pro Work Light 12 V Cordless",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "351",
+    "finish": "Brushed"
+   },
    "short_description": "Our Stonerow work light handles lighting a site or workshop after dark and is a dependable choice for trade and serious DIY. Specification: 12 V Cordless.",
    "price": 96.59,
    "qty": 43,
@@ -2763,6 +3183,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Brandt Trade Work Light 12 V Cordless",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "183",
+    "finish": "Clear"
+   },
    "short_description": "For lighting a site or workshop after dark: a work light that is a dependable choice for trade and serious DIY. Specification: 12 V Cordless.",
    "price": 122.21,
    "qty": 23,
@@ -2790,6 +3216,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Yardline Trade Work Light 18 V Cordless",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "3",
+    "length_mm": "224",
+    "finish": "Satin"
+   },
    "short_description": "Built for lighting a site or workshop after dark, this work light is priced for crews that buy in quantity. Specification: 18 V Cordless.",
    "price": null,
    "qty": null,
@@ -2846,6 +3278,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Fellcraft Trade Work Light 447 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "447",
+    "finish": "Clear"
+   },
    "short_description": "A work light for lighting a site or workshop after dark, priced for crews that buy in quantity. Specification: 447 mm.",
    "price": 166.11,
    "qty": null,
@@ -2915,6 +3353,12 @@
    "category": "garden-site/decking",
    "name": "Brackwater Trade Decking Board Or Kit 2062 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2062",
+    "finish": "Galvanised"
+   },
    "short_description": "Our Brackwater decking board or kit handles patios, raised decks and garden paths and is priced for crews that buy in quantity. Specification: 2062 mm.",
    "price": 26.28,
    "qty": 62,
@@ -2930,7 +3374,6 @@
     "professional_grade": "No",
     "material": "Composite",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "Over 25 kg",
     "warranty": "5 Years"
    }
@@ -2942,6 +3385,12 @@
    "category": "garden-site/decking",
    "name": "Stonerow Trade Decking Board Or Kit 1065 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1065",
+    "finish": "Natural"
+   },
    "short_description": "For patios, raised decks and garden paths: a decking board or kit that is priced for crews that buy in quantity. Specification: 1065 mm.",
    "price": 171.92,
    "qty": 60,
@@ -2956,7 +3405,6 @@
     "professional_grade": "No",
     "material": "Hardwood",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "Over 25 kg",
     "warranty": "3 Years"
    }
@@ -2968,6 +3416,12 @@
    "category": "garden-site/decking",
    "name": "Brandt Site Decking Board Or Kit 1658 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1658",
+    "finish": "Natural"
+   },
    "short_description": "Built for patios, raised decks and garden paths, this decking board or kit is easy to handle and simple to store. Specification: 1658 mm.",
    "price": 73.57,
    "qty": 14,
@@ -2982,7 +3436,6 @@
     "professional_grade": "No",
     "material": "Hardwood",
     "water_resistant": "No",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "Over 25 kg",
     "warranty": "5 Years"
    }
@@ -2994,6 +3447,12 @@
    "category": "garden-site/decking",
    "name": "Yardline Site Decking Board Or Kit 2689 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2689",
+    "finish": "Textured"
+   },
    "short_description": "A decking board or kit for patios, raised decks and garden paths, easy to handle and simple to store. Specification: 2689 mm.",
    "price": 36.01,
    "qty": 85,
@@ -3008,7 +3467,6 @@
     "professional_grade": "Yes",
     "material": "Softwood",
     "water_resistant": "Yes",
-    "unit_of_sale": "Single",
     "pack_weight": "10 to 25 kg",
     "warranty": "2 Years"
    }
@@ -3020,6 +3478,12 @@
    "category": "garden-site/decking",
    "name": "Fellcraft Site Decking Board Or Kit 1288 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1288",
+    "finish": "Powder Coated"
+   },
    "short_description": "Our Fellcraft decking board or kit handles patios, raised decks and garden paths and is easy to handle and simple to store. Specification: 1288 mm.",
    "price": 76.04,
    "qty": null,
@@ -3076,7 +3540,6 @@
     "professional_grade": "No",
     "material": "Hardwood",
     "water_resistant": "No",
-    "unit_of_sale": "Pack of 10",
     "pack_weight": "5 to 10 kg",
     "warranty": "3 Years"
    }
@@ -3088,6 +3551,12 @@
    "category": "garden-site/decking",
    "name": "Brackwater Site Decking Board Or Kit 2542 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "2",
+    "length_mm": "2542",
+    "finish": "Galvanised"
+   },
    "short_description": "For patios, raised decks and garden paths: a decking board or kit that is easy to handle and simple to store. Specification: 2542 mm.",
    "price": 186.31,
    "qty": null,
@@ -3122,7 +3591,6 @@
     "professional_grade": "Yes",
     "material": "Composite",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "10 to 25 kg",
     "warranty": "5 Years"
    }
@@ -3134,6 +3602,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Stonerow Site Garden Hand Tool Compact",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "185",
+    "finish": "Powder Coated"
+   },
    "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: Compact.",
    "price": 79.16,
    "qty": 77,
@@ -3148,7 +3622,6 @@
     "professional_grade": "No",
     "material": "Fibreglass",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "Under 1 kg",
     "warranty": "2 Years"
    }
@@ -3160,6 +3633,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Brandt Compact Garden Hand Tool Large",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "354",
+    "finish": "Oiled"
+   },
    "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: Large.",
    "price": 120.65,
    "qty": 57,
@@ -3174,7 +3653,6 @@
     "professional_grade": "Yes",
     "material": "Steel",
     "water_resistant": "No",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg",
     "warranty": "1 Year"
    }
@@ -3186,6 +3664,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Yardline Compact Garden Hand Tool Extra Large",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "468",
+    "finish": "Oiled"
+   },
    "short_description": "Our Yardline garden hand tool handles digging, pruning and tidying and is made to last through daily site use. Specification: Extra Large.",
    "price": 21.24,
    "qty": 68,
@@ -3200,7 +3684,6 @@
     "professional_grade": "No",
     "material": "Aluminium",
     "water_resistant": "No",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg",
     "warranty": "5 Years"
    }
@@ -3212,6 +3695,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Fellcraft Compact Garden Hand Tool Extra Large",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "694",
+    "finish": "Galvanised"
+   },
    "short_description": "For digging, pruning and tidying: a garden hand tool that is made to last through daily site use. Specification: Extra Large.",
    "price": 117.54,
    "qty": 89,
@@ -3226,7 +3715,6 @@
     "professional_grade": "Yes",
     "material": "Aluminium",
     "water_resistant": "Yes",
-    "unit_of_sale": "Single",
     "pack_weight": "1 to 5 kg",
     "warranty": "1 Year"
    }
@@ -3238,6 +3726,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Brackwater Compact Garden Hand Tool Compact",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "3",
+    "length_mm": "376",
+    "finish": "Natural"
+   },
    "short_description": "Built for digging, pruning and tidying, this garden hand tool is a dependable choice for trade and serious DIY. Specification: Compact.",
    "price": null,
    "qty": null,
@@ -3281,7 +3775,6 @@
     "professional_grade": "No",
     "material": "Steel",
     "water_resistant": "No",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "Under 1 kg",
     "warranty": "1 Year"
    }
@@ -3293,6 +3786,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Stonerow Compact Garden Hand Tool Extra Large",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "2",
+    "length_mm": "220",
+    "finish": "Oiled"
+   },
    "short_description": "A garden hand tool for digging, pruning and tidying, a dependable choice for trade and serious DIY. Specification: Extra Large.",
    "price": 187.82,
    "qty": null,
@@ -3327,7 +3826,6 @@
     "professional_grade": "No",
     "material": "Steel",
     "water_resistant": "No",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg",
     "warranty": "1 Year"
    }
@@ -3339,6 +3837,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Brandt Plus Personal Protective Product Standard",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "688",
+    "finish": "Galvanised"
+   },
    "short_description": "Our Brandt personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: Standard.",
    "price": 91.91,
    "qty": 76,
@@ -3355,7 +3859,6 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "Yes",
     "safety_standard": "EN 397",
-    "unit_of_sale": "Pack of 10",
     "warranty": "2 Years"
    }
   },
@@ -3366,6 +3869,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Yardline Plus Personal Protective Product Extra Large",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "94",
+    "finish": "Powder Coated"
+   },
    "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: Extra Large.",
    "price": 128.09,
    "qty": 90,
@@ -3381,7 +3890,6 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "water_resistant": "Yes",
     "safety_standard": "EN 166",
-    "unit_of_sale": "Pack of 5",
     "warranty": "2 Years"
    }
   },
@@ -3392,6 +3900,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Fellcraft Plus Personal Protective Product Large",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "311",
+    "finish": "Powder Coated"
+   },
    "short_description": "Built for staying protected on site, this personal protective product is priced for crews that buy in quantity. Specification: Large.",
    "price": 92.64,
    "qty": 25,
@@ -3407,7 +3921,6 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "Yes",
     "safety_standard": "EN ISO 20471",
-    "unit_of_sale": "Pack of 5",
     "warranty": "1 Year"
    }
   },
@@ -3418,6 +3931,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Brackwater Plus Personal Protective Product Large",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "665",
+    "finish": "Oiled"
+   },
    "short_description": "A personal protective product for staying protected on site, priced for crews that buy in quantity. Specification: Large.",
    "price": 62.6,
    "qty": 73,
@@ -3433,7 +3952,6 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN 397",
-    "unit_of_sale": "Pack of 10",
     "warranty": "1 Year"
    }
   },
@@ -3444,6 +3962,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Stonerow Plus Personal Protective Product 642 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "642",
+    "finish": "Galvanised"
+   },
    "short_description": "Our Stonerow personal protective product handles staying protected on site and is priced for crews that buy in quantity. Specification: 642 mm.",
    "price": 83.58,
    "qty": null,
@@ -3501,7 +4025,6 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "water_resistant": "Yes",
     "safety_standard": "EN 397",
-    "unit_of_sale": "Pack of 5",
     "warranty": "1 Year"
    }
   },
@@ -3512,6 +4035,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Brandt Pro Personal Protective Product Large",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "2",
+    "length_mm": "202",
+    "finish": "Natural"
+   },
    "short_description": "For staying protected on site: a personal protective product that is priced for crews that buy in quantity. Specification: Large.",
    "price": 206.8,
    "qty": null,
@@ -3547,7 +4076,6 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN 352",
-    "unit_of_sale": "Pack of 5",
     "warranty": "2 Years"
    }
   },
@@ -3571,6 +4099,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Fellcraft Trade Cement And Mortar Mix 3.4 L",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "481",
+    "finish": "Sawn"
+   },
    "short_description": "Built for bricklaying, rendering and small concrete repairs, this cement and mortar mix is easy to handle and simple to store. Specification: 3.4 L.",
    "price": 38.04,
    "qty": 58,
@@ -3587,7 +4121,6 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pallet",
     "pack_weight": "5 to 10 kg"
    }
   },
@@ -3598,6 +4131,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Brackwater Trade Cement And Mortar Mix 8.5 L",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "344",
+    "finish": "Natural"
+   },
    "short_description": "A cement and mortar mix for bricklaying, rendering and small concrete repairs, easy to handle and simple to store. Specification: 8.5 L.",
    "price": 15.52,
    "qty": 21,
@@ -3614,7 +4153,6 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "Over 24 hours",
     "water_resistant": "Yes",
-    "unit_of_sale": "Bag",
     "pack_weight": "10 to 25 kg"
    }
   },
@@ -3625,6 +4163,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Stonerow Trade Cement And Mortar Mix 7.6 L",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "700",
+    "finish": "Smooth"
+   },
    "short_description": "Built for bricklaying, rendering and small concrete repairs, this cement and mortar mix is easy to handle and simple to store. Specification: 7.6 L.",
    "price": 11.01,
    "qty": 83,
@@ -3641,7 +4185,6 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "No",
-    "unit_of_sale": "Pallet",
     "pack_weight": "5 to 10 kg"
    }
   },
@@ -3652,6 +4195,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Brandt Trade Cement And Mortar Mix 12.2 L",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "581",
+    "finish": "Smooth"
+   },
    "short_description": "A cement and mortar mix for bricklaying, rendering and small concrete repairs, easy to handle and simple to store. Specification: 12.2 L.",
    "price": 37.25,
    "qty": 98,
@@ -3668,7 +4217,6 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "No",
-    "unit_of_sale": "Bag",
     "pack_weight": "5 to 10 kg"
    }
   },
@@ -3679,6 +4227,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Yardline Trade Cement And Mortar Mix 7.4 L",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "254",
+    "finish": "Sawn"
+   },
    "short_description": "Built for bricklaying, rendering and small concrete repairs, this cement and mortar mix is easy to handle and simple to store. Specification: 7.4 L.",
    "price": 11.03,
    "qty": 77,
@@ -3695,7 +4249,6 @@
     "indoor_outdoor": "Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "No",
-    "unit_of_sale": "Bag",
     "pack_weight": "Over 25 kg"
    }
   },
@@ -3706,6 +4259,12 @@
    "category": "building-materials/cement-mortar",
    "name": "Fellcraft Trade Cement And Mortar Mix 7.4 L",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Bag",
+    "pack_quantity": "1",
+    "length_mm": "209",
+    "finish": "Mineral Matt"
+   },
    "short_description": "A cement and mortar mix for bricklaying, rendering and small concrete repairs, easy to handle and simple to store. Specification: 7.4 L.",
    "price": 33.37,
    "qty": 41,
@@ -3722,7 +4281,6 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "drying_time": "4 to 24 hours",
     "water_resistant": "No",
-    "unit_of_sale": "Bag",
     "pack_weight": "5 to 10 kg"
    }
   },
@@ -3733,6 +4291,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Brackwater Site Timber Or Sheet Panel 153 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "153",
+    "finish": "Textured"
+   },
    "short_description": "Our Brackwater timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: 153 mm.",
    "price": 134.15,
    "qty": 63,
@@ -3749,8 +4313,7 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Plywood",
     "water_resistant": "Yes",
-    "fire_rating": "E",
-    "unit_of_sale": "Pack of 10"
+    "fire_rating": "E"
    }
   },
   {
@@ -3760,6 +4323,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Stonerow Site Timber Or Sheet Panel 717 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "717",
+    "finish": "Natural"
+   },
    "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: 717 mm.",
    "price": 102.64,
    "qty": 74,
@@ -3776,8 +4345,7 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Hardwood",
     "water_resistant": "No",
-    "fire_rating": "B",
-    "unit_of_sale": "Pack of 5"
+    "fire_rating": "B"
    }
   },
   {
@@ -3787,6 +4355,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Brandt Site Timber Or Sheet Panel 679 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "679",
+    "finish": "Mineral Matt"
+   },
    "short_description": "Our Brandt timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: 679 mm.",
    "price": 69.71,
    "qty": 16,
@@ -3803,8 +4377,7 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Softwood",
     "water_resistant": "Yes",
-    "fire_rating": "B",
-    "unit_of_sale": "Pack of 10"
+    "fire_rating": "B"
    }
   },
   {
@@ -3814,6 +4387,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Yardline Site Timber Or Sheet Panel 194 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "194",
+    "finish": "Sawn"
+   },
    "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: 194 mm.",
    "price": 90.51,
    "qty": 37,
@@ -3830,8 +4409,7 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Plywood",
     "water_resistant": "No",
-    "fire_rating": "B",
-    "unit_of_sale": "Single"
+    "fire_rating": "B"
    }
   },
   {
@@ -3841,6 +4419,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Fellcraft Site Timber Or Sheet Panel 485 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "485",
+    "finish": "Mineral Matt"
+   },
    "short_description": "Our Fellcraft timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: 485 mm.",
    "price": 95.24,
    "qty": 50,
@@ -3857,8 +4441,7 @@
     "indoor_outdoor": "Indoor",
     "material": "Hardwood",
     "water_resistant": "No",
-    "fire_rating": "B",
-    "unit_of_sale": "Pack of 10"
+    "fire_rating": "B"
    }
   },
   {
@@ -3868,6 +4451,12 @@
    "category": "building-materials/timber-sheet-materials",
    "name": "Brackwater Site Timber Or Sheet Panel 408 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "408",
+    "finish": "Sawn"
+   },
    "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: 408 mm.",
    "price": 38.44,
    "qty": 78,
@@ -3884,8 +4473,7 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "material": "Plywood",
     "water_resistant": "Yes",
-    "fire_rating": "E",
-    "unit_of_sale": "Pack of 5"
+    "fire_rating": "E"
    }
   },
   {
@@ -3895,6 +4483,12 @@
    "category": "building-materials/insulation",
    "name": "Stonerow Compact Batt Or Board 501 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "50",
+    "length_mm": "501",
+    "finish": "Textured"
+   },
    "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: 501 mm.",
    "price": 39.12,
    "qty": 95,
@@ -3910,7 +4504,6 @@
     "project_area": "Walls",
     "water_resistant": "Yes",
     "fire_rating": "A2",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "5 to 10 kg"
    }
   },
@@ -3921,6 +4514,12 @@
    "category": "building-materials/insulation",
    "name": "Brandt Compact Batt Or Board 86 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "10",
+    "length_mm": "86",
+    "finish": "Textured"
+   },
    "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: 86 mm.",
    "price": 27.7,
    "qty": 57,
@@ -3936,7 +4535,6 @@
     "project_area": "Walls",
     "water_resistant": "No",
     "fire_rating": "A2",
-    "unit_of_sale": "Single",
     "pack_weight": "10 to 25 kg"
    }
   },
@@ -3947,6 +4545,12 @@
    "category": "building-materials/insulation",
    "name": "Yardline Compact Batt Or Board 314 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "4",
+    "length_mm": "314",
+    "finish": "Mineral Matt"
+   },
    "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: 314 mm.",
    "price": 94.74,
    "qty": 27,
@@ -3962,7 +4566,6 @@
     "project_area": "Floors",
     "water_resistant": "No",
     "fire_rating": "E",
-    "unit_of_sale": "Single",
     "pack_weight": "1 to 5 kg"
    }
   },
@@ -3973,6 +4576,12 @@
    "category": "building-materials/insulation",
    "name": "Fellcraft Plus Batt Or Board 630 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "10",
+    "length_mm": "630",
+    "finish": "Smooth"
+   },
    "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: 630 mm.",
    "price": 55.86,
    "qty": 14,
@@ -3988,7 +4597,6 @@
     "project_area": "Floors",
     "water_resistant": "Yes",
     "fire_rating": "A2",
-    "unit_of_sale": "Pack of 10",
     "pack_weight": "5 to 10 kg"
    }
   },
@@ -3999,6 +4607,12 @@
    "category": "building-materials/insulation",
    "name": "Brackwater Compact Batt Or Board 257 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "4",
+    "length_mm": "257",
+    "finish": "Sawn"
+   },
    "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: 257 mm.",
    "price": 26.85,
    "qty": 92,
@@ -4014,7 +4628,6 @@
     "project_area": "Roofs",
     "water_resistant": "No",
     "fire_rating": "A1",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg"
    }
   },
@@ -4025,6 +4638,12 @@
    "category": "building-materials/insulation",
    "name": "Stonerow Compact Batt Or Board 202 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Pack",
+    "pack_quantity": "4",
+    "length_mm": "202",
+    "finish": "Sawn"
+   },
    "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: 202 mm.",
    "price": 102.25,
    "qty": 56,
@@ -4040,7 +4659,6 @@
     "project_area": "Floors",
     "water_resistant": "No",
     "fire_rating": "E",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "5 to 10 kg"
    }
   },
@@ -4051,6 +4669,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Brandt Plus Drill Driver 12 V 12 V Cordless",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "410",
+    "finish": "Brushed"
+   },
    "short_description": "Our Brandt drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 12 V 12 V Cordless.",
    "price": 105.54,
    "qty": 51,
@@ -4078,6 +4702,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Yardline Plus Drill Driver 40 V 40 V Cordless",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "253",
+    "finish": "Brushed"
+   },
    "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 40 V 40 V Cordless.",
    "price": 160.57,
    "qty": 94,
@@ -4105,6 +4735,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Fellcraft Pro Drill Driver 230 V 230 V Corded",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "165",
+    "finish": "Matte"
+   },
    "short_description": "Our Fellcraft drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 230 V 230 V Corded.",
    "price": 195.68,
    "qty": 89,
@@ -4132,6 +4768,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Brackwater Pro Drill Driver 40 V 40 V Cordless",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "272",
+    "finish": "Matte"
+   },
    "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 40 V 40 V Cordless.",
    "price": 58.69,
    "qty": 42,
@@ -4159,6 +4801,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Stonerow Plus Drill Driver 230 V 230 V Corded",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "710",
+    "finish": "Matte"
+   },
    "short_description": "Our Stonerow drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 230 V 230 V Corded.",
    "price": 311.43,
    "qty": 69,
@@ -4186,6 +4834,12 @@
    "category": "tools-workshop/cordless-drills-drivers",
    "name": "Brandt Plus Drill Driver 18 V 18 V Cordless",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "336",
+    "finish": "Matte"
+   },
    "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 18 V 18 V Cordless.",
    "price": 310.06,
    "qty": 58,
@@ -4213,6 +4867,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Yardline Pro Powered Saw 230 V 230 V Corded",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "497",
+    "finish": "Powder Coated"
+   },
    "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 230 V 230 V Corded.",
    "price": 336.07,
    "qty": 44,
@@ -4240,6 +4900,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Fellcraft Trade Powered Saw 18 V 18 V Cordless",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "319",
+    "finish": "Polished"
+   },
    "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 18 V 18 V Cordless.",
    "price": 61.37,
    "qty": 65,
@@ -4267,6 +4933,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Brackwater Trade Powered Saw 12 V 12 V Cordless",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "282",
+    "finish": "Polished"
+   },
    "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 12 V 12 V Cordless.",
    "price": 350.39,
    "qty": 64,
@@ -4294,6 +4966,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Stonerow Trade Powered Saw 18 V 18 V Cordless",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "301",
+    "finish": "Brushed"
+   },
    "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 18 V 18 V Cordless.",
    "price": 274.69,
    "qty": 55,
@@ -4321,6 +4999,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Brandt Pro Powered Saw 12 V 12 V Cordless",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "224",
+    "finish": "Brushed"
+   },
    "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 12 V 12 V Cordless.",
    "price": 531.16,
    "qty": 33,
@@ -4348,6 +5032,12 @@
    "category": "tools-workshop/saws-cutting-tools",
    "name": "Yardline Trade Powered Saw 40 V 40 V Cordless",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "691",
+    "finish": "Brushed"
+   },
    "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 40 V 40 V Cordless.",
    "price": 673.59,
    "qty": 97,
@@ -4375,6 +5065,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Fellcraft Site Hand Tool 148 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "148",
+    "finish": "Polished"
+   },
    "short_description": "Our Fellcraft hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: 148 mm.",
    "price": 119.84,
    "qty": 68,
@@ -4401,6 +5097,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Brackwater Site Hand Tool 390 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "390",
+    "finish": "Polished"
+   },
    "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: 390 mm.",
    "price": 148.34,
    "qty": 21,
@@ -4427,6 +5129,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Stonerow Site Hand Tool 428 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "428",
+    "finish": "Powder Coated"
+   },
    "short_description": "Our Stonerow hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: 428 mm.",
    "price": 100.92,
    "qty": 34,
@@ -4453,6 +5161,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Brandt Site Hand Tool 82 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "82",
+    "finish": "Rubber Overmould"
+   },
    "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: 82 mm.",
    "price": 109.52,
    "qty": 49,
@@ -4479,6 +5193,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Yardline Site Hand Tool 536 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "536",
+    "finish": "Powder Coated"
+   },
    "short_description": "Our Yardline hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: 536 mm.",
    "price": 126.62,
    "qty": 99,
@@ -4505,6 +5225,12 @@
    "category": "tools-workshop/hand-tools",
    "name": "Fellcraft Site Hand Tool 461 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "461",
+    "finish": "Brushed"
+   },
    "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: 461 mm.",
    "price": 49.74,
    "qty": 95,
@@ -4531,6 +5257,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Brackwater Compact Measuring Tool 303 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "303",
+    "finish": "Rubber Overmould"
+   },
    "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: 303 mm.",
    "price": 130.73,
    "qty": 53,
@@ -4557,6 +5289,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Stonerow Compact Measuring Tool 587 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "587",
+    "finish": "Polished"
+   },
    "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: 587 mm.",
    "price": 100.75,
    "qty": 72,
@@ -4583,6 +5321,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Brandt Compact Measuring Tool 255 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "255",
+    "finish": "Brushed"
+   },
    "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: 255 mm.",
    "price": 383.28,
    "qty": 97,
@@ -4609,6 +5353,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Yardline Compact Measuring Tool 532 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "532",
+    "finish": "Brushed"
+   },
    "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: 532 mm.",
    "price": 209.21,
    "qty": 100,
@@ -4635,6 +5385,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Fellcraft Compact Measuring Tool 510 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "510",
+    "finish": "Brushed"
+   },
    "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: 510 mm.",
    "price": 169.95,
    "qty": 74,
@@ -4661,6 +5417,12 @@
    "category": "tools-workshop/measuring-layout",
    "name": "Brackwater Compact Measuring Tool 158 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "158",
+    "finish": "Polished"
+   },
    "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: 158 mm.",
    "price": 66.22,
    "qty": 90,
@@ -4687,6 +5449,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Stonerow Plus Interior Emulsion Paint 14.6 L",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "1",
+    "length_mm": "212",
+    "finish": "Ultra Matt"
+   },
    "short_description": "Our Stonerow interior emulsion paint handles walls and ceilings indoors and is a dependable choice for trade and serious DIY. Specification: 14.6 L.",
    "price": 88.55,
    "qty": 53,
@@ -4714,6 +5482,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Brandt Plus Interior Emulsion Paint 16.3 L",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "1",
+    "length_mm": "426",
+    "finish": "Eggshell"
+   },
    "short_description": "For walls and ceilings indoors: a interior emulsion paint that is a dependable choice for trade and serious DIY. Specification: 16.3 L.",
    "price": 85.7,
    "qty": 67,
@@ -4741,6 +5515,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Yardline Plus Interior Emulsion Paint 8.3 L",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "1",
+    "length_mm": "592",
+    "finish": "Gloss"
+   },
    "short_description": "Our Yardline interior emulsion paint handles walls and ceilings indoors and is a dependable choice for trade and serious DIY. Specification: 8.3 L.",
    "price": 53.35,
    "qty": 25,
@@ -4768,6 +5548,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Fellcraft Pro Interior Emulsion Paint 17.1 L",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "1",
+    "length_mm": "297",
+    "finish": "Gloss"
+   },
    "short_description": "For walls and ceilings indoors: a interior emulsion paint that is a dependable choice for trade and serious DIY. Specification: 17.1 L.",
    "price": 83.21,
    "qty": 60,
@@ -4795,6 +5581,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Brackwater Plus Interior Emulsion Paint 16.5 L",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "1",
+    "length_mm": "420",
+    "finish": "Eggshell"
+   },
    "short_description": "Our Brackwater interior emulsion paint handles walls and ceilings indoors and is a dependable choice for trade and serious DIY. Specification: 16.5 L.",
    "price": 19.66,
    "qty": 79,
@@ -4822,6 +5614,12 @@
    "category": "paint-decorating/interior-wall-paint",
    "name": "Stonerow Plus Interior Emulsion Paint 6.4 L",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Tin",
+    "pack_quantity": "1",
+    "length_mm": "290",
+    "finish": "Satin"
+   },
    "short_description": "For walls and ceilings indoors: a interior emulsion paint that is a dependable choice for trade and serious DIY. Specification: 6.4 L.",
    "price": 80.93,
    "qty": 99,
@@ -4849,6 +5647,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Brandt Pro Sealant Or Adhesive 7.5 L",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "669",
+    "finish": "Satin"
+   },
    "short_description": "Built for joints, gaps and bonding, this sealant or adhesive is easy to handle and simple to store. Specification: 7.5 L.",
    "price": 4.55,
    "qty": 27,
@@ -4875,6 +5679,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Yardline Pro Sealant Or Adhesive 7.6 L",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "293",
+    "finish": "Ultra Matt"
+   },
    "short_description": "A sealant or adhesive for joints, gaps and bonding, easy to handle and simple to store. Specification: 7.6 L.",
    "price": 26.31,
    "qty": 27,
@@ -4901,6 +5711,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Fellcraft Trade Sealant Or Adhesive 7.9 L",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "136",
+    "finish": "Ultra Matt"
+   },
    "short_description": "Built for joints, gaps and bonding, this sealant or adhesive is easy to handle and simple to store. Specification: 7.9 L.",
    "price": 7.53,
    "qty": 27,
@@ -4927,6 +5743,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Brackwater Trade Sealant Or Adhesive 1.6 L",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "502",
+    "finish": "Gloss"
+   },
    "short_description": "A sealant or adhesive for joints, gaps and bonding, easy to handle and simple to store. Specification: 1.6 L.",
    "price": 5.8,
    "qty": 27,
@@ -4953,6 +5775,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Stonerow Pro Sealant Or Adhesive 12.5 L",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "375",
+    "finish": "Gloss"
+   },
    "short_description": "Built for joints, gaps and bonding, this sealant or adhesive is easy to handle and simple to store. Specification: 12.5 L.",
    "price": 29.87,
    "qty": 71,
@@ -4979,6 +5807,12 @@
    "category": "paint-decorating/sealants-adhesives",
    "name": "Brandt Pro Sealant Or Adhesive 19.9 L",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Cartridge",
+    "pack_quantity": "1",
+    "length_mm": "395",
+    "finish": "Gloss"
+   },
    "short_description": "A sealant or adhesive for joints, gaps and bonding, easy to handle and simple to store. Specification: 19.9 L.",
    "price": 14.68,
    "qty": 72,
@@ -5005,6 +5839,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Yardline Trade Decorating Tool 552 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "552",
+    "finish": "Matt"
+   },
    "short_description": "Our Yardline decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: 552 mm.",
    "price": 59.48,
    "qty": 94,
@@ -5020,7 +5860,6 @@
     "project_area": "Walls",
     "material": "Microfibre",
     "finish": "Matt",
-    "unit_of_sale": "Single",
     "warranty": "1 Year"
    }
   },
@@ -5031,6 +5870,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Fellcraft Site Decorating Tool 569 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "569",
+    "finish": "Satin"
+   },
    "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: 569 mm.",
    "price": 75.44,
    "qty": 20,
@@ -5046,7 +5891,6 @@
     "project_area": "Woodwork",
     "material": "Plastic",
     "finish": "Satin",
-    "unit_of_sale": "Single",
     "warranty": "2 Years"
    }
   },
@@ -5057,6 +5901,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Brackwater Site Decorating Tool 630 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "630",
+    "finish": "Matt"
+   },
    "short_description": "Our Brackwater decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: 630 mm.",
    "price": 11.15,
    "qty": 78,
@@ -5072,7 +5922,6 @@
     "project_area": "Walls",
     "material": "Microfibre",
     "finish": "Matt",
-    "unit_of_sale": "Pack of 5",
     "warranty": "1 Year"
    }
   },
@@ -5083,6 +5932,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Stonerow Site Decorating Tool 509 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "509",
+    "finish": "Satin"
+   },
    "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: 509 mm.",
    "price": 69.3,
    "qty": 91,
@@ -5098,7 +5953,6 @@
     "project_area": "Ceilings",
     "material": "Plastic",
     "finish": "Gloss",
-    "unit_of_sale": "Pack of 5",
     "warranty": "1 Year"
    }
   },
@@ -5109,6 +5963,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Brandt Trade Decorating Tool 527 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "527",
+    "finish": "Satin"
+   },
    "short_description": "Our Brandt decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: 527 mm.",
    "price": 58.52,
    "qty": 59,
@@ -5124,7 +5984,6 @@
     "project_area": "Woodwork",
     "material": "Microfibre",
     "finish": "Gloss",
-    "unit_of_sale": "Single",
     "warranty": "2 Years"
    }
   },
@@ -5135,6 +5994,12 @@
    "category": "paint-decorating/painting-tools",
    "name": "Yardline Site Decorating Tool 649 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Set",
+    "pack_quantity": "1",
+    "length_mm": "649",
+    "finish": "Ultra Matt"
+   },
    "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: 649 mm.",
    "price": 73.25,
    "qty": 20,
@@ -5150,7 +6015,6 @@
     "project_area": "Ceilings",
     "material": "Synthetic Bristle",
     "finish": "Gloss",
-    "unit_of_sale": "Single",
     "warranty": "1 Year"
    }
   },
@@ -5161,6 +6025,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Fellcraft Compact Wiring Accessory 265 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "265",
+    "finish": "Satin"
+   },
    "short_description": "Built for replacing and adding outlets, this wiring accessory is priced for crews that buy in quantity. Specification: 265 mm.",
    "price": 38.92,
    "qty": 62,
@@ -5176,7 +6046,6 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP44",
     "dimmable": "No",
-    "unit_of_sale": "Pack of 10",
     "warranty": "2 Years"
    }
   },
@@ -5187,6 +6056,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Brackwater Compact Wiring Accessory 507 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "507",
+    "finish": "Satin"
+   },
    "short_description": "A wiring accessory for replacing and adding outlets, priced for crews that buy in quantity. Specification: 507 mm.",
    "price": 76.22,
    "qty": 46,
@@ -5202,7 +6077,6 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "No",
-    "unit_of_sale": "Pack of 10",
     "warranty": "5 Years"
    }
   },
@@ -5213,6 +6087,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Stonerow Compact Wiring Accessory 251 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "251",
+    "finish": "Clear"
+   },
    "short_description": "Built for replacing and adding outlets, this wiring accessory is priced for crews that buy in quantity. Specification: 251 mm.",
    "price": 49.93,
    "qty": 99,
@@ -5228,7 +6108,6 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP20",
     "dimmable": "Yes",
-    "unit_of_sale": "Single",
     "warranty": "2 Years"
    }
   },
@@ -5239,6 +6118,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Brandt Compact Wiring Accessory 531 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "531",
+    "finish": "Powder Coated"
+   },
    "short_description": "A wiring accessory for replacing and adding outlets, priced for crews that buy in quantity. Specification: 531 mm.",
    "price": 11.81,
    "qty": 89,
@@ -5254,7 +6139,6 @@
     "indoor_outdoor": "Indoor",
     "ip_rating": "IP44",
     "dimmable": "No",
-    "unit_of_sale": "Single",
     "warranty": "2 Years"
    }
   },
@@ -5265,6 +6149,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Yardline Compact Wiring Accessory 390 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "390",
+    "finish": "Satin"
+   },
    "short_description": "Built for replacing and adding outlets, this wiring accessory is priced for crews that buy in quantity. Specification: 390 mm.",
    "price": 58.73,
    "qty": 14,
@@ -5280,7 +6170,6 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "Yes",
-    "unit_of_sale": "Pack of 5",
     "warranty": "5 Years"
    }
   },
@@ -5291,6 +6180,12 @@
    "category": "electrical-lighting/sockets-switches",
    "name": "Fellcraft Compact Wiring Accessory 488 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "488",
+    "finish": "Matt"
+   },
    "short_description": "A wiring accessory for replacing and adding outlets, priced for crews that buy in quantity. Specification: 488 mm.",
    "price": 18.13,
    "qty": 60,
@@ -5306,7 +6201,6 @@
     "indoor_outdoor": "Outdoor",
     "ip_rating": "IP65",
     "dimmable": "No",
-    "unit_of_sale": "Pack of 5",
     "warranty": "2 Years"
    }
   },
@@ -5317,6 +6211,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Brackwater Plus Indoor Light Fitting 2002 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2002",
+    "finish": "Satin"
+   },
    "short_description": "Our Brackwater indoor light fitting handles kitchens, hallways and living rooms and is easy to handle and simple to store. Specification: 2002 mm.",
    "price": 227.28,
    "qty": 94,
@@ -5343,6 +6243,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Stonerow Plus Indoor Light Fitting 2017 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2017",
+    "finish": "Clear"
+   },
    "short_description": "For kitchens, hallways and living rooms: a indoor light fitting that is easy to handle and simple to store. Specification: 2017 mm.",
    "price": 92.49,
    "qty": 17,
@@ -5369,6 +6275,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Brandt Plus Indoor Light Fitting 1997 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1997",
+    "finish": "Clear"
+   },
    "short_description": "Our Brandt indoor light fitting handles kitchens, hallways and living rooms and is easy to handle and simple to store. Specification: 1997 mm.",
    "price": 311.29,
    "qty": 90,
@@ -5395,6 +6307,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Yardline Plus Indoor Light Fitting 2088 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2088",
+    "finish": "Matt"
+   },
    "short_description": "For kitchens, hallways and living rooms: a indoor light fitting that is easy to handle and simple to store. Specification: 2088 mm.",
    "price": 26.04,
    "qty": 57,
@@ -5421,6 +6339,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Fellcraft Plus Indoor Light Fitting 1984 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1984",
+    "finish": "Powder Coated"
+   },
    "short_description": "Our Fellcraft indoor light fitting handles kitchens, hallways and living rooms and is easy to handle and simple to store. Specification: 1984 mm.",
    "price": 214.29,
    "qty": 32,
@@ -5447,6 +6371,12 @@
    "category": "electrical-lighting/indoor-lighting",
    "name": "Brackwater Plus Indoor Light Fitting 1986 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1986",
+    "finish": "Matt"
+   },
    "short_description": "For kitchens, hallways and living rooms: a indoor light fitting that is easy to handle and simple to store. Specification: 1986 mm.",
    "price": 342.5,
    "qty": 80,
@@ -5473,6 +6403,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Stonerow Pro Work Light 18 V 18 V Cordless",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "430",
+    "finish": "Clear"
+   },
    "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 18 V 18 V Cordless.",
    "price": 110.48,
    "qty": 35,
@@ -5500,6 +6436,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Brandt Pro Work Light 230 V 230 V Corded",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "569",
+    "finish": "Matt"
+   },
    "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 230 V 230 V Corded.",
    "price": 50.67,
    "qty": 59,
@@ -5527,6 +6469,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Yardline Pro Work Light 40 V 40 V Cordless",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "496",
+    "finish": "Clear"
+   },
    "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 40 V 40 V Cordless.",
    "price": 260.39,
    "qty": 58,
@@ -5554,6 +6502,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Fellcraft Trade Work Light 230 V 230 V Corded",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "698",
+    "finish": "Brushed"
+   },
    "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 230 V 230 V Corded.",
    "price": 87.71,
    "qty": 63,
@@ -5581,6 +6535,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Brackwater Pro Work Light 40 V 40 V Cordless",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "205",
+    "finish": "Powder Coated"
+   },
    "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 40 V 40 V Cordless.",
    "price": 104.65,
    "qty": 86,
@@ -5608,6 +6568,12 @@
    "category": "electrical-lighting/work-lights",
    "name": "Stonerow Pro Work Light 12 V 12 V Cordless",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "547",
+    "finish": "Brushed"
+   },
    "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 12 V 12 V Cordless.",
    "price": 106.95,
    "qty": 97,
@@ -5635,6 +6601,12 @@
    "category": "garden-site/decking",
    "name": "Brandt Trade Decking Board Or Kit 1234 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1234",
+    "finish": "Natural"
+   },
    "short_description": "Our Brandt decking board or kit handles patios, raised decks and garden paths and is priced for crews that buy in quantity. Specification: 1234 mm.",
    "price": 167.18,
    "qty": 36,
@@ -5649,7 +6621,6 @@
     "professional_grade": "No",
     "material": "Hardwood",
     "water_resistant": "Yes",
-    "unit_of_sale": "Single",
     "pack_weight": "Over 25 kg",
     "warranty": "3 Years"
    }
@@ -5661,6 +6632,12 @@
    "category": "garden-site/decking",
    "name": "Yardline Trade Decking Board Or Kit 2675 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2675",
+    "finish": "Textured"
+   },
    "short_description": "For patios, raised decks and garden paths: a decking board or kit that is priced for crews that buy in quantity. Specification: 2675 mm.",
    "price": 128.78,
    "qty": 33,
@@ -5675,7 +6652,6 @@
     "professional_grade": "No",
     "material": "Hardwood",
     "water_resistant": "No",
-    "unit_of_sale": "Single",
     "pack_weight": "5 to 10 kg",
     "warranty": "2 Years"
    }
@@ -5687,6 +6663,12 @@
    "category": "garden-site/decking",
    "name": "Fellcraft Site Decking Board Or Kit 2719 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "2719",
+    "finish": "Powder Coated"
+   },
    "short_description": "Our Fellcraft decking board or kit handles patios, raised decks and garden paths and is priced for crews that buy in quantity. Specification: 2719 mm.",
    "price": 14.62,
    "qty": 47,
@@ -5701,7 +6683,6 @@
     "professional_grade": "No",
     "material": "Composite",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "5 to 10 kg",
     "warranty": "2 Years"
    }
@@ -5713,6 +6694,12 @@
    "category": "garden-site/decking",
    "name": "Brackwater Site Decking Board Or Kit 1907 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1907",
+    "finish": "Oiled"
+   },
    "short_description": "For patios, raised decks and garden paths: a decking board or kit that is priced for crews that buy in quantity. Specification: 1907 mm.",
    "price": 79.07,
    "qty": 96,
@@ -5727,7 +6714,6 @@
     "professional_grade": "No",
     "material": "Softwood",
     "water_resistant": "Yes",
-    "unit_of_sale": "Single",
     "pack_weight": "5 to 10 kg",
     "warranty": "2 Years"
    }
@@ -5739,6 +6725,12 @@
    "category": "garden-site/decking",
    "name": "Stonerow Trade Decking Board Or Kit 1160 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1160",
+    "finish": "Oiled"
+   },
    "short_description": "Our Stonerow decking board or kit handles patios, raised decks and garden paths and is priced for crews that buy in quantity. Specification: 1160 mm.",
    "price": 58.18,
    "qty": 38,
@@ -5753,7 +6745,6 @@
     "professional_grade": "Yes",
     "material": "Hardwood",
     "water_resistant": "No",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "Over 25 kg",
     "warranty": "5 Years"
    }
@@ -5765,6 +6756,12 @@
    "category": "garden-site/decking",
    "name": "Brandt Trade Decking Board Or Kit 1337 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "1337",
+    "finish": "Textured"
+   },
    "short_description": "For patios, raised decks and garden paths: a decking board or kit that is priced for crews that buy in quantity. Specification: 1337 mm.",
    "price": 63.62,
    "qty": 45,
@@ -5779,7 +6776,6 @@
     "professional_grade": "Yes",
     "material": "Composite",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "Over 25 kg",
     "warranty": "2 Years"
    }
@@ -5791,6 +6787,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Yardline Site Garden Hand Tool 204 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "204",
+    "finish": "Oiled"
+   },
    "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: 204 mm.",
    "price": 64.04,
    "qty": 21,
@@ -5805,7 +6807,6 @@
     "professional_grade": "No",
     "material": "Steel",
     "water_resistant": "No",
-    "unit_of_sale": "Single",
     "pack_weight": "Under 1 kg",
     "warranty": "2 Years"
    }
@@ -5817,6 +6818,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Fellcraft Compact Garden Hand Tool 214 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "214",
+    "finish": "Natural"
+   },
    "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: 214 mm.",
    "price": 118.13,
    "qty": 74,
@@ -5831,7 +6838,6 @@
     "professional_grade": "No",
     "material": "Fibreglass",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg",
     "warranty": "1 Year"
    }
@@ -5843,6 +6849,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Brackwater Compact Garden Hand Tool 689 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "689",
+    "finish": "Natural"
+   },
    "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: 689 mm.",
    "price": 70.67,
    "qty": 19,
@@ -5857,7 +6869,6 @@
     "professional_grade": "Yes",
     "material": "Aluminium",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg",
     "warranty": "5 Years"
    }
@@ -5869,6 +6880,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Stonerow Compact Garden Hand Tool 484 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "484",
+    "finish": "Galvanised"
+   },
    "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: 484 mm.",
    "price": 13.04,
    "qty": 50,
@@ -5883,7 +6900,6 @@
     "professional_grade": "No",
     "material": "Fibreglass",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg",
     "warranty": "2 Years"
    }
@@ -5895,6 +6911,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Brandt Site Garden Hand Tool 364 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "364",
+    "finish": "Oiled"
+   },
    "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: 364 mm.",
    "price": 44.22,
    "qty": 19,
@@ -5909,7 +6931,6 @@
     "professional_grade": "Yes",
     "material": "Steel",
     "water_resistant": "Yes",
-    "unit_of_sale": "Single",
     "pack_weight": "1 to 5 kg",
     "warranty": "1 Year"
    }
@@ -5921,6 +6942,12 @@
    "category": "garden-site/hand-garden-tools",
    "name": "Yardline Compact Garden Hand Tool 409 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "409",
+    "finish": "Textured"
+   },
    "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: 409 mm.",
    "price": 118.53,
    "qty": 39,
@@ -5935,7 +6962,6 @@
     "professional_grade": "No",
     "material": "Aluminium",
     "water_resistant": "Yes",
-    "unit_of_sale": "Pack of 5",
     "pack_weight": "1 to 5 kg",
     "warranty": "1 Year"
    }
@@ -5947,6 +6973,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Fellcraft Plus Personal Protective Product 713 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "713",
+    "finish": "Natural"
+   },
    "short_description": "Our Fellcraft personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: 713 mm.",
    "price": 184.22,
    "qty": 34,
@@ -5962,7 +6994,6 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN ISO 20345",
-    "unit_of_sale": "Pack of 10",
     "warranty": "1 Year"
    }
   },
@@ -5973,6 +7004,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Brackwater Plus Personal Protective Product 303 mm",
    "brand": "Brackwater",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "303",
+    "finish": "Powder Coated"
+   },
    "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: 303 mm.",
    "price": 136.2,
    "qty": 70,
@@ -5988,7 +7025,6 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN 397",
-    "unit_of_sale": "Pack of 5",
     "warranty": "2 Years"
    }
   },
@@ -5999,6 +7035,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Stonerow Plus Personal Protective Product 530 mm",
    "brand": "Stonerow",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "530",
+    "finish": "Oiled"
+   },
    "short_description": "Our Stonerow personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: 530 mm.",
    "price": 42.05,
    "qty": 12,
@@ -6014,7 +7056,6 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN ISO 20471",
-    "unit_of_sale": "Pack of 10",
     "warranty": "2 Years"
    }
   },
@@ -6025,6 +7066,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Brandt Plus Personal Protective Product 719 mm",
    "brand": "Brandt",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "719",
+    "finish": "Oiled"
+   },
    "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: 719 mm.",
    "price": 212.74,
    "qty": 26,
@@ -6040,7 +7087,6 @@
     "indoor_outdoor": "Indoor and Outdoor",
     "water_resistant": "Yes",
     "safety_standard": "EN 166",
-    "unit_of_sale": "Pack of 10",
     "warranty": "2 Years"
    }
   },
@@ -6051,6 +7097,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Yardline Plus Personal Protective Product 460 mm",
    "brand": "Yardline",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "460",
+    "finish": "Natural"
+   },
    "short_description": "Our Yardline personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: 460 mm.",
    "price": 77.97,
    "qty": 36,
@@ -6066,7 +7118,6 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN ISO 20471",
-    "unit_of_sale": "Pack of 10",
     "warranty": "1 Year"
    }
   },
@@ -6077,6 +7128,12 @@
    "category": "garden-site/safety-workwear-ppe",
    "name": "Fellcraft Plus Personal Protective Product 539 mm",
    "brand": "Fellcraft",
+   "facts": {
+    "unit_of_sale": "Each",
+    "pack_quantity": "1",
+    "length_mm": "539",
+    "finish": "Galvanised"
+   },
    "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: 539 mm.",
    "price": 148.35,
    "qty": 77,
@@ -6092,7 +7149,6 @@
     "indoor_outdoor": "Outdoor",
     "water_resistant": "No",
     "safety_standard": "EN 352",
-    "unit_of_sale": "Pack of 10",
     "warranty": "1 Year"
    }
   }

@@ -37,6 +37,14 @@ class ContentSource
     private const ATTRIBUTE_SET = 'Brandt';
     private const NOT_VISIBLE = 'Not Visible Individually';
     private const VISIBLE = 'Catalog, Search';
+    /** Key fact attribute => seed input; select facts are filterable, free values are not. */
+    private const FACTS = [
+        'unit_of_sale' => 'select',
+        'pack_quantity' => 'text',
+        'length_mm' => 'text',
+        'finish' => 'select',
+    ];
+    private const FACT_LABELS = ['unit_of_sale' => 'Unit of sale', 'length_mm' => 'Length'];
 
     public function __construct(
         private readonly ComponentRegistrar $registrar,
@@ -215,13 +223,14 @@ class ContentSource
         foreach ($options as $code => $values) {
             $definitions[] = [
                 'code' => $code,
-                'label' => ucwords(str_replace('_', ' ', $code)),
+                'label' => self::FACT_LABELS[$code] ?? ucwords(str_replace('_', ' ', $code)),
                 'input' => 'select',
                 'options' => array_keys($values),
                 'filterable' => 1,
             ];
         }
         foreach ($this->details() as $index => $detail) {
+            $detail['options'] = $this->withFactOptions($detail['code'], $detail['options']);
             $definitions[] = [
                 'code' => $detail['code'],
                 'label' => $detail['label'],
@@ -231,6 +240,16 @@ class ContentSource
                 'position' => 10 * ($index + 1),
                 'extend' => true,
             ];
+        }
+        foreach (self::FACTS as $code => $input) {
+            if ($input !== 'select') {
+                $definitions[] = [
+                    'code' => $code,
+                    'label' => self::FACT_LABELS[$code] ?? ucwords(str_replace('_', ' ', $code)),
+                    'input' => $input,
+                    'filterable' => 0,
+                ];
+            }
         }
 
         return [
@@ -348,7 +367,7 @@ class ContentSource
                 'categories' => $category,
                 'product_websites' => 'base',
                 'name' => $product['name'],
-                'description' => '<p>' . $product['short_description'] . '</p>',
+                'description' => $this->description($product, $category),
                 'short_description' => $product['short_description'],
                 'weight' => '1',
                 'product_online' => '1',
@@ -391,6 +410,44 @@ class ContentSource
         }
 
         return $this->toCsv($rows);
+    }
+
+    /**
+     * Product page description: the lead sentence, then a bullet list built from the product's own
+     * data (brand, range, size or options, model), so the details card has something to list.
+     *
+     * @param array<string, mixed> $product
+     * @param string $category Magento category path with names
+     * @return string
+     */
+    private function description(array $product, string $category): string
+    {
+        $lead = (string) $product['short_description'];
+        $size = '';
+        if (preg_match('/^(.*?)\s*Specification: (.+?)\.?$/', $lead, $match)) {
+            $lead = $match[1];
+            $size = $match[2];
+        }
+
+        $options = [];
+        foreach ((array) ($product['variants'] ?? []) as $variant) {
+            $options[] = implode(' ', array_map('strval', (array) $variant['attributes']));
+        }
+
+        $items = [
+            'Brand' => (string) $product['brand'],
+            'Range' => $category === self::ROOT ? '' : substr($category, (int) strrpos($category, '/') + 1),
+            'Options' => implode(', ', $options),
+            'Size' => $options === [] && $size !== 'Standard' ? $size : '',
+            'Model' => (string) $product['sku'],
+        ];
+
+        $list = '';
+        foreach (array_filter($items, 'strlen') as $label => $value) {
+            $list .= '<li><strong>' . $label . ':</strong> ' . htmlspecialchars($value, ENT_QUOTES) . '</li>';
+        }
+
+        return '<p>' . htmlspecialchars($lead, ENT_QUOTES) . '</p><h3>Technical detail</h3><ul>' . $list . '</ul>';
     }
 
     /**
@@ -521,8 +578,26 @@ class ContentSource
             'qty' => '50',
             'is_in_stock' => '1',
             'manage_stock' => '1',
-            'additional_attributes' => 'brand=' . $parent['brand'],
+            'additional_attributes' => $this->additionalAttributes($parent),
         ];
+    }
+
+    /**
+     * Fact values a detail attribute does not declare yet, appended so the import finds them.
+     *
+     * @param string[] $options
+     * @return string[]
+     */
+    private function withFactOptions(string $code, array $options): array
+    {
+        foreach ($this->products() as $product) {
+            $value = (string) ($product['facts'][$code] ?? '');
+            if ($value !== '' && !isset($product['details'][$code]) && !in_array($value, $options, true)) {
+                $options[] = $value;
+            }
+        }
+
+        return $options;
     }
 
     /**
@@ -536,6 +611,12 @@ class ContentSource
         $pairs = ['brand=' . $product['brand']];
         foreach ((array) ($product['details'] ?? []) as $code => $value) {
             $pairs[] = $code . '=' . $value;
+        }
+        foreach (array_keys(self::FACTS) as $code) {
+            $value = $product['facts'][$code] ?? '';
+            if ($value !== '' && !isset($product['details'][$code])) {
+                $pairs[] = $code . '=' . $value;
+            }
         }
 
         return implode(',', $pairs);
