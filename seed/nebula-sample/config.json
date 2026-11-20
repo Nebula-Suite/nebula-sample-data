@@ -38,7 +38,9 @@
         "nebula_nft/catalog/card_size_attribute": "material",
         "nebula_nft/contact/eyebrow": "Let’s talk about your next job",
         "nebula_nft/contact/heading": "A good question is a good start.",
-        "nebula_nft/contact/intro": "Need a hand choosing a product, planning a delivery or sorting an order? Tell us what you’re working on."
+        "nebula_nft/contact/intro": "Need a hand choosing a product, planning a delivery or sorting an order? Tell us what you’re working on.",
+        "nebula_nft/components/header_search_placeholder": "Search tools, materials, brands...",
+        "nebula_nft/components/header_search_button": "1"
     },
     "currency": {
         "base": "EUR",
