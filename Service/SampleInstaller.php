@@ -6,18 +6,24 @@ namespace Nebula\SampleData\Service;
 
 use Magento\Framework\App\Area;
 use Magento\Framework\App\Config\ScopeConfigInterface;
+use Magento\Framework\App\Config\Storage\WriterInterface;
+use Magento\Framework\App\ResourceConnection;
 use Magento\Framework\App\State;
 use Magento\Framework\Exception\LocalizedException;
 use Nebula\SampleData\Model\LegacyRename;
 use Nebula\SampleData\Model\ProfileMaterializer;
+use Nebula\SampleData\Model\RefreshMode;
+use Psr\Log\LoggerInterface;
 use Siteation\Seed\Model\Cleaner;
 use Siteation\Seed\Model\Generator\GeneratorPool;
+use Siteation\Seed\Model\Profile\Profile;
 use Siteation\Seed\Model\Profile\ProfileLoader;
 use Siteation\Seed\Model\Profile\ProfileValidator;
 use Siteation\Seed\Model\Run\CacheCleaner;
 use Siteation\Seed\Model\Run\ProfileLock;
 use Siteation\Seed\Model\Run\Reindexer;
 use Siteation\Seed\Model\Run\RunContextFactory;
+use Siteation\Seed\Model\Tracking\EntityTracker;
 use Symfony\Component\Console\Output\OutputInterface;
 
 /**
@@ -30,6 +36,10 @@ class SampleInstaller
 {
     public const SKIP_ENV = 'NEBULA_SAMPLE_SKIP';
     public const SKIP_CONFIG = 'nebula_sample/general/skip';
+    public const INSTALLED_CONFIG = 'nebula_sample/general/installed';
+    private const CONTENT_PHASE = 'cms';
+
+    private bool $installed = false;
 
     public function __construct(
         private readonly ProfileLoader $profileLoader,
@@ -44,7 +54,12 @@ class SampleInstaller
         private readonly StatisticsRefresher $statistics,
         private readonly LegacyRename $legacyRename,
         private readonly State $appState,
-        private readonly ScopeConfigInterface $scopeConfig
+        private readonly ScopeConfigInterface $scopeConfig,
+        private readonly WriterInterface $configWriter,
+        private readonly LoggerInterface $logger,
+        private readonly RefreshMode $refreshMode,
+        private readonly EntityTracker $tracker,
+        private readonly ResourceConnection $resource
     ) {
     }
 
@@ -77,6 +92,7 @@ class SampleInstaller
             throw new LocalizedException(__('Sample profile is invalid: %1', implode('; ', $errors)));
         }
 
+        $this->installed = true;
         $this->profileLock->run(ProfileMaterializer::PROFILE, function () use ($profile, $output): int {
             $output->writeln('Phase: <comment>rename</comment>');
             $this->legacyRename->apply($output);
@@ -93,6 +109,112 @@ class SampleInstaller
         $this->reindexer->reindex($output);
         $this->cacheCleaner->clean($output);
         $output->writeln(sprintf('Phase: <comment>statistics</comment> (%d aggregates)', $this->statistics->refresh()));
+        $this->configWriter->save(self::INSTALLED_CONFIG, '1');
+    }
+
+    /**
+     * Records that the sample is on this shop. install() sets it, remove() clears it. A patch_list
+     * row cannot serve: Magento records the patch when it returned early on skip, and remove() leaves it.
+     *
+     * @return void
+     */
+    public function markInstalled(): void
+    {
+        $this->configWriter->save(self::INSTALLED_CONFIG, '1');
+    }
+
+    /**
+     * Whether install() already ran in this process, so an upgrade does not refresh what it just wrote.
+     *
+     * @return bool
+     */
+    public function hasInstalled(): bool
+    {
+        return $this->installed;
+    }
+
+    /**
+     * Brings the sample's CMS pages and blocks up to the shipped content. The engine
+     * rewrites only rows still on the shop that the merchant never edited. Rows the merchant deleted and
+     * rows new in a later release are not created; the first install and nebula:sample:install do that. Nothing else is
+     * touched, so this stays cheap enough to run on every setup:upgrade.
+     *
+     * Best effort: a failure is logged and never aborts setup:upgrade.
+     *
+     * @param OutputInterface $output
+     * @return void
+     */
+    public function refreshContent(OutputInterface $output): void
+    {
+        try {
+            $this->doRefreshContent($output);
+        } catch (\Throwable $e) {
+            $this->logger->error('Nebula sample content refresh failed: ' . $e->getMessage());
+        }
+    }
+
+    private function doRefreshContent(OutputInterface $output): void
+    {
+        $this->setArea();
+        $profile = $this->profileLoader->load(ProfileMaterializer::PROFILE);
+        $errors = $this->profileValidator->validate($profile);
+        if ($errors !== []) {
+            throw new LocalizedException(__('Sample profile is invalid: %1', implode('; ', $errors)));
+        }
+
+        $profile = $this->withExistingContentOnly($profile);
+        $this->refreshMode->set(true);
+        try {
+            $this->profileLock->run(ProfileMaterializer::PROFILE, function () use ($profile, $output): int {
+                $context = $this->runContextFactory->create($profile, (int) ($profile->getSeed() ?? 1), null);
+                foreach ($this->generatorPool->getGenerators() as $generator) {
+                    if ($generator->label() === self::CONTENT_PHASE) {
+                        $generator->generate($context, $output);
+                    }
+                }
+
+                return 0;
+            });
+        } finally {
+            $this->refreshMode->set(false);
+        }
+        $this->cacheCleaner->clean($output);
+    }
+
+    /**
+     * The profile without the CMS pages and blocks the shop no longer has, so a refresh never
+     * recreates what a merchant deleted. A row counts as present when the seed tracker holds it and
+     * the page or block still exists.
+     *
+     * @param Profile $profile
+     * @return Profile
+     */
+    private function withExistingContentOnly(Profile $profile): Profile
+    {
+        $data = $profile->toArray();
+        $cms = (array) ($data['cms'] ?? []);
+        $connection = $this->resource->getConnection();
+        foreach (['pages' => [EntityTracker::TYPE_CMS_PAGE, 'cms_page', 'page_id'],
+                  'blocks' => [EntityTracker::TYPE_CMS_BLOCK, 'cms_block', 'block_id']] as $key => [$type, $table, $column]) {
+            $present = [];
+            foreach ($this->tracker->entriesOfType($profile->getCode(), $type) as $entry) {
+                $exists = $connection->fetchOne(
+                    $connection->select()
+                        ->from($this->resource->getTableName($table), $column)
+                        ->where($column . ' = ?', (int) $entry['entity_id'])
+                );
+                if ($exists) {
+                    $present[$entry['natural_key']] = true;
+                }
+            }
+            $cms[$key] = array_values(array_filter(
+                (array) ($cms[$key] ?? []),
+                static fn (mixed $row): bool => isset($present[(string) (((array) $row)['identifier'] ?? '')])
+            ));
+        }
+        $data['cms'] = $cms;
+
+        return new Profile($data, $profile->getDirectory());
     }
 
     /**
@@ -108,6 +230,7 @@ class SampleInstaller
             return 0;
         });
         $this->materializer->removeFiles();
+        $this->configWriter->delete(self::INSTALLED_CONFIG);
         $this->reindexer->reindex($output);
         $this->cacheCleaner->clean($output);
         $this->statistics->refresh();

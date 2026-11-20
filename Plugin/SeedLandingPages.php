@@ -9,6 +9,7 @@ use Nebula\LandingPage\Api\V1\Data\LandingPageInterfaceFactory;
 use Nebula\LandingPage\Api\V1\LandingPageRepositoryInterface;
 use Nebula\SampleData\Model\ContentSource;
 use Nebula\SampleData\Model\ProfileMaterializer;
+use Nebula\SampleData\Model\RefreshMode;
 use Siteation\Seed\Model\Generator\CmsGenerator;
 use Siteation\Seed\Model\Run\RunContext;
 use Siteation\Seed\Model\Tracking\EntityTracker;
@@ -27,7 +28,8 @@ class SeedLandingPages
         private readonly ContentSource $content,
         private readonly LandingPageRepositoryInterface $repository,
         private readonly LandingPageInterfaceFactory $factory,
-        private readonly EntityTracker $tracker
+        private readonly EntityTracker $tracker,
+        private readonly RefreshMode $refreshMode
     ) {
     }
 
@@ -41,7 +43,7 @@ class SeedLandingPages
     public function afterGenerate(CmsGenerator $subject, mixed $result, RunContext $context, OutputInterface $output): mixed
     {
         $profile = $context->profile->getCode();
-        if ($profile !== ProfileMaterializer::PROFILE) {
+        if ($profile !== ProfileMaterializer::PROFILE || $this->refreshMode->isActive()) {
             return $result;
         }
 

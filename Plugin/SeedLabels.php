@@ -11,6 +11,7 @@ use Nebula\ProductLabel\Api\V1\Data\LabelInterfaceFactory;
 use Nebula\ProductLabel\Api\V1\LabelRepositoryInterface;
 use Nebula\SampleData\Model\ContentSource;
 use Nebula\SampleData\Model\ProfileMaterializer;
+use Nebula\SampleData\Model\RefreshMode;
 use Siteation\Seed\Model\Generator\CmsGenerator;
 use Siteation\Seed\Model\Run\RunContext;
 use Siteation\Seed\Model\Tracking\EntityTracker;
@@ -45,7 +46,8 @@ class SeedLabels
         private readonly LabelRepositoryInterface $repository,
         private readonly LabelInterfaceFactory $factory,
         private readonly ProductRepositoryInterface $productRepository,
-        private readonly EntityTracker $tracker
+        private readonly EntityTracker $tracker,
+        private readonly RefreshMode $refreshMode
     ) {
     }
 
@@ -59,7 +61,7 @@ class SeedLabels
     public function afterGenerate(CmsGenerator $subject, mixed $result, RunContext $context, OutputInterface $output): mixed
     {
         $profile = $context->profile->getCode();
-        if ($profile !== ProfileMaterializer::PROFILE) {
+        if ($profile !== ProfileMaterializer::PROFILE || $this->refreshMode->isActive()) {
             return $result;
         }
 

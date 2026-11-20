@@ -12,6 +12,7 @@ use Magento\UrlRewrite\Model\UrlFinderInterface;
 use Magento\UrlRewrite\Service\V1\Data\UrlRewrite as UrlRewriteData;
 use Nebula\SampleData\Model\ContentSource;
 use Nebula\SampleData\Model\ProfileMaterializer;
+use Nebula\SampleData\Model\RefreshMode;
 use Siteation\Seed\Model\Generator\CmsGenerator;
 use Siteation\Seed\Model\Run\RunContext;
 use Siteation\Seed\Model\Tracking\EntityTracker;
@@ -32,7 +33,8 @@ class SeedUrlRewrites
         private readonly UrlRewriteResource $resource,
         private readonly UrlFinderInterface $finder,
         private readonly StoreManagerInterface $storeManager,
-        private readonly EntityTracker $tracker
+        private readonly EntityTracker $tracker,
+        private readonly RefreshMode $refreshMode
     ) {
     }
 
@@ -46,7 +48,7 @@ class SeedUrlRewrites
     public function afterGenerate(CmsGenerator $subject, mixed $result, RunContext $context, OutputInterface $output): mixed
     {
         $profile = $context->profile->getCode();
-        if ($profile !== ProfileMaterializer::PROFILE) {
+        if ($profile !== ProfileMaterializer::PROFILE || $this->refreshMode->isActive()) {
             return $result;
         }
 
