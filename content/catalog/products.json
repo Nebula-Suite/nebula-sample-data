@@ -430,7 +430,7 @@
    "source_sku": "DIY-TIMBER-SHEET-MATERIALS-019",
    "type": "configurable",
    "category": "building-materials/timber-sheet-materials",
-   "name": "Brandt Compact Timber Or Sheet Panel 205 mm",
+   "name": "Brandt Compact Timber Or Sheet Panel",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Each",
@@ -438,7 +438,7 @@
     "length_mm": "205",
     "finish": "Mineral Matt"
    },
-   "short_description": "Our Brandt timber or sheet panel handles framing, sheathing and joinery work and is a dependable choice for trade and serious DIY. Specification: 205 mm.",
+   "short_description": "Our Brandt timber or sheet panel handles framing, sheathing and joinery work and is a dependable choice for trade and serious DIY.",
    "price": 43.39,
    "qty": null,
    "images": [
@@ -772,7 +772,7 @@
    "source_sku": "DIY-INSULATION-019",
    "type": "configurable",
    "category": "building-materials/insulation",
-   "name": "Fellcraft Plus Insulation Batt Or Board 376 mm",
+   "name": "Fellcraft Plus Insulation Batt Or Board",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Pack",
@@ -780,7 +780,7 @@
     "length_mm": "376",
     "finish": "Mineral Matt"
    },
-   "short_description": "A insulation batt or board for lofts, cavity walls and floors, easy to handle and simple to store. Specification: 376 mm.",
+   "short_description": "A insulation batt or board for lofts, cavity walls and floors, easy to handle and simple to store.",
    "price": 31.49,
    "qty": null,
    "images": [
@@ -1004,7 +1004,7 @@
    "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-019",
    "type": "configurable",
    "category": "tools-workshop/cordless-drills-drivers",
-   "name": "Fellcraft Pro Drill Driver 462 mm",
+   "name": "Fellcraft Pro Drill Driver Cordless",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Each",
@@ -1012,7 +1012,7 @@
     "length_mm": "462",
     "finish": "Polished"
    },
-   "short_description": "Our Fellcraft drill driver handles drilling and driving in timber, masonry and steel and is made to last through daily site use. Specification: 462 mm.",
+   "short_description": "Our Fellcraft drill driver handles drilling and driving in timber, masonry and steel and is made to last through daily site use. Specification: Cordless.",
    "price": 309.57,
    "qty": null,
    "images": [
@@ -1307,7 +1307,7 @@
    "source_sku": "DIY-SAWS-CUTTING-TOOLS-019",
    "type": "configurable",
    "category": "tools-workshop/saws-cutting-tools",
-   "name": "Brackwater Trade Powered Saw 527 mm",
+   "name": "Brackwater Trade Powered Saw Cordless",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Each",
@@ -1315,7 +1315,7 @@
     "length_mm": "527",
     "finish": "Brushed"
    },
-   "short_description": "Built for straight, mitre and curved cuts, this powered saw is priced for crews that buy in quantity. Specification: 527 mm.",
+   "short_description": "Built for straight, mitre and curved cuts, this powered saw is priced for crews that buy in quantity. Specification: Cordless.",
    "price": 358.18,
    "qty": null,
    "images": [
@@ -1663,7 +1663,7 @@
    "source_sku": "DIY-HAND-TOOLS-019",
    "type": "configurable",
    "category": "tools-workshop/hand-tools",
-   "name": "Brandt Compact Hand Tool 418 mm",
+   "name": "Brandt Compact Hand Tool",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Set",
@@ -1671,7 +1671,7 @@
     "length_mm": "418",
     "finish": "Polished"
    },
-   "short_description": "For the everyday kit in the van: a hand tool that is easy to handle and simple to store. Specification: 418 mm.",
+   "short_description": "For the everyday kit in the van: a hand tool that is easy to handle and simple to store.",
    "price": 15.37,
    "qty": null,
    "images": [
@@ -1886,7 +1886,7 @@
    "source_sku": "DIY-MEASURING-LAYOUT-019",
    "type": "configurable",
    "category": "tools-workshop/measuring-layout",
-   "name": "Brandt Plus Measuring Tool 289 mm",
+   "name": "Brandt Plus Measuring Tool",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Each",
@@ -1894,7 +1894,7 @@
     "length_mm": "289",
     "finish": "Matte"
    },
-   "short_description": "Built for setting out, levelling and marking, this measuring tool is a dependable choice for trade and serious DIY. Specification: 289 mm.",
+   "short_description": "Built for setting out, levelling and marking, this measuring tool is a dependable choice for trade and serious DIY.",
    "price": 331.63,
    "qty": null,
    "images": [
@@ -2721,7 +2721,7 @@
    "source_sku": "DIY-PAINTING-TOOLS-019",
    "type": "configurable",
    "category": "paint-decorating/painting-tools",
-   "name": "Brackwater Site Decorating Tool 610 mm",
+   "name": "Brackwater Site Decorating Tool",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Set",
@@ -2729,7 +2729,7 @@
     "length_mm": "610",
     "finish": "Ultra Matt"
    },
-   "short_description": "Our Brackwater decorating tool handles cutting in, rolling and clean up and is a dependable choice for trade and serious DIY. Specification: 610 mm.",
+   "short_description": "Our Brackwater decorating tool handles cutting in, rolling and clean up and is a dependable choice for trade and serious DIY.",
    "price": 58.26,
    "qty": null,
    "images": [
@@ -3636,7 +3636,7 @@
    "source_sku": "DIY-WORK-LIGHTS-019",
    "type": "configurable",
    "category": "electrical-lighting/work-lights",
-   "name": "Fellcraft Trade Work Light 447 mm",
+   "name": "Fellcraft Trade Work Light Cordless",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Each",
@@ -3644,7 +3644,7 @@
     "length_mm": "447",
     "finish": "Clear"
    },
-   "short_description": "A work light for lighting a site or workshop after dark, priced for crews that buy in quantity. Specification: 447 mm.",
+   "short_description": "A work light for lighting a site or workshop after dark, priced for crews that buy in quantity. Specification: Cordless.",
    "price": 166.11,
    "qty": null,
    "images": [
@@ -4394,7 +4394,7 @@
    "source_sku": "DIY-SAFETY-WORKWEAR-PPE-019",
    "type": "configurable",
    "category": "garden-site/safety-workwear-ppe",
-   "name": "Stonerow Plus Personal Protective Product 642 mm",
+   "name": "Stonerow Plus Personal Protective Product",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Each",
@@ -4402,7 +4402,7 @@
     "length_mm": "642",
     "finish": "Galvanised"
    },
-   "short_description": "Our Stonerow personal protective product handles staying protected on site and is priced for crews that buy in quantity. Specification: 642 mm.",
+   "short_description": "Our Stonerow personal protective product handles staying protected on site and is priced for crews that buy in quantity.",
    "price": 83.58,
    "qty": null,
    "images": [
@@ -4756,7 +4756,7 @@
    "source_sku": "DIY-TIMBER-SHEET-MATERIALS-005",
    "type": "simple",
    "category": "building-materials/timber-sheet-materials",
-   "name": "Brackwater Site Timber Or Sheet Panel 153 mm",
+   "name": "Brackwater Site Timber Or Sheet Panel Standard",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Each",
@@ -4764,7 +4764,7 @@
     "length_mm": "153",
     "finish": "Textured"
    },
-   "short_description": "Our Brackwater timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: 153 mm.",
+   "short_description": "Our Brackwater timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: Standard.",
    "price": 134.15,
    "qty": 63,
    "images": [
@@ -4792,7 +4792,7 @@
    "source_sku": "DIY-TIMBER-SHEET-MATERIALS-006",
    "type": "simple",
    "category": "building-materials/timber-sheet-materials",
-   "name": "Stonerow Site Timber Or Sheet Panel 717 mm",
+   "name": "Stonerow Site Timber Or Sheet Panel Extra Large",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Each",
@@ -4800,7 +4800,7 @@
     "length_mm": "717",
     "finish": "Natural"
    },
-   "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: 717 mm.",
+   "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: Extra Large.",
    "price": 102.64,
    "qty": 74,
    "images": [
@@ -4828,7 +4828,7 @@
    "source_sku": "DIY-TIMBER-SHEET-MATERIALS-007",
    "type": "simple",
    "category": "building-materials/timber-sheet-materials",
-   "name": "Brandt Site Timber Or Sheet Panel 679 mm",
+   "name": "Brandt Site Timber Or Sheet Panel Large",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Each",
@@ -4836,7 +4836,7 @@
     "length_mm": "679",
     "finish": "Mineral Matt"
    },
-   "short_description": "Our Brandt timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: 679 mm.",
+   "short_description": "Our Brandt timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: Large.",
    "price": 69.71,
    "qty": 16,
    "images": [
@@ -4864,7 +4864,7 @@
    "source_sku": "DIY-TIMBER-SHEET-MATERIALS-008",
    "type": "simple",
    "category": "building-materials/timber-sheet-materials",
-   "name": "Yardline Site Timber Or Sheet Panel 194 mm",
+   "name": "Yardline Compact Timber Or Sheet Panel Extra Large",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Each",
@@ -4872,7 +4872,7 @@
     "length_mm": "194",
     "finish": "Sawn"
    },
-   "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: 194 mm.",
+   "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: Extra Large.",
    "price": 90.51,
    "qty": 37,
    "images": [
@@ -4900,7 +4900,7 @@
    "source_sku": "DIY-TIMBER-SHEET-MATERIALS-009",
    "type": "simple",
    "category": "building-materials/timber-sheet-materials",
-   "name": "Fellcraft Site Timber Or Sheet Panel 485 mm",
+   "name": "Fellcraft Site Timber Or Sheet Panel Large",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Each",
@@ -4908,7 +4908,7 @@
     "length_mm": "485",
     "finish": "Mineral Matt"
    },
-   "short_description": "Our Fellcraft timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: 485 mm.",
+   "short_description": "Our Fellcraft timber or sheet panel handles framing, sheathing and joinery work and is made to last through daily site use. Specification: Large.",
    "price": 95.24,
    "qty": 50,
    "images": [
@@ -4936,7 +4936,7 @@
    "source_sku": "DIY-TIMBER-SHEET-MATERIALS-010",
    "type": "simple",
    "category": "building-materials/timber-sheet-materials",
-   "name": "Brackwater Site Timber Or Sheet Panel 408 mm",
+   "name": "Brackwater Compact Timber Or Sheet Panel Compact",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Each",
@@ -4944,7 +4944,7 @@
     "length_mm": "408",
     "finish": "Sawn"
    },
-   "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: 408 mm.",
+   "short_description": "For framing, sheathing and joinery work: a timber or sheet panel that is made to last through daily site use. Specification: Compact.",
    "price": 38.44,
    "qty": 78,
    "images": [
@@ -4972,7 +4972,7 @@
    "source_sku": "DIY-INSULATION-005",
    "type": "simple",
    "category": "building-materials/insulation",
-   "name": "Stonerow Compact Batt Or Board 501 mm",
+   "name": "Stonerow Compact Insulation Batt Or Board Large",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Pack",
@@ -4980,7 +4980,7 @@
     "length_mm": "501",
     "finish": "Textured"
    },
-   "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: 501 mm.",
+   "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: Large.",
    "price": 39.12,
    "qty": 95,
    "images": [
@@ -5007,7 +5007,7 @@
    "source_sku": "DIY-INSULATION-006",
    "type": "simple",
    "category": "building-materials/insulation",
-   "name": "Brandt Compact Batt Or Board 86 mm",
+   "name": "Brandt Compact Insulation Batt Or Board Compact",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Pack",
@@ -5015,7 +5015,7 @@
     "length_mm": "86",
     "finish": "Textured"
    },
-   "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: 86 mm.",
+   "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: Compact.",
    "price": 27.7,
    "qty": 57,
    "images": [
@@ -5042,7 +5042,7 @@
    "source_sku": "DIY-INSULATION-007",
    "type": "simple",
    "category": "building-materials/insulation",
-   "name": "Yardline Compact Batt Or Board 314 mm",
+   "name": "Yardline Compact Insulation Batt Or Board Standard",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Pack",
@@ -5050,7 +5050,7 @@
     "length_mm": "314",
     "finish": "Mineral Matt"
    },
-   "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: 314 mm.",
+   "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: Standard.",
    "price": 94.74,
    "qty": 27,
    "images": [
@@ -5077,7 +5077,7 @@
    "source_sku": "DIY-INSULATION-008",
    "type": "simple",
    "category": "building-materials/insulation",
-   "name": "Fellcraft Plus Batt Or Board 630 mm",
+   "name": "Fellcraft Plus Insulation Batt Or Board Compact",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Pack",
@@ -5085,7 +5085,7 @@
     "length_mm": "630",
     "finish": "Smooth"
    },
-   "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: 630 mm.",
+   "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: Compact.",
    "price": 55.86,
    "qty": 14,
    "images": [
@@ -5112,7 +5112,7 @@
    "source_sku": "DIY-INSULATION-009",
    "type": "simple",
    "category": "building-materials/insulation",
-   "name": "Brackwater Compact Batt Or Board 257 mm",
+   "name": "Brackwater Compact Insulation Batt Or Board Standard",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Pack",
@@ -5120,7 +5120,7 @@
     "length_mm": "257",
     "finish": "Sawn"
    },
-   "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: 257 mm.",
+   "short_description": "Built for lofts, cavity walls and floors, this insulation batt or board is priced for crews that buy in quantity. Specification: Standard.",
    "price": 26.85,
    "qty": 92,
    "images": [
@@ -5147,7 +5147,7 @@
    "source_sku": "DIY-INSULATION-010",
    "type": "simple",
    "category": "building-materials/insulation",
-   "name": "Stonerow Compact Batt Or Board 202 mm",
+   "name": "Stonerow Plus Insulation Batt Or Board Extra Large",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Pack",
@@ -5155,7 +5155,7 @@
     "length_mm": "202",
     "finish": "Sawn"
    },
-   "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: 202 mm.",
+   "short_description": "A insulation batt or board for lofts, cavity walls and floors, priced for crews that buy in quantity. Specification: Extra Large.",
    "price": 102.25,
    "qty": 56,
    "images": [
@@ -5182,7 +5182,7 @@
    "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-005",
    "type": "simple",
    "category": "tools-workshop/cordless-drills-drivers",
-   "name": "Brandt Plus Drill Driver 12 V 12 V Cordless",
+   "name": "Brandt Plus Drill Driver 12 V Cordless",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Each",
@@ -5190,7 +5190,7 @@
     "length_mm": "410",
     "finish": "Brushed"
    },
-   "short_description": "Our Brandt drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 12 V 12 V Cordless.",
+   "short_description": "Our Brandt drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 12 V Cordless.",
    "price": 105.54,
    "qty": 51,
    "images": [
@@ -5221,7 +5221,7 @@
    "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-006",
    "type": "simple",
    "category": "tools-workshop/cordless-drills-drivers",
-   "name": "Yardline Plus Drill Driver 40 V 40 V Cordless",
+   "name": "Yardline Plus Drill Driver 40 V Cordless",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Each",
@@ -5229,7 +5229,7 @@
     "length_mm": "253",
     "finish": "Brushed"
    },
-   "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 40 V 40 V Cordless.",
+   "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 40 V Cordless.",
    "price": 160.57,
    "qty": 94,
    "images": [
@@ -5260,7 +5260,7 @@
    "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-007",
    "type": "simple",
    "category": "tools-workshop/cordless-drills-drivers",
-   "name": "Fellcraft Pro Drill Driver 230 V 230 V Corded",
+   "name": "Fellcraft Pro Drill Driver 230 V Corded",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Each",
@@ -5268,7 +5268,7 @@
     "length_mm": "165",
     "finish": "Matte"
    },
-   "short_description": "Our Fellcraft drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 230 V 230 V Corded.",
+   "short_description": "Our Fellcraft drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 230 V Corded.",
    "price": 195.68,
    "qty": 89,
    "images": [
@@ -5299,7 +5299,7 @@
    "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-008",
    "type": "simple",
    "category": "tools-workshop/cordless-drills-drivers",
-   "name": "Brackwater Pro Drill Driver 40 V 40 V Cordless",
+   "name": "Brackwater Trade Drill Driver 40 V Cordless",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Each",
@@ -5307,7 +5307,7 @@
     "length_mm": "272",
     "finish": "Matte"
    },
-   "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 40 V 40 V Cordless.",
+   "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 40 V Cordless.",
    "price": 58.69,
    "qty": 42,
    "images": [
@@ -5338,7 +5338,7 @@
    "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-009",
    "type": "simple",
    "category": "tools-workshop/cordless-drills-drivers",
-   "name": "Stonerow Plus Drill Driver 230 V 230 V Corded",
+   "name": "Stonerow Plus Drill Driver 230 V Corded",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Each",
@@ -5346,7 +5346,7 @@
     "length_mm": "710",
     "finish": "Matte"
    },
-   "short_description": "Our Stonerow drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 230 V 230 V Corded.",
+   "short_description": "Our Stonerow drill driver handles drilling and driving in timber, masonry and steel and is easy to handle and simple to store. Specification: 230 V Corded.",
    "price": 311.43,
    "qty": 69,
    "images": [
@@ -5377,7 +5377,7 @@
    "source_sku": "DIY-CORDLESS-DRILLS-DRIVERS-010",
    "type": "simple",
    "category": "tools-workshop/cordless-drills-drivers",
-   "name": "Brandt Plus Drill Driver 18 V 18 V Cordless",
+   "name": "Brandt Plus Drill Driver 18 V Cordless",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Each",
@@ -5385,7 +5385,7 @@
     "length_mm": "336",
     "finish": "Matte"
    },
-   "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 18 V 18 V Cordless.",
+   "short_description": "For drilling and driving in timber, masonry and steel: a drill driver that is easy to handle and simple to store. Specification: 18 V Cordless.",
    "price": 310.06,
    "qty": 58,
    "images": [
@@ -5416,7 +5416,7 @@
    "source_sku": "DIY-SAWS-CUTTING-TOOLS-005",
    "type": "simple",
    "category": "tools-workshop/saws-cutting-tools",
-   "name": "Yardline Pro Powered Saw 230 V 230 V Corded",
+   "name": "Yardline Pro Powered Saw 230 V Corded",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Each",
@@ -5424,7 +5424,7 @@
     "length_mm": "497",
     "finish": "Powder Coated"
    },
-   "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 230 V 230 V Corded.",
+   "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 230 V Corded.",
    "price": 336.07,
    "qty": 44,
    "images": [
@@ -5454,7 +5454,7 @@
    "source_sku": "DIY-SAWS-CUTTING-TOOLS-006",
    "type": "simple",
    "category": "tools-workshop/saws-cutting-tools",
-   "name": "Fellcraft Trade Powered Saw 18 V 18 V Cordless",
+   "name": "Fellcraft Trade Powered Saw 18 V Cordless",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Each",
@@ -5462,7 +5462,7 @@
     "length_mm": "319",
     "finish": "Polished"
    },
-   "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 18 V 18 V Cordless.",
+   "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 18 V Cordless.",
    "price": 61.37,
    "qty": 65,
    "images": [
@@ -5492,7 +5492,7 @@
    "source_sku": "DIY-SAWS-CUTTING-TOOLS-007",
    "type": "simple",
    "category": "tools-workshop/saws-cutting-tools",
-   "name": "Brackwater Trade Powered Saw 12 V 12 V Cordless",
+   "name": "Brackwater Trade Powered Saw 12 V Cordless",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Each",
@@ -5500,7 +5500,7 @@
     "length_mm": "282",
     "finish": "Polished"
    },
-   "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 12 V 12 V Cordless.",
+   "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 12 V Cordless.",
    "price": 350.39,
    "qty": 64,
    "images": [
@@ -5530,7 +5530,7 @@
    "source_sku": "DIY-SAWS-CUTTING-TOOLS-008",
    "type": "simple",
    "category": "tools-workshop/saws-cutting-tools",
-   "name": "Stonerow Trade Powered Saw 18 V 18 V Cordless",
+   "name": "Stonerow Trade Powered Saw 18 V Cordless",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Each",
@@ -5538,7 +5538,7 @@
     "length_mm": "301",
     "finish": "Brushed"
    },
-   "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 18 V 18 V Cordless.",
+   "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 18 V Cordless.",
    "price": 274.69,
    "qty": 55,
    "images": [
@@ -5568,7 +5568,7 @@
    "source_sku": "DIY-SAWS-CUTTING-TOOLS-009",
    "type": "simple",
    "category": "tools-workshop/saws-cutting-tools",
-   "name": "Brandt Pro Powered Saw 12 V 12 V Cordless",
+   "name": "Brandt Pro Powered Saw 12 V Cordless",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Each",
@@ -5576,7 +5576,7 @@
     "length_mm": "224",
     "finish": "Brushed"
    },
-   "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 12 V 12 V Cordless.",
+   "short_description": "Built for straight, mitre and curved cuts, this powered saw is a dependable choice for trade and serious DIY. Specification: 12 V Cordless.",
    "price": 531.16,
    "qty": 33,
    "images": [
@@ -5606,7 +5606,7 @@
    "source_sku": "DIY-SAWS-CUTTING-TOOLS-010",
    "type": "simple",
    "category": "tools-workshop/saws-cutting-tools",
-   "name": "Yardline Trade Powered Saw 40 V 40 V Cordless",
+   "name": "Yardline Plus Powered Saw 40 V Cordless",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Each",
@@ -5614,7 +5614,7 @@
     "length_mm": "691",
     "finish": "Brushed"
    },
-   "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 40 V 40 V Cordless.",
+   "short_description": "A powered saw for straight, mitre and curved cuts, a dependable choice for trade and serious DIY. Specification: 40 V Cordless.",
    "price": 673.59,
    "qty": 97,
    "images": [
@@ -5644,7 +5644,7 @@
    "source_sku": "DIY-HAND-TOOLS-005",
    "type": "simple",
    "category": "tools-workshop/hand-tools",
-   "name": "Fellcraft Site Hand Tool 148 mm",
+   "name": "Fellcraft Site Hand Tool Extra Large",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Set",
@@ -5652,7 +5652,7 @@
     "length_mm": "148",
     "finish": "Polished"
    },
-   "short_description": "Our Fellcraft hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: 148 mm.",
+   "short_description": "Our Fellcraft hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: Extra Large.",
    "price": 119.84,
    "qty": 68,
    "images": [
@@ -5681,7 +5681,7 @@
    "source_sku": "DIY-HAND-TOOLS-006",
    "type": "simple",
    "category": "tools-workshop/hand-tools",
-   "name": "Brackwater Site Hand Tool 390 mm",
+   "name": "Brackwater Site Hand Tool Standard",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Set",
@@ -5689,7 +5689,7 @@
     "length_mm": "390",
     "finish": "Polished"
    },
-   "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: 390 mm.",
+   "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: Standard.",
    "price": 148.34,
    "qty": 21,
    "images": [
@@ -5718,7 +5718,7 @@
    "source_sku": "DIY-HAND-TOOLS-007",
    "type": "simple",
    "category": "tools-workshop/hand-tools",
-   "name": "Stonerow Site Hand Tool 428 mm",
+   "name": "Stonerow Site Hand Tool Compact",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Set",
@@ -5726,7 +5726,7 @@
     "length_mm": "428",
     "finish": "Powder Coated"
    },
-   "short_description": "Our Stonerow hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: 428 mm.",
+   "short_description": "Our Stonerow hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: Compact.",
    "price": 100.92,
    "qty": 34,
    "images": [
@@ -5755,7 +5755,7 @@
    "source_sku": "DIY-HAND-TOOLS-008",
    "type": "simple",
    "category": "tools-workshop/hand-tools",
-   "name": "Brandt Site Hand Tool 82 mm",
+   "name": "Brandt Compact Hand Tool Standard",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Set",
@@ -5763,7 +5763,7 @@
     "length_mm": "82",
     "finish": "Rubber Overmould"
    },
-   "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: 82 mm.",
+   "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: Standard.",
    "price": 109.52,
    "qty": 49,
    "images": [
@@ -5792,7 +5792,7 @@
    "source_sku": "DIY-HAND-TOOLS-009",
    "type": "simple",
    "category": "tools-workshop/hand-tools",
-   "name": "Yardline Site Hand Tool 536 mm",
+   "name": "Yardline Site Hand Tool Compact",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Set",
@@ -5800,7 +5800,7 @@
     "length_mm": "536",
     "finish": "Powder Coated"
    },
-   "short_description": "Our Yardline hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: 536 mm.",
+   "short_description": "Our Yardline hand tool handles the everyday kit in the van and is priced for crews that buy in quantity. Specification: Compact.",
    "price": 126.62,
    "qty": 99,
    "images": [
@@ -5829,7 +5829,7 @@
    "source_sku": "DIY-HAND-TOOLS-010",
    "type": "simple",
    "category": "tools-workshop/hand-tools",
-   "name": "Fellcraft Site Hand Tool 461 mm",
+   "name": "Fellcraft Compact Hand Tool Large",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Set",
@@ -5837,7 +5837,7 @@
     "length_mm": "461",
     "finish": "Brushed"
    },
-   "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: 461 mm.",
+   "short_description": "For the everyday kit in the van: a hand tool that is priced for crews that buy in quantity. Specification: Large.",
    "price": 49.74,
    "qty": 95,
    "images": [
@@ -5866,7 +5866,7 @@
    "source_sku": "DIY-MEASURING-LAYOUT-005",
    "type": "simple",
    "category": "tools-workshop/measuring-layout",
-   "name": "Brackwater Compact Measuring Tool 303 mm",
+   "name": "Brackwater Compact Measuring Tool Extra Large",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Each",
@@ -5874,7 +5874,7 @@
     "length_mm": "303",
     "finish": "Rubber Overmould"
    },
-   "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: 303 mm.",
+   "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: Extra Large.",
    "price": 130.73,
    "qty": 53,
    "images": [
@@ -5902,7 +5902,7 @@
    "source_sku": "DIY-MEASURING-LAYOUT-006",
    "type": "simple",
    "category": "tools-workshop/measuring-layout",
-   "name": "Stonerow Compact Measuring Tool 587 mm",
+   "name": "Stonerow Compact Measuring Tool Standard",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Each",
@@ -5910,7 +5910,7 @@
     "length_mm": "587",
     "finish": "Polished"
    },
-   "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: 587 mm.",
+   "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: Standard.",
    "price": 100.75,
    "qty": 72,
    "images": [
@@ -5938,7 +5938,7 @@
    "source_sku": "DIY-MEASURING-LAYOUT-007",
    "type": "simple",
    "category": "tools-workshop/measuring-layout",
-   "name": "Brandt Compact Measuring Tool 255 mm",
+   "name": "Brandt Compact Measuring Tool Compact",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Each",
@@ -5946,7 +5946,7 @@
     "length_mm": "255",
     "finish": "Brushed"
    },
-   "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: 255 mm.",
+   "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: Compact.",
    "price": 383.28,
    "qty": 97,
    "images": [
@@ -5974,7 +5974,7 @@
    "source_sku": "DIY-MEASURING-LAYOUT-008",
    "type": "simple",
    "category": "tools-workshop/measuring-layout",
-   "name": "Yardline Compact Measuring Tool 532 mm",
+   "name": "Yardline Plus Measuring Tool Standard",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Each",
@@ -5982,7 +5982,7 @@
     "length_mm": "532",
     "finish": "Brushed"
    },
-   "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: 532 mm.",
+   "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: Standard.",
    "price": 209.21,
    "qty": 100,
    "images": [
@@ -6010,7 +6010,7 @@
    "source_sku": "DIY-MEASURING-LAYOUT-009",
    "type": "simple",
    "category": "tools-workshop/measuring-layout",
-   "name": "Fellcraft Compact Measuring Tool 510 mm",
+   "name": "Fellcraft Compact Measuring Tool Compact",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Each",
@@ -6018,7 +6018,7 @@
     "length_mm": "510",
     "finish": "Brushed"
    },
-   "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: 510 mm.",
+   "short_description": "Built for setting out, levelling and marking, this measuring tool is made to last through daily site use. Specification: Compact.",
    "price": 169.95,
    "qty": 74,
    "images": [
@@ -6046,7 +6046,7 @@
    "source_sku": "DIY-MEASURING-LAYOUT-010",
    "type": "simple",
    "category": "tools-workshop/measuring-layout",
-   "name": "Brackwater Compact Measuring Tool 158 mm",
+   "name": "Brackwater Plus Measuring Tool Large",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Each",
@@ -6054,7 +6054,7 @@
     "length_mm": "158",
     "finish": "Polished"
    },
-   "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: 158 mm.",
+   "short_description": "A measuring tool for setting out, levelling and marking, made to last through daily site use. Specification: Large.",
    "price": 66.22,
    "qty": 90,
    "images": [
@@ -6466,7 +6466,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-001",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Brandt Wall Plug and Anchor Pack of 25 917 kg",
+   "name": "Brandt Wall Plug and Anchor Pack of 25",
    "brand": "Brandt",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 25.",
    "price": 20.46,
@@ -6496,7 +6496,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-002",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Yardline Wall Plug and Anchor Pack of 4 241 kg",
+   "name": "Yardline Wall Plug and Anchor Pack of 4",
    "brand": "Yardline",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 4.",
    "price": 46.74,
@@ -6526,7 +6526,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-003",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Fellcraft Wall Plug and Anchor Pack of 10 390 kg",
+   "name": "Fellcraft Wall Plug and Anchor Pack of 10",
    "brand": "Fellcraft",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 10.",
    "price": 41.35,
@@ -6556,7 +6556,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-004",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Brackwater Wall Plug and Anchor Pack of 10 392 kg",
+   "name": "Brackwater Wall Plug and Anchor Pack of 10",
    "brand": "Brackwater",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 10.",
    "price": 19.34,
@@ -6586,7 +6586,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-005",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Stonerow Wall Plug and Anchor Pack of 4 974 kg",
+   "name": "Stonerow Wall Plug and Anchor Pack of 4",
    "brand": "Stonerow",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 4.",
    "price": 5.29,
@@ -6616,7 +6616,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-006",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Brandt Wall Plug and Anchor Pack of 25 15 kg",
+   "name": "Brandt Plus Wall Plug and Anchor Pack of 25",
    "brand": "Brandt",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 25.",
    "price": 26.96,
@@ -6646,7 +6646,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-007",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Yardline Wall Plug and Anchor Pack of 50 939 kg",
+   "name": "Yardline Wall Plug and Anchor Pack of 50",
    "brand": "Yardline",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 50.",
    "price": 11.45,
@@ -6676,7 +6676,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-008",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Fellcraft Wall Plug and Anchor Pack of 25 1127 kg",
+   "name": "Fellcraft Wall Plug and Anchor Pack of 25",
    "brand": "Fellcraft",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 25.",
    "price": 18.89,
@@ -6706,7 +6706,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-009",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Brackwater Wall Plug and Anchor Pack of 50 198 kg",
+   "name": "Brackwater Wall Plug and Anchor Pack of 50",
    "brand": "Brackwater",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 50.",
    "price": 18.66,
@@ -6736,7 +6736,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-010",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Stonerow Wall Plug and Anchor Pack of 10 307 kg",
+   "name": "Stonerow Wall Plug and Anchor Pack of 10",
    "brand": "Stonerow",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 10.",
    "price": 27.86,
@@ -6766,7 +6766,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-011",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Brandt Wall Plug and Anchor Pack of 4 1026 kg",
+   "name": "Brandt Wall Plug and Anchor Pack of 4",
    "brand": "Brandt",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 4.",
    "price": 36.17,
@@ -6796,7 +6796,7 @@
    "source_sku": "DIY-WALL-PLUGS-ANCHORS-012",
    "type": "simple",
    "category": "tools-workshop/wall-plugs-anchors",
-   "name": "Yardline Wall Plug and Anchor Pack of 25 855 kg",
+   "name": "Yardline Wall Plug and Anchor Pack of 25",
    "brand": "Yardline",
    "short_description": "Wall plugs and anchors for fixing shelves, rails and brackets, with the drill diameter marked on the pack. Specification: Pack of 25.",
    "price": 6.63,
@@ -7258,7 +7258,7 @@
    "source_sku": "DIY-PAINTING-TOOLS-005",
    "type": "simple",
    "category": "paint-decorating/painting-tools",
-   "name": "Yardline Trade Decorating Tool 552 mm",
+   "name": "Yardline Trade Decorating Tool Extra Large",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Set",
@@ -7266,7 +7266,7 @@
     "length_mm": "552",
     "finish": "Matt"
    },
-   "short_description": "Our Yardline decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: 552 mm.",
+   "short_description": "Our Yardline decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: Extra Large.",
    "price": 59.48,
    "qty": 94,
    "images": [
@@ -7293,7 +7293,7 @@
    "source_sku": "DIY-PAINTING-TOOLS-006",
    "type": "simple",
    "category": "paint-decorating/painting-tools",
-   "name": "Fellcraft Site Decorating Tool 569 mm",
+   "name": "Fellcraft Site Decorating Tool Standard",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Set",
@@ -7301,7 +7301,7 @@
     "length_mm": "569",
     "finish": "Satin"
    },
-   "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: 569 mm.",
+   "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: Standard.",
    "price": 75.44,
    "qty": 20,
    "images": [
@@ -7328,7 +7328,7 @@
    "source_sku": "DIY-PAINTING-TOOLS-007",
    "type": "simple",
    "category": "paint-decorating/painting-tools",
-   "name": "Brackwater Site Decorating Tool 630 mm",
+   "name": "Brackwater Site Decorating Tool Compact",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Set",
@@ -7336,7 +7336,7 @@
     "length_mm": "630",
     "finish": "Matt"
    },
-   "short_description": "Our Brackwater decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: 630 mm.",
+   "short_description": "Our Brackwater decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: Compact.",
    "price": 11.15,
    "qty": 78,
    "images": [
@@ -7363,7 +7363,7 @@
    "source_sku": "DIY-PAINTING-TOOLS-008",
    "type": "simple",
    "category": "paint-decorating/painting-tools",
-   "name": "Stonerow Site Decorating Tool 509 mm",
+   "name": "Stonerow Site Decorating Tool Standard",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Set",
@@ -7371,7 +7371,7 @@
     "length_mm": "509",
     "finish": "Satin"
    },
-   "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: 509 mm.",
+   "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: Standard.",
    "price": 69.3,
    "qty": 91,
    "images": [
@@ -7398,7 +7398,7 @@
    "source_sku": "DIY-PAINTING-TOOLS-009",
    "type": "simple",
    "category": "paint-decorating/painting-tools",
-   "name": "Brandt Trade Decorating Tool 527 mm",
+   "name": "Brandt Trade Decorating Tool Compact",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Set",
@@ -7406,7 +7406,7 @@
     "length_mm": "527",
     "finish": "Satin"
    },
-   "short_description": "Our Brandt decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: 527 mm.",
+   "short_description": "Our Brandt decorating tool handles cutting in, rolling and clean up and is made to last through daily site use. Specification: Compact.",
    "price": 58.52,
    "qty": 59,
    "images": [
@@ -7433,7 +7433,7 @@
    "source_sku": "DIY-PAINTING-TOOLS-010",
    "type": "simple",
    "category": "paint-decorating/painting-tools",
-   "name": "Yardline Site Decorating Tool 649 mm",
+   "name": "Yardline Compact Decorating Tool Large",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Set",
@@ -7441,7 +7441,7 @@
     "length_mm": "649",
     "finish": "Ultra Matt"
    },
-   "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: 649 mm.",
+   "short_description": "For cutting in, rolling and clean up: a decorating tool that is made to last through daily site use. Specification: Large.",
    "price": 73.25,
    "qty": 20,
    "images": [
@@ -7900,7 +7900,7 @@
    "source_sku": "DIY-WORK-LIGHTS-005",
    "type": "simple",
    "category": "electrical-lighting/work-lights",
-   "name": "Stonerow Pro Work Light 18 V 18 V Cordless",
+   "name": "Stonerow Pro Work Light 18 V Cordless",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Each",
@@ -7908,7 +7908,7 @@
     "length_mm": "430",
     "finish": "Clear"
    },
-   "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 18 V 18 V Cordless.",
+   "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 18 V Cordless.",
    "price": 110.48,
    "qty": 35,
    "images": [
@@ -7938,7 +7938,7 @@
    "source_sku": "DIY-WORK-LIGHTS-006",
    "type": "simple",
    "category": "electrical-lighting/work-lights",
-   "name": "Brandt Pro Work Light 230 V 230 V Corded",
+   "name": "Brandt Pro Work Light 230 V Corded",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Each",
@@ -7946,7 +7946,7 @@
     "length_mm": "569",
     "finish": "Matt"
    },
-   "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 230 V 230 V Corded.",
+   "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 230 V Corded.",
    "price": 50.67,
    "qty": 59,
    "images": [
@@ -7976,7 +7976,7 @@
    "source_sku": "DIY-WORK-LIGHTS-007",
    "type": "simple",
    "category": "electrical-lighting/work-lights",
-   "name": "Yardline Pro Work Light 40 V 40 V Cordless",
+   "name": "Yardline Pro Work Light 40 V Cordless",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Each",
@@ -7984,7 +7984,7 @@
     "length_mm": "496",
     "finish": "Clear"
    },
-   "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 40 V 40 V Cordless.",
+   "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 40 V Cordless.",
    "price": 260.39,
    "qty": 58,
    "images": [
@@ -8014,7 +8014,7 @@
    "source_sku": "DIY-WORK-LIGHTS-008",
    "type": "simple",
    "category": "electrical-lighting/work-lights",
-   "name": "Fellcraft Trade Work Light 230 V 230 V Corded",
+   "name": "Fellcraft Trade Work Light 230 V Corded",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Each",
@@ -8022,7 +8022,7 @@
     "length_mm": "698",
     "finish": "Brushed"
    },
-   "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 230 V 230 V Corded.",
+   "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 230 V Corded.",
    "price": 87.71,
    "qty": 63,
    "images": [
@@ -8052,7 +8052,7 @@
    "source_sku": "DIY-WORK-LIGHTS-009",
    "type": "simple",
    "category": "electrical-lighting/work-lights",
-   "name": "Brackwater Pro Work Light 40 V 40 V Cordless",
+   "name": "Brackwater Pro Work Light 40 V Cordless",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Each",
@@ -8060,7 +8060,7 @@
     "length_mm": "205",
     "finish": "Powder Coated"
    },
-   "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 40 V 40 V Cordless.",
+   "short_description": "Built for lighting a site or workshop after dark, this work light is a dependable choice for trade and serious DIY. Specification: 40 V Cordless.",
    "price": 104.65,
    "qty": 86,
    "images": [
@@ -8090,7 +8090,7 @@
    "source_sku": "DIY-WORK-LIGHTS-010",
    "type": "simple",
    "category": "electrical-lighting/work-lights",
-   "name": "Stonerow Pro Work Light 12 V 12 V Cordless",
+   "name": "Stonerow Plus Work Light 12 V Cordless",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Each",
@@ -8098,7 +8098,7 @@
     "length_mm": "547",
     "finish": "Brushed"
    },
-   "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 12 V 12 V Cordless.",
+   "short_description": "A work light for lighting a site or workshop after dark, a dependable choice for trade and serious DIY. Specification: 12 V Cordless.",
    "price": 106.95,
    "qty": 97,
    "images": [
@@ -8332,7 +8332,7 @@
    "source_sku": "DIY-HAND-GARDEN-TOOLS-005",
    "type": "simple",
    "category": "garden-site/hand-garden-tools",
-   "name": "Yardline Site Garden Hand Tool 204 mm",
+   "name": "Yardline Site Garden Hand Tool Large",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Each",
@@ -8340,7 +8340,7 @@
     "length_mm": "204",
     "finish": "Oiled"
    },
-   "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: 204 mm.",
+   "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: Large.",
    "price": 64.04,
    "qty": 21,
    "images": [
@@ -8368,7 +8368,7 @@
    "source_sku": "DIY-HAND-GARDEN-TOOLS-006",
    "type": "simple",
    "category": "garden-site/hand-garden-tools",
-   "name": "Fellcraft Compact Garden Hand Tool 214 mm",
+   "name": "Fellcraft Compact Garden Hand Tool Compact",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Each",
@@ -8376,7 +8376,7 @@
     "length_mm": "214",
     "finish": "Natural"
    },
-   "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: 214 mm.",
+   "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: Compact.",
    "price": 118.13,
    "qty": 74,
    "images": [
@@ -8404,7 +8404,7 @@
    "source_sku": "DIY-HAND-GARDEN-TOOLS-007",
    "type": "simple",
    "category": "garden-site/hand-garden-tools",
-   "name": "Brackwater Compact Garden Hand Tool 689 mm",
+   "name": "Brackwater Compact Garden Hand Tool Standard",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Each",
@@ -8412,7 +8412,7 @@
     "length_mm": "689",
     "finish": "Natural"
    },
-   "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: 689 mm.",
+   "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: Standard.",
    "price": 70.67,
    "qty": 19,
    "images": [
@@ -8440,7 +8440,7 @@
    "source_sku": "DIY-HAND-GARDEN-TOOLS-008",
    "type": "simple",
    "category": "garden-site/hand-garden-tools",
-   "name": "Stonerow Compact Garden Hand Tool 484 mm",
+   "name": "Stonerow Compact Garden Hand Tool Compact",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Each",
@@ -8448,7 +8448,7 @@
     "length_mm": "484",
     "finish": "Galvanised"
    },
-   "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: 484 mm.",
+   "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: Compact.",
    "price": 13.04,
    "qty": 50,
    "images": [
@@ -8476,7 +8476,7 @@
    "source_sku": "DIY-HAND-GARDEN-TOOLS-009",
    "type": "simple",
    "category": "garden-site/hand-garden-tools",
-   "name": "Brandt Site Garden Hand Tool 364 mm",
+   "name": "Brandt Site Garden Hand Tool Standard",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Each",
@@ -8484,7 +8484,7 @@
     "length_mm": "364",
     "finish": "Oiled"
    },
-   "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: 364 mm.",
+   "short_description": "Built for digging, pruning and tidying, this garden hand tool is made to last through daily site use. Specification: Standard.",
    "price": 44.22,
    "qty": 19,
    "images": [
@@ -8512,7 +8512,7 @@
    "source_sku": "DIY-HAND-GARDEN-TOOLS-010",
    "type": "simple",
    "category": "garden-site/hand-garden-tools",
-   "name": "Yardline Compact Garden Hand Tool 409 mm",
+   "name": "Yardline Plus Garden Hand Tool Extra Large",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Each",
@@ -8520,7 +8520,7 @@
     "length_mm": "409",
     "finish": "Textured"
    },
-   "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: 409 mm.",
+   "short_description": "A garden hand tool for digging, pruning and tidying, made to last through daily site use. Specification: Extra Large.",
    "price": 118.53,
    "qty": 39,
    "images": [
@@ -8548,7 +8548,7 @@
    "source_sku": "DIY-SAFETY-WORKWEAR-PPE-005",
    "type": "simple",
    "category": "garden-site/safety-workwear-ppe",
-   "name": "Fellcraft Plus Personal Protective Product 713 mm",
+   "name": "Fellcraft Plus Personal Protective Product Extra Large",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Each",
@@ -8556,7 +8556,7 @@
     "length_mm": "713",
     "finish": "Natural"
    },
-   "short_description": "Our Fellcraft personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: 713 mm.",
+   "short_description": "Our Fellcraft personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: Extra Large.",
    "price": 184.22,
    "qty": 34,
    "images": [
@@ -8583,7 +8583,7 @@
    "source_sku": "DIY-SAFETY-WORKWEAR-PPE-006",
    "type": "simple",
    "category": "garden-site/safety-workwear-ppe",
-   "name": "Brackwater Plus Personal Protective Product 303 mm",
+   "name": "Brackwater Plus Personal Protective Product Standard",
    "brand": "Brackwater",
    "facts": {
     "unit_of_sale": "Each",
@@ -8591,7 +8591,7 @@
     "length_mm": "303",
     "finish": "Powder Coated"
    },
-   "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: 303 mm.",
+   "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: Standard.",
    "price": 136.2,
    "qty": 70,
    "images": [
@@ -8618,7 +8618,7 @@
    "source_sku": "DIY-SAFETY-WORKWEAR-PPE-007",
    "type": "simple",
    "category": "garden-site/safety-workwear-ppe",
-   "name": "Stonerow Plus Personal Protective Product 530 mm",
+   "name": "Stonerow Plus Personal Protective Product Compact",
    "brand": "Stonerow",
    "facts": {
     "unit_of_sale": "Each",
@@ -8626,7 +8626,7 @@
     "length_mm": "530",
     "finish": "Oiled"
    },
-   "short_description": "Our Stonerow personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: 530 mm.",
+   "short_description": "Our Stonerow personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: Compact.",
    "price": 42.05,
    "qty": 12,
    "images": [
@@ -8653,7 +8653,7 @@
    "source_sku": "DIY-SAFETY-WORKWEAR-PPE-008",
    "type": "simple",
    "category": "garden-site/safety-workwear-ppe",
-   "name": "Brandt Plus Personal Protective Product 719 mm",
+   "name": "Brandt Compact Personal Protective Product Standard",
    "brand": "Brandt",
    "facts": {
     "unit_of_sale": "Each",
@@ -8661,7 +8661,7 @@
     "length_mm": "719",
     "finish": "Oiled"
    },
-   "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: 719 mm.",
+   "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: Standard.",
    "price": 212.74,
    "qty": 26,
    "images": [
@@ -8688,7 +8688,7 @@
    "source_sku": "DIY-SAFETY-WORKWEAR-PPE-009",
    "type": "simple",
    "category": "garden-site/safety-workwear-ppe",
-   "name": "Yardline Plus Personal Protective Product 460 mm",
+   "name": "Yardline Plus Personal Protective Product Compact",
    "brand": "Yardline",
    "facts": {
     "unit_of_sale": "Each",
@@ -8696,7 +8696,7 @@
     "length_mm": "460",
     "finish": "Natural"
    },
-   "short_description": "Our Yardline personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: 460 mm.",
+   "short_description": "Our Yardline personal protective product handles staying protected on site and is a dependable choice for trade and serious DIY. Specification: Compact.",
    "price": 77.97,
    "qty": 36,
    "images": [
@@ -8723,7 +8723,7 @@
    "source_sku": "DIY-SAFETY-WORKWEAR-PPE-010",
    "type": "simple",
    "category": "garden-site/safety-workwear-ppe",
-   "name": "Fellcraft Plus Personal Protective Product 539 mm",
+   "name": "Fellcraft Compact Personal Protective Product Large",
    "brand": "Fellcraft",
    "facts": {
     "unit_of_sale": "Each",
@@ -8731,7 +8731,7 @@
     "length_mm": "539",
     "finish": "Galvanised"
    },
-   "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: 539 mm.",
+   "short_description": "For staying protected on site: a personal protective product that is a dependable choice for trade and serious DIY. Specification: Large.",
    "price": 148.35,
    "qty": 77,
    "images": [
