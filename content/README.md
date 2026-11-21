@@ -22,11 +22,12 @@ Content is plain HTML, written for Nebula Free: no builder output, no Pro featur
 | landing-pages/landing-pages.json | 3 landing pages, one disabled | Content, Landing Pages (free: HTML only) |
 | landing-pages/*.html | Landing page bodies | Landing Pages |
 | labels/labels.json | 4 product labels: Bestseller (manual), New, Sale (20% minimum discount), Out of stock | Catalog, Product Labels |
-| seo/url-rewrites.json | 3 custom URL rewrites (two permanent, one temporary) on the default store view | Marketing, SEO and Search, URL Rewrites |
+| seo/url-rewrites.json | 3 custom URL rewrites (two permanent, one temporary) on every sample store view | Marketing, SEO and Search, URL Rewrites |
 | media/slots.json | 10 image slots with size, alt text, where each is used and the source image it reuses | Content, Media library |
 | catalog/categories.json | 5 top categories, 18 subcategories, with source keys and images | Catalog, Categories |
 | catalog/products.json | 217 products (184 simple, 14 configurable, 11 bundle, 7 grouped, 1 virtual) plus 99 configurable children and bundle or grouped members, each with its source SKU, source image paths and filterable details | Catalog, Products |
 | catalog/details.json | 20 filterable product details (pack weight, project area, finish and so on) with their options, in sidebar order; each leaf category uses six or seven | Stores, Attributes |
+| i18n/&lt;locale&gt;.json | Dutch, German and Polish text for every translatable string, keyed like the English source, with the hash of the English text each one was made from. Glossaries and the Dutch review notes sit next to them | Store views per language |
 | catalog/showcase.json | Which products carry each label, the hand sorted category and the products each landing page features | Product Labels, Landing Pages, Merchandiser |
 
 ## Conventions

@@ -12,6 +12,7 @@ use Nebula\ProductLabel\Api\V1\LabelRepositoryInterface;
 use Nebula\SampleData\Model\ContentSource;
 use Nebula\SampleData\Model\ProfileMaterializer;
 use Nebula\SampleData\Model\RefreshMode;
+use Nebula\SampleData\Model\Translations;
 use Siteation\Seed\Model\Generator\CmsGenerator;
 use Siteation\Seed\Model\Run\RunContext;
 use Siteation\Seed\Model\Tracking\EntityTracker;
@@ -20,7 +21,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 /**
  * Creates the product labels from content/labels. The content names positions and colours in
  * neutral words, which are mapped onto the label module's vocabulary here. Runs after the CMS phase,
- * when the catalog exists.
+ * when the catalog exists. Each translated language gets its own label, assigned to that language's views.
  */
 class SeedLabels
 {
@@ -39,10 +40,10 @@ class SeedLabels
         'out-of-stock' => LabelInterface::SOURCE_OUT_OF_STOCK,
     ];
     private const SURFACES = ['listing' => LabelInterface::SURFACE_LISTING, 'product' => LabelInterface::SURFACE_PDP];
-    private const ALL_STORES = 0;
 
     public function __construct(
         private readonly ContentSource $content,
+        private readonly Translations $translations,
         private readonly LabelRepositoryInterface $repository,
         private readonly LabelInterfaceFactory $factory,
         private readonly ProductRepositoryInterface $productRepository,
@@ -66,36 +67,68 @@ class SeedLabels
         }
 
         $created = 0;
+        $viewLocales = $context->getStore()?->viewLocales ?? [];
         foreach ((array) $this->content->json('labels/labels.json')['labels'] as $definition) {
             $code = (string) $definition['code'];
-            if ($this->tracker->findEntityId($profile, self::TYPE, $code) !== null) {
-                continue;
-            }
+            $translations = $this->translations->fields('label.' . $code, ['text']);
+            foreach (Translations::variants($viewLocales, $translations) as $variant) {
+                $naturalKey = $variant['locale'] === '' ? $code : $code . ':' . $variant['locale'];
+                $trackedId = $this->tracker->findEntityId($profile, self::TYPE, $naturalKey);
+                if ($trackedId !== null) {
+                    if ($variant['locale'] === '') {
+                        $this->narrowAllViews((int) $trackedId, $variant['stores']);
+                    }
+                    continue;
+                }
+                $text = $variant['fields']['text'] ?? (string) $definition['text'];
+                $name = ucfirst(str_replace('-', ' ', $code)) . ($variant['locale'] === '' ? '' : ' (' . $variant['locale'] . ')');
 
-            $label = $this->factory->create();
-            $label->setName(ucfirst(str_replace('-', ' ', $code)))
-                ->setIsActive((bool) $definition['is_active'])
-                ->setType(LabelInterface::TYPE_TEXT)
-                ->setText((string) preg_replace('/\{\{(\w+)\}\}/', '{$1}', (string) $definition['text']))
-                ->setTone(self::TONES[$code] ?? 'dark')
-                ->setPosition(self::POSITIONS[$definition['position']] ?? LabelInterface::POSITION_TOP_START)
-                ->setSurfaces($this->surfaces((array) $definition['show_on']))
-                ->setSource(self::SOURCES[$code] ?? LabelInterface::SOURCE_MANUAL)
-                ->setStoreIds([self::ALL_STORES]);
-            if (($definition['condition']['field'] ?? '') === 'discount_percent') {
-                $label->setSaleMinPercent((int) $definition['condition']['value']);
-            }
-            if ($definition['type'] === 'manual') {
-                $label->setProductIds($this->productIds((array) ($definition['assign_skus'] ?? [])));
-            }
+                $label = $this->factory->create();
+                $label->setName($name)
+                    ->setIsActive((bool) $definition['is_active'])
+                    ->setType(LabelInterface::TYPE_TEXT)
+                    ->setText((string) preg_replace('/\{\{(\w+)\}\}/', '{$1}', $text))
+                    ->setTone(self::TONES[$code] ?? 'dark')
+                    ->setPosition(self::POSITIONS[$definition['position']] ?? LabelInterface::POSITION_TOP_START)
+                    ->setSurfaces($this->surfaces((array) $definition['show_on']))
+                    ->setSource(self::SOURCES[$code] ?? LabelInterface::SOURCE_MANUAL)
+                    ->setStoreIds($variant['stores']);
+                if (($definition['condition']['field'] ?? '') === 'discount_percent') {
+                    $label->setSaleMinPercent((int) $definition['condition']['value']);
+                }
+                if ($definition['type'] === 'manual') {
+                    $label->setProductIds($this->productIds((array) ($definition['assign_skus'] ?? [])));
+                }
 
-            $saved = $this->repository->save($label);
-            $this->tracker->record($context->runId, $profile, self::TYPE, (string) $saved->getLabelId(), $code);
-            $created++;
+                $saved = $this->repository->save($label);
+                $this->tracker->record($context->runId, $profile, self::TYPE, (string) $saved->getLabelId(), $naturalKey);
+                $created++;
+            }
         }
         $output->writeln(sprintf('  <info>Product labels: %d created.</info>', $created));
 
         return $result;
+    }
+
+    /**
+     * Moves a base label an older sample put on all views onto the views without a translation,
+     * so a translated view shows only its own label.
+     *
+     * @param int $labelId
+     * @param int[] $stores
+     * @return void
+     */
+    private function narrowAllViews(int $labelId, array $stores): void
+    {
+        try {
+            $label = $this->repository->getById($labelId);
+        } catch (NoSuchEntityException) {
+            return;
+        }
+        if (array_map('intval', $label->getStoreIds()) !== [0] || in_array(0, $stores, true)) {
+            return;
+        }
+        $this->repository->save($label->setStoreIds($stores));
     }
 
     /**

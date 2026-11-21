@@ -18,6 +18,7 @@ class ProfileMaterializer
 
     public function __construct(
         private readonly ContentSource $content,
+        private readonly Translations $translations,
         private readonly DirectoryList $directoryList
     ) {
     }
@@ -31,7 +32,12 @@ class ProfileMaterializer
         $data = $static->toArray();
         $data['categories'] = $this->content->categories();
         $data['attributes'] = $this->content->attributes();
-        $data['cms'] = $this->content->cms();
+        $data['cms'] = $this->translations->withCms($this->content->cms());
+        $data['i18n'] = $this->translations->seedI18n();
+        $data['config']['views'] = array_replace_recursive(
+            $this->translations->configViews($data['config']['values'] ?? [], $this->viewLocales($data['store'] ?? [])),
+            $data['config']['views'] ?? []
+        );
         $data['extras']['email_templates'] = $this->content->emailTemplates();
         $data['extras'] = $this->withAdminPasswords($data['extras'] ?? []);
         $data['products'] = $data['products'] + ['positions' => $this->content->positions()];
@@ -54,6 +60,20 @@ class ProfileMaterializer
         foreach ([$root . '/' . self::IMPORT_IMAGES, $this->directoryList->getPath(DirectoryList::VAR_DIR) . '/nebula-sample'] as $dir) {
             $this->removeDir($dir);
         }
+    }
+
+    /**
+     * @param array<string, mixed> $store the store.json section
+     * @return array<string, string> extra view code => locale
+     */
+    private function viewLocales(array $store): array
+    {
+        $locales = [];
+        foreach ((array) ($store['views'] ?? []) as $view) {
+            $locales[(string) $view['code']] = (string) $view['locale'];
+        }
+
+        return $locales;
     }
 
     /**

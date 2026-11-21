@@ -13,6 +13,7 @@ use Magento\Framework\Exception\LocalizedException;
 use Nebula\SampleData\Model\LegacyRename;
 use Nebula\SampleData\Model\ProfileMaterializer;
 use Nebula\SampleData\Model\RefreshMode;
+use Nebula\SampleData\Model\RefreshStore;
 use Psr\Log\LoggerInterface;
 use Siteation\Seed\Model\Cleaner;
 use Siteation\Seed\Model\Generator\GeneratorPool;
@@ -59,7 +60,8 @@ class SampleInstaller
         private readonly LoggerInterface $logger,
         private readonly RefreshMode $refreshMode,
         private readonly EntityTracker $tracker,
-        private readonly ResourceConnection $resource
+        private readonly ResourceConnection $resource,
+        private readonly RefreshStore $refreshStore
     ) {
     }
 
@@ -167,6 +169,10 @@ class SampleInstaller
         try {
             $this->profileLock->run(ProfileMaterializer::PROFILE, function () use ($profile, $output): int {
                 $context = $this->runContextFactory->create($profile, (int) ($profile->getSeed() ?? 1), null);
+                $store = $this->refreshStore->context($profile);
+                if ($store !== null) {
+                    $context->setStore($store);
+                }
                 foreach ($this->generatorPool->getGenerators() as $generator) {
                     if ($generator->label() === self::CONTENT_PHASE) {
                         $generator->generate($context, $output);
@@ -183,7 +189,8 @@ class SampleInstaller
 
     /**
      * The profile without the CMS pages and blocks the shop no longer has, so a refresh never
-     * recreates what a merchant deleted. A row counts as present when the seed tracker holds it and
+     * recreates what a merchant deleted. The same holds for each translated row (natural key
+     * "<identifier>:<locale>"). A row counts as present when the seed tracker holds it and
      * the page or block still exists.
      *
      * @param Profile $profile
@@ -207,10 +214,22 @@ class SampleInstaller
                     $present[$entry['natural_key']] = true;
                 }
             }
-            $cms[$key] = array_values(array_filter(
-                (array) ($cms[$key] ?? []),
-                static fn (mixed $row): bool => isset($present[(string) (((array) $row)['identifier'] ?? '')])
-            ));
+            $rows = [];
+            foreach ((array) ($cms[$key] ?? []) as $row) {
+                $identifier = (string) (((array) $row)['identifier'] ?? '');
+                if (!isset($present[$identifier])) {
+                    continue;
+                }
+                if (isset($row['translations'])) {
+                    $row['translations'] = array_filter(
+                        (array) $row['translations'],
+                        static fn (string $locale): bool => isset($present[$identifier . ':' . $locale]),
+                        ARRAY_FILTER_USE_KEY
+                    );
+                }
+                $rows[] = $row;
+            }
+            $cms[$key] = $rows;
         }
         $data['cms'] = $cms;
 

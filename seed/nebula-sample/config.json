@@ -34,6 +34,7 @@
         "siteation_storeinfo_menus/services/menu": "{\"_1\": {\"url\": \"delivery\", \"text\": \"Shipping and delivery\"}, \"_2\": {\"url\": \"returns\", \"text\": \"Returns\"}, \"_3\": {\"url\": \"contact\", \"text\": \"Contact\"}, \"_4\": {\"url\": \"sales/guest/form\", \"text\": \"Order status\"}, \"_5\": {\"url\": \"customer/account\", \"text\": \"Your account\"}, \"_6\": {\"url\": \"sales/order/history\", \"text\": \"Your orders\"}}",
         "siteation_storeinfo_menus/custom_1/menu_heading": "Company",
         "siteation_storeinfo_menus/custom_1/menu": "{\"_1\": {\"url\": \"about-us\", \"text\": \"About us\"}, \"_2\": {\"url\": \"terms-and-conditions\", \"text\": \"Terms and conditions\"}, \"_3\": {\"url\": \"privacy-policy\", \"text\": \"Privacy policy\"}, \"_4\": {\"url\": \"cookie-policy\", \"text\": \"Cookie policy\"}}",
+        "siteation_storeinfo_menus/legal/menu": "{\"_1\": {\"url\": \"privacy-policy\", \"text\": \"Privacy policy\"}, \"_2\": {\"url\": \"cookie-policy\", \"text\": \"Cookie policy\"}}",
         "nebula_nft/catalog/show_card_swatches": "0",
         "nebula_nft/catalog/card_size_attribute": "material",
         "nebula_nft/contact/eyebrow": "Let’s talk about your next job",
@@ -41,6 +42,10 @@
         "nebula_nft/contact/intro": "Need a hand choosing a product, planning a delivery or sorting an order? Tell us what you’re working on.",
         "nebula_nft/components/header_search_placeholder": "Search tools, materials, brands...",
         "nebula_nft/components/header_search_button": "1"
+    },
+    "views": {
+        "harbour": {"nebula_nft/skin/active": "sample-harbour"},
+        "orchard": {"nebula_nft/skin/active": "sample-orchard"}
     },
     "currency": {
         "base": "EUR",

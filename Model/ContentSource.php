@@ -435,39 +435,63 @@ class ContentSource
     /**
      * Product page description: the lead sentence, then a bullet list built from the product's own
      * data (brand, range, size or options, model), so the details card has something to list.
+     * With a locale's translations the lead, labels, range and option values are translated; the
+     * size test reads the English text, since the translated size no longer says "Standard".
      *
      * @param array<string, mixed> $product
      * @param string $category Magento category path with names
+     * @param array<string, string> $words translations of one locale (Translations::entries), empty for English
      * @return string
      */
-    private function description(array $product, string $category): string
+    public function description(array $product, string $category, array $words = []): string
     {
-        $lead = (string) $product['short_description'];
-        $size = '';
-        if (preg_match('/^(.*?)\s*Specification: (.+?)\.?$/', $lead, $match)) {
-            $lead = $match[1];
-            $size = $match[2];
-        }
+        $word = static fn (string $key, string $english): string => $words[$key] ?? $english;
+        $size = $this->specification((string) $product['short_description'], 'Specification')[1];
+        [$lead, $shownSize] = $this->specification(
+            $word('product.' . $product['sku'] . '.short_description', (string) $product['short_description']),
+            $word('string.Specification', 'Specification')
+        );
 
         $options = [];
         foreach ((array) ($product['variants'] ?? []) as $variant) {
-            $options[] = implode(' ', array_map('strval', (array) $variant['attributes']));
+            $values = [];
+            foreach ((array) $variant['attributes'] as $code => $value) {
+                $values[] = $word('option.' . $code . '.' . $value, (string) $value);
+            }
+            $options[] = implode(' ', $values);
         }
 
+        $range = $category === self::ROOT ? '' : substr($category, (int) strrpos($category, '/') + 1);
         $items = [
             'Brand' => (string) $product['brand'],
-            'Range' => $category === self::ROOT ? '' : substr($category, (int) strrpos($category, '/') + 1),
+            'Range' => $range === '' ? '' : $word('category.' . $product['category'] . '.name', $range),
             'Options' => implode(', ', $options),
-            'Size' => $options === [] && $size !== 'Standard' ? $size : '',
+            'Size' => $options === [] && $size !== 'Standard' ? $shownSize : '',
             'Model' => (string) $product['sku'],
         ];
 
         $list = '';
         foreach (array_filter($items, 'strlen') as $label => $value) {
-            $list .= '<li><strong>' . $label . ':</strong> ' . htmlspecialchars($value, ENT_QUOTES) . '</li>';
+            $list .= '<li><strong>' . $word('string.' . $label, $label) . ':</strong> ' . htmlspecialchars($value, ENT_QUOTES) . '</li>';
         }
 
-        return '<p>' . htmlspecialchars($lead, ENT_QUOTES) . '</p><h3>Technical detail</h3><ul>' . $list . '</ul>';
+        return '<p>' . htmlspecialchars($lead, ENT_QUOTES) . '</p><h3>' . $word('string.Technical detail', 'Technical detail') . '</h3><ul>' . $list . '</ul>';
+    }
+
+    /**
+     * Splits a short description into its lead and the value of its closing "<label>: X." sentence.
+     *
+     * @param string $text
+     * @param string $label
+     * @return array{0: string, 1: string} lead, size ('' when the text has none)
+     */
+    private function specification(string $text, string $label): array
+    {
+        if (preg_match('/^(.*?)\s*' . preg_quote($label, '/') . ': (.+?)\.?$/su', $text, $match)) {
+            return [$match[1], $match[2]];
+        }
+
+        return [$text, ''];
     }
 
     /**
