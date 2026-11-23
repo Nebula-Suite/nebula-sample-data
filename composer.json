@@ -2,7 +2,7 @@
     "name": "nebula/sample-data",
     "description": "Brandt Supply sample data for Nebula Free: a magento2-seed profile, labels, landing pages and install commands.",
     "type": "magento2-module",
-    "license": "proprietary",
+    "license": ["OSL-3.0", "AFL-3.0"],
     "authors": [
         {
             "name": "Qoliber",
