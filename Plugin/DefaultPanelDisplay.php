@@ -6,8 +6,8 @@ namespace Nebula\SampleData\Plugin;
 
 use Magento\Framework\App\Config\Storage\WriterInterface;
 use Magento\Framework\App\ResourceConnection;
-use Siteation\Seed\Model\Generator\ConfigGenerator;
-use Siteation\Seed\Model\Run\RunContext;
+use Nebula\Seed\Model\Generator\ConfigGenerator;
+use Nebula\Seed\Model\Run\RunContext;
 use Symfony\Component\Console\Output\OutputInterface;
 
 /**

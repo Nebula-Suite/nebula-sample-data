@@ -11,9 +11,9 @@ use Magento\CatalogRule\Model\Rule\Condition\Combine;
 use Magento\CatalogRule\Model\Rule\Condition\Product;
 use Nebula\SampleData\Model\ProfileMaterializer;
 use Psr\Log\LoggerInterface;
-use Siteation\Seed\Model\Generator\MarketingGenerator;
-use Siteation\Seed\Model\Run\RunContext;
-use Siteation\Seed\Model\Tracking\EntityTracker;
+use Nebula\Seed\Model\Generator\MarketingGenerator;
+use Nebula\Seed\Model\Run\RunContext;
+use Nebula\Seed\Model\Tracking\EntityTracker;
 use Symfony\Component\Console\Output\OutputInterface;
 
 /**

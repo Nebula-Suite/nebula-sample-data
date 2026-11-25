@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Nebula\SampleData\Model;
 
 use Magento\Framework\App\Filesystem\DirectoryList;
-use Siteation\Seed\Model\Profile\Profile;
+use Nebula\Seed\Model\Profile\Profile;
 
 /**
  * Completes the static nebula-sample profile with the sections generated from content/ and writes

@@ -5,10 +5,10 @@ declare(strict_types=1);
 namespace Nebula\SampleData\Model;
 
 use Magento\Store\Model\StoreManagerInterface;
-use Siteation\Seed\Model\Profile\Profile;
-use Siteation\Seed\Model\Run\StoreContext;
-use Siteation\Seed\Model\Store\ViewOwnership;
-use Siteation\Seed\Model\Tracking\EntityTracker;
+use Nebula\Seed\Model\Profile\Profile;
+use Nebula\Seed\Model\Run\StoreContext;
+use Nebula\Seed\Model\Store\ViewOwnership;
+use Nebula\Seed\Model\Tracking\EntityTracker;
 
 /**
  * The store context a content refresh runs in. A refresh skips the store phase, so it never creates

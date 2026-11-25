@@ -12,9 +12,9 @@ use Magento\MediaGalleryApi\Api\SaveAssetsInterface;
 use Nebula\SampleData\Model\ContentSource;
 use Nebula\SampleData\Model\FileSync;
 use Nebula\SampleData\Model\ProfileMaterializer;
-use Siteation\Seed\Model\Generator\CmsGenerator;
-use Siteation\Seed\Model\Run\RunContext;
-use Siteation\Seed\Model\Tracking\EntityTracker;
+use Nebula\Seed\Model\Generator\CmsGenerator;
+use Nebula\Seed\Model\Run\RunContext;
+use Nebula\Seed\Model\Tracking\EntityTracker;
 use Symfony\Component\Console\Output\OutputInterface;
 
 /**

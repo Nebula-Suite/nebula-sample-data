@@ -7,9 +7,9 @@ namespace Nebula\SampleData\Plugin;
 use Magento\Email\Model\ResourceModel\Template as TemplateResource;
 use Magento\Email\Model\TemplateFactory;
 use Nebula\SampleData\Model\ProfileMaterializer;
-use Siteation\Seed\Model\Generator\EmailTemplateGenerator;
-use Siteation\Seed\Model\Run\RunContext;
-use Siteation\Seed\Model\Tracking\EntityTracker;
+use Nebula\Seed\Model\Generator\EmailTemplateGenerator;
+use Nebula\Seed\Model\Run\RunContext;
+use Nebula\Seed\Model\Tracking\EntityTracker;
 use Symfony\Component\Console\Output\OutputInterface;
 
 /**

@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace Nebula\SampleData\Plugin;
 
 use Nebula\SampleData\Model\ProfileMaterializer;
-use Siteation\Seed\Model\Profile\Profile;
-use Siteation\Seed\Model\Profile\ProfileLoader;
+use Nebula\Seed\Model\Profile\Profile;
+use Nebula\Seed\Model\Profile\ProfileLoader;
 
 /**
  * Adds the sections generated from content/ whenever the engine loads the nebula-sample profile.

@@ -76,7 +76,7 @@ class SampleVerifier
         $connection = $this->resource->getConnection();
         $tracked = $connection->fetchPairs(
             $connection->select()
-                ->from($this->resource->getTableName('siteation_seed_entity'), ['entity_type', 'n' => new \Zend_Db_Expr('COUNT(*)')])
+                ->from($this->resource->getTableName('nebula_seed_entity'), ['entity_type', 'n' => new \Zend_Db_Expr('COUNT(*)')])
                 ->where('profile = ?', ProfileMaterializer::PROFILE)
                 ->group('entity_type')
         );
@@ -86,7 +86,7 @@ class SampleVerifier
         $types = $connection->fetchPairs(
             $connection->select()
                 ->from(['p' => $this->resource->getTableName('catalog_product_entity')], ['type_id', 'n' => new \Zend_Db_Expr('COUNT(*)')])
-                ->join(['t' => $this->resource->getTableName('siteation_seed_entity')], 't.natural_key = p.sku AND t.entity_type = \'product\' AND t.profile = \'' . ProfileMaterializer::PROFILE . '\'', [])
+                ->join(['t' => $this->resource->getTableName('nebula_seed_entity')], 't.natural_key = p.sku AND t.entity_type = \'product\' AND t.profile = \'' . ProfileMaterializer::PROFILE . '\'', [])
                 ->group('type_id')
         );
         ksort($types);
@@ -163,7 +163,7 @@ class SampleVerifier
 
         return array_map('intval', $connection->fetchCol(
             $connection->select()
-                ->from($this->resource->getTableName('siteation_seed_entity'), ['entity_id'])
+                ->from($this->resource->getTableName('nebula_seed_entity'), ['entity_id'])
                 ->where('profile = ?', ProfileMaterializer::PROFILE)
                 ->where('entity_type = ?', 'customer')
         ));

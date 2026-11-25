@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace Nebula\SampleData\Plugin;
 
 use Magento\Framework\App\Config\ReinitableConfigInterface;
-use Siteation\Seed\Model\Generator\ConfigGenerator;
-use Siteation\Seed\Model\Run\RunContext;
+use Nebula\Seed\Model\Generator\ConfigGenerator;
+use Nebula\Seed\Model\Run\RunContext;
 use Symfony\Component\Console\Output\OutputInterface;
 
 /**

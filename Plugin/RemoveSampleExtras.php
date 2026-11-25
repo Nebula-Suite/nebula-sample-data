@@ -6,7 +6,7 @@ namespace Nebula\SampleData\Plugin;
 
 use Nebula\LandingPage\Api\V1\LandingPageRepositoryInterface;
 use Nebula\ProductLabel\Api\V1\LabelRepositoryInterface;
-use Siteation\Seed\Model\ExtrasRemover;
+use Nebula\Seed\Model\ExtrasRemover;
 
 /**
  * Teaches the engine teardown the landing pages, labels and URL rewrites the sample tracks.
