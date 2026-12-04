@@ -34,6 +34,8 @@
         "catalog/frontend/grid_per_page_values": "12,24,36",
         "web/default/cms_home_page": "sample-home",
         "web/default/cms_no_route": "sample-no-route",
+        "nebula_sitemap_robots/llms_txt/enabled": "1",
+        "nebula_sitemap_robots/ard/enabled": "1",
         "nebula_nft/home/theme_sections": "hide",
         "nebula_nft/catalog/subcategory_nav": "1",
         "nebula_nft/catalog/bottom_block": "sample-category-bottom",
