@@ -474,25 +474,6 @@ Dutch (Netherlands) translation of the Brandt Supply sample shop, for review by 
 | page.delivery.content | Someone must be on site to sign for the load. | Er moet iemand op de bouwplaats zijn om voor de lading te tekenen. |
 | page.delivery.content | The vehicle needs level, hard access. Tell us about height or weight limits when you order. | Het voertuig heeft een vlakke, verharde toegang nodig. Geef bij je bestelling door als er hoogte- of gewichtsbeperkingen zijn. |
 | page.delivery.content | Check the load before the driver leaves and note damage on the delivery note. | Controleer de lading voordat de chauffeur vertrekt en noteer schade op de vrachtbrief. |
-| page.contact-us.title | Contact | Contact |
-| page.contact-us.meta_title | Contact Brandt Supply | Contact met Brandt Supply |
-| page.contact-us.meta_description | Trade counter hours, phone and email. | Openingstijden van de balie, telefoon en e-mail. |
-| page.contact-us.content | Let’s talk about your next job | Laten we het over je volgende klus hebben |
-| page.contact-us.content | A good question is a good start. | Een goede vraag is een goed begin. |
-| page.contact-us.content | Need a hand choosing a product, planning a delivery or sorting an order? Tell us what you’re working on. | Hulp nodig bij het kiezen van een product, het plannen van een levering of het regelen van een bestelling? Vertel ons waar je mee bezig bent. |
-| page.contact-us.content | Trade counter | Balie |
-| page.contact-us.content | Brandt Supply, 1 Sample Road, Exampleton | Brandt Supply, 1 Sample Road, Exampleton |
-| page.contact-us.content | Monday to Friday 6:30 to 17:30 | Maandag t/m vrijdag 6:30 tot 17:30 |
-| page.contact-us.content | Saturday 7:00 to 12:00 | Zaterdag 7:00 tot 12:00 |
-| page.contact-us.content | Phone and email | Telefoon en e-mail |
-| page.contact-us.content | Orders and stock: 0000 000 0000 | Bestellingen en voorraad: 0000 000 0000 |
-| page.contact-us.content | orders@example.com | orders@example.com |
-| page.contact-us.content | Returns: | Retouren: |
-| page.contact-us.content | returns@example.com | returns@example.com |
-| page.contact-us.content | Send a message | Stuur een bericht |
-| page.contact-us.content | Use the | Gebruik het |
-| page.contact-us.content | contact form | contactformulier |
-| page.contact-us.content | . Include your order number if you have one. | . Vermeld je ordernummer als je dat hebt. |
 | page.sample-no-route.title | Page not found | Pagina niet gevonden |
 | page.sample-no-route.content_heading | We cannot find that page | We kunnen die pagina niet vinden |
 | page.sample-no-route.meta_title | Page not found | Pagina niet gevonden |

@@ -14,6 +14,7 @@ use Nebula\SampleData\Model\LegacyRename;
 use Nebula\SampleData\Model\ProfileMaterializer;
 use Nebula\SampleData\Model\RefreshMode;
 use Nebula\SampleData\Model\RefreshStore;
+use Nebula\SampleData\Model\RetiredContent;
 use Psr\Log\LoggerInterface;
 use Nebula\Seed\Model\Cleaner;
 use Nebula\Seed\Model\Generator\GeneratorPool;
@@ -54,6 +55,7 @@ class SampleInstaller
         private readonly ProfileMaterializer $materializer,
         private readonly StatisticsRefresher $statistics,
         private readonly LegacyRename $legacyRename,
+        private readonly RetiredContent $retiredContent,
         private readonly State $appState,
         private readonly ScopeConfigInterface $scopeConfig,
         private readonly WriterInterface $configWriter,
@@ -98,6 +100,7 @@ class SampleInstaller
         $this->profileLock->run(ProfileMaterializer::PROFILE, function () use ($profile, $output): int {
             $output->writeln('Phase: <comment>rename</comment>');
             $this->legacyRename->apply($output);
+            $this->retiredContent->apply($output);
             $context = $this->runContextFactory->create($profile, (int) ($profile->getSeed() ?? 1), null);
             foreach ($this->generatorPool->getGenerators() as $generator) {
                 $output->writeln('Phase: <comment>' . $generator->label() . '</comment>');
