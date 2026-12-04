@@ -42,7 +42,7 @@
         {"grid": "Marketing > Newsletter Subscribers", "table": "newsletter_subscriber", "min": 10},
         {"grid": "Marketing > Newsletter Queue", "table": "newsletter_queue", "min": 1},
         {"grid": "Marketing > Search Terms", "table": "search_query", "min": 10},
-        {"grid": "Marketing > Search Synonyms", "table": "search_synonyms", "min": 2},
+        {"grid": "Marketing > Search Synonyms", "table": "search_synonyms", "min": 3},
         {"grid": "Marketing > Reviews", "table": "review", "min": 40},
         {"grid": "Marketing > Rating votes", "table": "rating_option_vote", "min": 10},
         {"grid": "Marketing > URL Rewrites (custom)", "table": "url_rewrite", "where": "entity_type = 'custom'", "min": 3},

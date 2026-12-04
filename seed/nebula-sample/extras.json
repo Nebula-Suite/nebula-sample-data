@@ -59,7 +59,8 @@
         "zero_terms": ["scaffold tower", "cement mixer"],
         "synonyms": [
             ["drill", "driver", "cordless"],
-            ["plasterboard", "drywall", "gyproc"]
+            ["plasterboard", "drywall", "gyproc"],
+            ["timber", "wood", "lumber"]
         ]
     },
     "sitemap": {"filename": "sitemap_sample.xml", "path": "/"},
