@@ -606,6 +606,7 @@ class ContentSource
     private function componentRow(array $component, array $parent): array
     {
         $name = (string) ($component['name'] ?? $parent['name'] . ' part ' . substr((string) $component['sku'], -2));
+        $image = $this->shippedImage($component);
 
         return [
             'sku' => $component['sku'],
@@ -623,7 +624,24 @@ class ContentSource
             'is_in_stock' => '1',
             'manage_stock' => '1',
             'additional_attributes' => $this->additionalAttributes($parent),
+            'base_image' => $image,
+            'small_image' => $image,
+            'thumbnail_image' => $image,
         ];
+    }
+
+    /**
+     * File name of a component's first picture, empty when the file is not shipped (the import
+     * rejects a row that names a missing file).
+     *
+     * @param array<string, mixed> $component
+     * @return string
+     */
+    private function shippedImage(array $component): string
+    {
+        $file = basename((string) (((array) ($component['images'] ?? []))[0] ?? ''));
+
+        return $file !== '' && is_file($this->assetsDir() . '/products/' . $file) ? $file : '';
     }
 
     /**
