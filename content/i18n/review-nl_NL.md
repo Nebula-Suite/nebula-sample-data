@@ -248,12 +248,12 @@ Dutch (Netherlands) translation of the Brandt Supply sample shop, for review by 
 | config.general/store_information/hours | Mon to Fri 07:00 to 17:30, Sat 08:00 to 12:00 | ma t/m vr 07:00 tot 17:30, za 08:00 tot 12:00 |
 | config.design/head/default_description | Power tools, hand tools, building materials, workwear and fixings. Order by 3 pm for next working day delivery. | Elektrisch gereedschap, handgereedschap, bouwmaterialen, werkkleding en bevestigingsmaterialen. Voor 15:00 besteld, de volgende werkdag geleverd. |
 | config.design/footer/copyright | Brandt Supply is a fictional company used as sample content. | Brandt Supply is een fictief bedrijf dat als voorbeeldcontent wordt gebruikt. |
-| config.nebula_nft/catalog/in_stock_text | Available to order | Te bestellen |
-| config.nebula_nft/catalog/review_form_disclosure_label | Share your experience | Deel je ervaring |
-| config.nebula_nft/newsletter_band/heading | Keep your next job moving. | Houd je volgende klus op gang. |
-| config.nebula_nft/newsletter_band/text | Site news, stock alerts and offers for trade customers. | Nieuws van de bouw, voorraadmeldingen en aanbiedingen voor zakelijke klanten. |
-| config.nebula_nft/appearance/footer_tagline | Trade supplies.\|Delivered to site. | Vakmateriaal.\|Geleverd op de bouwplaats. |
-| config.nebula_nft/appearance/footer_centre_text | Built to order. Delivered to site. | Op bestelling samengesteld. Geleverd op de bouwplaats. |
+| config.nebula_storefront/catalog/in_stock_text | Available to order | Te bestellen |
+| config.nebula_storefront/catalog/review_form_disclosure_label | Share your experience | Deel je ervaring |
+| config.nebula_storefront/newsletter_band/heading | Keep your next job moving. | Houd je volgende klus op gang. |
+| config.nebula_storefront/newsletter_band/text | Site news, stock alerts and offers for trade customers. | Nieuws van de bouw, voorraadmeldingen en aanbiedingen voor zakelijke klanten. |
+| config.nebula_storefront/appearance/footer_tagline | Trade supplies.\|Delivered to site. | Vakmateriaal.\|Geleverd op de bouwplaats. |
+| config.nebula_storefront/appearance/footer_centre_text | Built to order. Delivered to site. | Op bestelling samengesteld. Geleverd op de bouwplaats. |
 | config.siteation_storeinfo_usps/header/usps#_1.content | Order by 3 pm for next working day delivery. | Voor 15:00 besteld, de volgende werkdag geleverd. |
 | config.siteation_storeinfo_usps/header/usps#_2.content | <a href="/delivery">Delivery</a> | <a href="/delivery">Levering</a> |
 | config.siteation_storeinfo_usps/header/usps#_3.content | <a href="/sales/guest/form">Order status</a> | <a href="/sales/guest/form">Bestelstatus</a> |
@@ -275,10 +275,10 @@ Dutch (Netherlands) translation of the Brandt Supply sample shop, for review by 
 | config.siteation_storeinfo_menus/custom_1/menu#_2.text | Terms and conditions | Algemene voorwaarden |
 | config.siteation_storeinfo_menus/custom_1/menu#_3.text | Privacy policy | Privacybeleid |
 | config.siteation_storeinfo_menus/custom_1/menu#_4.text | Cookie policy | Cookiebeleid |
-| config.nebula_nft/contact/eyebrow | Let’s talk about your next job | Laten we het over je volgende klus hebben |
-| config.nebula_nft/contact/heading | A good question is a good start. | Een goede vraag is een goed begin. |
-| config.nebula_nft/contact/intro | Need a hand choosing a product, planning a delivery or sorting an order? Tell us what you’re working on. | Hulp nodig bij het kiezen van een product, het plannen van een levering of het regelen van een bestelling? Vertel ons waar je mee bezig bent. |
-| config.nebula_nft/components/header_search_placeholder | Search tools, materials, brands... | Zoek gereedschap, materialen, merken... |
+| config.nebula_storefront/contact/eyebrow | Let’s talk about your next job | Laten we het over je volgende klus hebben |
+| config.nebula_storefront/contact/heading | A good question is a good start. | Een goede vraag is een goed begin. |
+| config.nebula_storefront/contact/intro | Need a hand choosing a product, planning a delivery or sorting an order? Tell us what you’re working on. | Hulp nodig bij het kiezen van een product, het plannen van een levering of het regelen van een bestelling? Vertel ons waar je mee bezig bent. |
+| config.nebula_storefront/components/header_search_placeholder | Search tools, materials, brands... | Zoek gereedschap, materialen, merken... |
 
 ## CMS pages, blocks and landing pages
 

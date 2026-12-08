@@ -361,43 +361,43 @@
       "source_hash": "a5c3347922540e19",
       "text": "Mo. bis Fr. 06:30 bis 17:30, Sa. 07:00 bis 12:00"
     },
-    "config.nebula_nft/appearance/footer_centre_text": {
+    "config.nebula_storefront/appearance/footer_centre_text": {
       "source_hash": "2c2e811f31994270",
       "text": "Auf Bestellung zusammengestellt. Direkt auf die Baustelle."
     },
-    "config.nebula_nft/appearance/footer_tagline": {
+    "config.nebula_storefront/appearance/footer_tagline": {
       "source_hash": "d0924f060c2da98a",
       "text": "Profibedarf.|Direkt auf die Baustelle."
     },
-    "config.nebula_nft/catalog/in_stock_text": {
+    "config.nebula_storefront/catalog/in_stock_text": {
       "source_hash": "7269dfd4af13cb8a",
       "text": "Bestellbar"
     },
-    "config.nebula_nft/catalog/review_form_disclosure_label": {
+    "config.nebula_storefront/catalog/review_form_disclosure_label": {
       "source_hash": "7afc4ab53a6d62fc",
       "text": "Teile deine Erfahrung"
     },
-    "config.nebula_nft/components/header_search_placeholder": {
+    "config.nebula_storefront/components/header_search_placeholder": {
       "source_hash": "8e4c31f5871811e8",
       "text": "Werkzeuge, Material, Marken suchen..."
     },
-    "config.nebula_nft/contact/eyebrow": {
+    "config.nebula_storefront/contact/eyebrow": {
       "source_hash": "11298b7530ec8b7d",
       "text": "Lass uns über deinen nächsten Auftrag sprechen"
     },
-    "config.nebula_nft/contact/heading": {
+    "config.nebula_storefront/contact/heading": {
       "source_hash": "966aea125d273621",
       "text": "Eine gute Frage ist ein guter Anfang."
     },
-    "config.nebula_nft/contact/intro": {
+    "config.nebula_storefront/contact/intro": {
       "source_hash": "a7efec554028eb19",
       "text": "Brauchst du Hilfe bei der Produktwahl, der Planung einer Lieferung oder bei einer Bestellung? Erzähl uns, woran du gerade arbeitest."
     },
-    "config.nebula_nft/newsletter_band/heading": {
+    "config.nebula_storefront/newsletter_band/heading": {
       "source_hash": "c3056e5ef1eeeee8",
       "text": "Damit dein nächster Auftrag läuft."
     },
-    "config.nebula_nft/newsletter_band/text": {
+    "config.nebula_storefront/newsletter_band/text": {
       "source_hash": "d03e330091ee19a5",
       "text": "Neuigkeiten, Verfügbarkeitsmeldungen und Angebote für Gewerbekunden."
     },

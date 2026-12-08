@@ -17,7 +17,7 @@ use Symfony\Component\Console\Output\OutputInterface;
  */
 class DefaultPanelDisplay
 {
-    private const PATH = 'nebula_nft/components/header_panel_display';
+    private const PATH = 'nebula_storefront/components/header_panel_display';
     private const VALUE = 'side';
 
     public function __construct(
